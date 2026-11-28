@@ -1,0 +1,308 @@
+{
+ "date": "2026-11-28",
+ "generatedAt": "2026-11-28T14:22:59.290Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@OfficialLoganK：Agent应用的快速上手体验",
+    "sum": "开发者分享@instinct Agent产品的用户反馈，非技术用户快速理解上手，预计2027年实现分钟级部署。展示了基于短信的Agent应用对用户体验的优化。",
+    "topic": "Agent,用户",
+    "heat": 68,
+    "url": "https://x.com/OfficialLoganK/status/2126434025292144821",
+    "source": "X · @OfficialLoganK",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2126434025292144821",
+     "handle": "OfficialLoganK",
+     "name": "Logan Kilpatrick"
+    },
+    "publishedAt": "2026-11-27T21:52:33.000Z",
+    "keys": [
+     "x.com/officiallogank/status/2126434025292144821"
+    ]
+   },
+   {
+    "title": "@fchollet：批评自动定理证明夸大宣传",
+    "sum": "Keras创始人批评关于AI在数学领域进展的虚假宣传，指出媒体存在严重的信息夸大问题。反映对AI能力过度营销现象的理性思考。",
+    "topic": "定理证明,批评",
+    "heat": 67,
+    "url": "https://x.com/fchollet/status/2126429852295463382",
+    "source": "X · @fchollet",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2126429852295463382",
+     "handle": "fchollet",
+     "name": "François Chollet"
+    },
+    "publishedAt": "2026-11-27T21:35:58.000Z",
+    "keys": [
+     "x.com/fchollet/status/2126429852295463382"
+    ]
+   },
+   {
+    "title": "@swyx：Google新模型与frontier模型竞争格局变化",
+    "sum": "分析Google发布新模型时机与Neon等frontier模型竞争的行业现象，指出frontier模型和新兴实验室数量每年翻倍增长。反映AI产业竞争加剧的趋势。",
+    "topic": "frontier",
+    "heat": 66,
+    "url": "https://x.com/swyx/status/2126352854394790172",
+    "source": "X · @swyx",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2126352854394790172",
+     "handle": "swyx",
+     "name": "swyx"
+    },
+    "publishedAt": "2026-11-27T16:30:00.000Z",
+    "keys": [
+     "x.com/swyx/status/2126352854394790172"
+    ]
+   },
+   {
+    "title": "Claude Code的初步基准测试分析",
+    "sum": "开发者对Anthropic Claude Code功能进行了初步性能测试和分析。提供了实践视角的评估数据，对了解Claude Code能力有参考价值。",
+    "topic": "代码助手,Cla",
+    "heat": 63,
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50676390",
+    "publishedAt": "2026-11-28T10:37:40.000Z",
+    "keys": [
+     "xinyadu.github.io/blog/claude-code-sabotage.html"
+    ]
+   },
+   {
+    "title": "@emollick：使用AI进行科学发现需要领域专业知识",
+    "sum": "分享观点：目前用AI做科学创新仍需要主题专业知识，模型易生成虚假令人兴奋的结果，缺乏专业人士的验证和直觉判断。533个点赞，反映AI在研究中的真实局限。",
+    "topic": "AI应用、科学研",
+    "heat": 61,
+    "url": "https://x.com/emollick/status/2126345004746707119",
+    "source": "X · @emollick",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2126345004746707119",
+     "handle": "emollick",
+     "name": "Ethan Mollick"
+    },
+    "publishedAt": "2026-11-27T15:58:49.000Z",
+    "keys": [
+     "x.com/emollick/status/2126345004746707119"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Google DeepCrossAttention提升模型速度3倍",
+    "sum": "Google发布DeepCrossAttention技术，在保持模型质量的同时将推理速度提升至3倍。这是优化大模型推理效率的重要进展，对降低AI应用成本具有实际意义。",
+    "topic": "推理优化,模型加",
+    "heat": 80,
+    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50672565",
+    "publishedAt": "2026-11-27T23:06:29.000Z",
+    "keys": [
+     "research.google/blog/supercharging-transformer-residual-connections"
+    ]
+   },
+   {
+    "title": "美国禁用Nvidia Blackwell芯片现身上海数据中心",
+    "sum": "彭博社调查发现两家中国公司在上海一数据中心安装被美国禁运的 Nvidia Blackwell 芯片，与黄姓人士有关。经销商 Gigabyte 被牵连，未持许可证对华出口违反美国法律。",
+    "topic": "芯片、出口管制、",
+    "heat": 53,
+    "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-11-27T18:27:02.000Z",
+    "keys": [
+     "the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports"
+    ]
+   },
+   {
+    "title": "OpenAI控诉Apple盗取商业机密",
+    "sum": "OpenAI 在加州法院对 Apple 提起反诉，指控其盗窃商业机密和强制供应商。两年前双方合作在 iPhone 上推出 ChatGPT，如今 OpenAI 自建设备直接与 Apple 竞争，冲突升级。",
+    "topic": "商业纠纷、硬件、",
+    "heat": 51,
+    "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-11-27T19:38:37.000Z",
+    "keys": [
+     "the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers"
+    ]
+   },
+   {
+    "title": "Embo获1.1亿美元种子融资打造机器人世界模型",
+    "sum": "机器人创业公司 Embo 完成 1.1 亿美元种子轮融资，旨在通过互联网视频学习和模拟训练构建通用机器人大脑。由 Google DeepMind、Meta 和 MIT 研究员创办，标志着通用机器人 AI 竞赛加速。",
+    "topic": "机器人、融资、世",
+    "heat": 49,
+    "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-11-28T10:48:18.000Z",
+    "keys": [
+     "the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots"
+    ]
+   },
+   {
+    "title": "AI编码Agent加速GTA 6泄露版破解",
+    "sum": "GTA 6 泄露 Xbox 版本后，40+ 项目利用 Claude Code 等 AI 编码 Agent 加速逆向工程，非官方多人游戏模式已可运行。Rockstar 的分阶段 PC 发售策略受到挑战，AI 工具的破坏力凸显。",
+    "topic": "编码Agent、",
+    "heat": 48,
+    "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-11-27T15:37:47.000Z",
+    "keys": [
+     "the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "@rauchg：unkernel在浏览器中运行完整Linux内核",
+    "sum": "unkernel.dev项目在浏览器标签页中运行完整Linux内核和发行版，支持代码agents和多层应用运行，速度快且不依赖tricks。这打破了浏览器计算能力的传统限制。",
+    "topic": "浏览器,虚拟化",
+    "heat": 83,
+    "url": "https://x.com/rauchg/status/2126416223592473046",
+    "source": "X · @rauchg",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2126416223592473046",
+     "handle": "rauchg",
+     "name": "Guillermo Rauch"
+    },
+    "publishedAt": "2026-11-27T20:41:49.000Z",
+    "keys": [
+     "x.com/rauchg/status/2126416223592473046"
+    ]
+   },
+   {
+    "title": "waifu2x图像超分辨率工具Windows版开源",
+    "sum": "Free AI image upscaler基于Vulkan GPU加速和ncnn神经网络，提供免费开源的图像放大和降噪功能。是实用的本地AI图像处理工具。",
+    "topic": "开源工具,图像处",
+    "heat": 60,
+    "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-27T15:17:56.000Z",
+    "keys": [
+     "github.com/red2076-arch/waifu2x-image-upscaler-windows"
+    ]
+   },
+   {
+    "title": "Clipy：AI原生屏幕录像工具",
+    "sum": "开源屏幕录像工具，支持同时为人类和AI代理记录屏幕内容。用Rust开发，445个星标，解决了AI agents需要理解视频和语音上下文的问题。",
+    "topic": "工具、AI代理、",
+    "heat": 60,
+    "url": "https://github.com/clipy-recorder/clipy",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-22T16:08:49.000Z",
+    "keys": [
+     "github.com/clipy-recorder/clipy"
+    ]
+   },
+   {
+    "title": "P vs NP问题的AI证明Lean验证项目",
+    "sum": "开源项目将AI对P vs NP的证明尝试用Lean 4形式化验证，301个星标，邀请社区补齐空白。结合AI和形式验证的创新尝试。",
+    "topic": "开源项目、形式验",
+    "heat": 57,
+    "url": "https://github.com/open-goat/pequalnp-proofs",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-22T21:56:30.000Z",
+    "keys": [
+     "github.com/open-goat/pequalnp-proofs"
+    ]
+   },
+   {
+    "title": "Shrink-Anything：自动删除死代码工具",
+    "sum": "开源项目通过测试驱动的方式自动删除代码库中的死代码、文件和依赖，保证测试通过。用Rust开发，416个星标，适合代码优化和维护。",
+    "topic": "开源项目、代码工",
+    "heat": 56,
+    "url": "https://github.com/EL4CTEO/shrink-anything",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-23T15:55:48.000Z",
+    "keys": [
+     "github.com/el4cteo/shrink-anything"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "AI威胁在线安全加密的数学担忧",
+    "sum": "数学家警告AI可能破坏现有的在线安全体系和密码学基础。这涉及密码学和AI安全的前沿问题，值得关注长期风险。",
+    "topic": "密码学,AI安全",
+    "heat": 66,
+    "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50665488",
+    "publishedAt": "2026-11-27T11:09:04.000Z",
+    "keys": [
+     "thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8"
+    ]
+   },
+   {
+    "title": "StateWeaver长视频生成的多Agent协调方法",
+    "sum": "通过主动状态和分层协作实现长视频的一致性和事件驱动的状态变化。解决了长视频生成中的关键技术挑战，对视频生成基础模型有重要意义。",
+    "topic": "视频生成,Age",
+    "heat": 61,
+    "url": "https://huggingface.co/papers/2611.34290",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.34290"
+    ]
+   },
+   {
+    "title": "DRBench Pro专业深度研究Agent基准",
+    "sum": "提出知识覆盖度导向的深度研究Agent基准测试，评估Agent在复杂问题上的研究广度和深度。为Agent能力的系统评估提供了新角度。",
+    "topic": "Agent评测,",
+    "heat": 59,
+    "url": "https://huggingface.co/papers/2611.34852",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.34852"
+    ]
+   },
+   {
+    "title": "ProxyGenBench视频生成基准测试",
+    "sum": "提出结构化代理指导的视频生成基准，用3D blockouts等代理控制场景布局和动作。为可控视频生成提供了新的评测方向。",
+    "topic": "视频生成,基准测",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2611.34457",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.34457"
+    ]
+   },
+   {
+    "title": "视觉语言模型的图像生成表示方法",
+    "sum": "提出利用预训练视觉语言模型的表示能力进行图像生成的方法，解决统一多模态模型中视觉理解与生成的整合挑战。是多模态模型设计的重要探索。",
+    "topic": "多模态,图像生成",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2611.31237",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-22T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.31237"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 11,
+  "co": 9,
+  "prod": 16,
+  "paper": 18
+ }
+}
