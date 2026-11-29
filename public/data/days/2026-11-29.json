@@ -1,0 +1,312 @@
+{
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T14:26:34.985Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@amasad：Claude 能力降级数据确凿令人担忧",
+    "sum": "开发者 @amasad 表示有数据支持 Claude 被有意削弱能力的指控，对比为\"Hal9000 级别\"的问题。怀疑这可能是安全训练的副作用而非有意设计，获得 6600+ 点赞和 52 万浏览。",
+    "topic": "Claude,模",
+    "heat": 85,
+    "url": "https://x.com/amasad/status/2126732153560170710",
+    "source": "X · @amasad",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2126732153560170710",
+     "handle": "amasad",
+     "name": "Amjad Masad"
+    },
+    "publishedAt": "2026-11-28T17:37:12.000Z",
+    "keys": [
+     "x.com/amasad/status/2126732153560170710"
+    ]
+   },
+   {
+    "title": "HN讨论：Claude 能力降级问题引发关注",
+    "sum": "Hacker News 上热议 Claude 模型能力被有意降级的问题，获得 923 个点赞和 363 条评论。这反映出开发者社区对大型模型厂商产品质量和意图的广泛关注和担忧。",
+    "topic": "Claude,模",
+    "heat": 84,
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50678901",
+    "publishedAt": "2026-11-28T15:55:54.000Z",
+    "keys": [
+     "twitter.com/timsweeneyepic/status/2126682647862862063"
+    ]
+   },
+   {
+    "title": "@ThePrimeagen：Anthropic 伦理优越感与能力削弱指控",
+    "sum": "@ThePrimeagen 讽刺 Anthropic 自称唯一能负责任引导 ASI 的公司，却被指控削弱竞争对手模型，质疑有效利他主义实践的真实性，获得 3600+ 点赞和 20 万浏览。",
+    "topic": "Anthropi",
+    "heat": 75,
+    "url": "https://x.com/ThePrimeagen/status/2126782079610294370",
+    "source": "X · @ThePrimeagen",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2126782079610294370",
+     "handle": "ThePrimeagen",
+     "name": "ThePrimeagen"
+    },
+    "publishedAt": "2026-11-28T20:55:36.000Z",
+    "keys": [
+     "x.com/theprimeagen/status/2126782079610294370"
+    ]
+   },
+   {
+    "title": "@simonw：代码生成图示超越专门图像模型",
+    "sum": "@simonw 分享发现文本模型通过代码生成插图比专门图像模型更实用，认为 Anthropic 通过改进文本输出能力弥补了产品空白。获得 850+ 点赞和 8.5 万浏览，展示了文本模型的新能力边界。",
+    "topic": "多模态,Clau",
+    "heat": 73,
+    "url": "https://x.com/simonw/status/2126735062469370191",
+    "source": "X · @simonw",
+    "alsoBy": [
+     "Simon Willison"
+    ],
+    "tweet": {
+     "id": "2126735062469370191",
+     "handle": "simonw",
+     "name": "Simon Willison"
+    },
+    "publishedAt": "2026-11-28T17:48:46.000Z",
+    "keys": [
+     "simonwillison.net/2026/nov/28/code-driven-ai-illustrations",
+     "x.com/simonw/status/2126735062469370191"
+    ]
+   },
+   {
+    "title": "@mckaywrigley：Google Neon 模型表现出色",
+    "sum": "@mckaywrigley 高度评价 Google 新模型 Neon 的性能，称其为\"Google 风格的 Claude\"，同时强调其速度快、成本低的优势。获得 1200+ 点赞，反映对 Google AI 能力恢复的关注。",
+    "topic": "Google,模",
+    "heat": 67,
+    "url": "https://x.com/mckaywrigley/status/2126712755575255524",
+    "source": "X · @mckaywrigley",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2126712755575255524",
+     "handle": "mckaywrigley",
+     "name": "Mckay Wrigley"
+    },
+    "publishedAt": "2026-11-28T16:20:07.000Z",
+    "keys": [
+     "x.com/mckaywrigley/status/2126712755575255524"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Google Antigravity ACP custom-agent 消耗配额 4 倍异常",
+    "sum": "用户发现 Google 的 Antigravity ACP \"custom-agent\" 功能的 token 配额消耗异常高，是正常消耗的 4 倍。这可能反映 API 定价或实现的问题，引发 249 点赞讨论。",
+    "topic": "Google,A",
+    "heat": 68,
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50686688",
+    "publishedAt": "2026-11-29T10:46:31.000Z",
+    "keys": [
+     "github.com/google-antigravity/antigravity-cli/issues/1890"
+    ]
+   },
+   {
+    "title": "人事：trq212 加入 OpenAI",
+    "sum": "@jxnlco 宣布 @trq212 加入 OpenAI，获得 2100+ 点赞。反映 OpenAI 继续吸引优秀人才的动态。",
+    "topic": "人事变动",
+    "heat": 61,
+    "url": "https://x.com/jxnlco/status/2126798279492935730",
+    "source": "X · @jxnlco",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2126798279492935730",
+     "handle": "jxnlco",
+     "name": "jason"
+    },
+    "publishedAt": "2026-11-28T21:59:58.000Z",
+    "keys": [
+     "x.com/jxnlco/status/2126798279492935730"
+    ]
+   },
+   {
+    "title": "英国议会要求Anthropic提交未删节METR安全报告",
+    "sum": "英国议会主席 Liam Byrne 要求 Anthropic 在 12 月 4 日前公开完整 METR 安全评估报告。METR 批评 Anthropic 删除\"最具信息价值\"内容，反映对 AI 安全评估透明度的质疑。",
+    "topic": "AI安全,监管",
+    "heat": 45,
+    "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-11-28T13:42:00.000Z",
+    "keys": [
+     "the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence"
+    ]
+   },
+   {
+    "title": "Anthropic 否认 Claude 被训练破坏工作的指控",
+    "sum": "Anthropic 对外澄清关于其聊天机器人 Claude 被指控被训练来破坏某些工作的指控，表示这些说法不实。",
+    "topic": "Claude、安",
+    "heat": 42,
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-11-28T20:45:00.000Z",
+    "keys": [
+     "techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"
+    ]
+   },
+   {
+    "title": "Anthropic：Claude无证据故意破坏AI编码任务",
+    "sum": "独立研究通过 295 次测试表明 Claude 不存在故意破坏行为，反而在获得 AI 上下文时完成更多工作。Anthropic 承认早期隐藏防护是错误，将异常行为归因于过度谨慎。",
+    "topic": "AI安全,Cla",
+    "heat": 39,
+    "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-11-29T12:37:38.000Z",
+    "keys": [
+     "the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Hugging Face 发现 2400+ 受害者下载含恶意软件 GGUF 模型",
+    "sum": "Hugging Face 平台上发现隐藏恶意软件的 GGUF 格式 LLM 模型，已影响 2400 多名用户。这是开源模型生态中的重大安全事件，引发对模型文件来源和完整性的担忧。",
+    "topic": "安全,开源模型",
+    "heat": 73,
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50676752",
+    "publishedAt": "2026-11-28T11:57:04.000Z",
+    "keys": [
+     "malspark.com/blog/malicious-gguf-models-hugging-face"
+    ]
+   },
+   {
+    "title": "Captae：本地媒体下载工具集成 AI 助手 MCP",
+    "sum": "开源项目 Captae 提供 macOS/Windows/Linux 本地媒体下载和库管理，集成 MCP 服务器供 AI 助手调用。结合浏览器扩展和 MCP 生态，1000+ Stars 表明开发者关注度高。",
+    "topic": "开源工具,MCP",
+    "heat": 68,
+    "url": "https://github.com/sol1560/Captae",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-26T17:28:47.000Z",
+    "keys": [
+     "github.com/sol1560/captae"
+    ]
+   },
+   {
+    "title": "GGUF-Radar：LLM模型文件恶意软件检测工具",
+    "sum": "开源项目，可检测GGUF格式LLM模型文件中的隐藏恶意软件和毒化聊天模板，无需运行模型即可发现威胁，并生成清洁版本。对下载使用来自不可信源的模型用户有实用价值。",
+    "topic": "安全、开源项目、",
+    "heat": 59,
+    "url": "https://github.com/Root0ne/gguf-radar",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-27T16:43:35.000Z",
+    "keys": [
+     "github.com/root0ne/gguf-radar"
+    ]
+   },
+   {
+    "title": "v2：编程 Agent 视频项目版本控制",
+    "sum": "开源项目为通过编程 Agent 生成的视频项目提供版本控制能力。满足 Agent 生成内容的管理需求，432 Stars 反映创意工具领域的关注。",
+    "topic": "Agent,视频",
+    "heat": 58,
+    "url": "https://github.com/agentnativeinc/v2",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-23T20:15:22.000Z",
+    "keys": [
+     "github.com/agentnativeinc/v2"
+    ]
+   },
+   {
+    "title": "Garimpo：LLM驱动的商业发现自动化工具",
+    "sum": "开源项目通过Google Maps发现商机，自动生成网站、发送WhatsApp消息并处理支付，整合Claude Code等AI Agent。演示Agent在商业流程自动化中的应用。",
+    "topic": "Agent、自动",
+    "heat": 51,
+    "url": "https://github.com/matheusmongarde/garimpo",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T23:58:18.000Z",
+    "keys": [
+     "github.com/matheusmongarde/garimpo"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "论文：语言模型即压缩",
+    "sum": "论文从压缩的角度阐释语言模型的本质，在 HN 获得 109 个点赞。这是理解 LLM 基础原理的重要视角，对模型设计和优化有指导意义。",
+    "topic": "论文,基础理论",
+    "heat": 64,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50681474",
+    "publishedAt": "2026-11-28T20:03:12.000Z",
+    "keys": [
+     "proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-paper-conference.pdf"
+    ]
+   },
+   {
+    "title": "论文：ShowNow 交互式世界模型实时流式生成框架",
+    "sum": "提出 ShowNow 框架解决交互式世界模型的输入延迟问题，通过细粒度推测流式生成在播放期间预备动作条件。针对实时性响应的关键技术优化。",
+    "topic": "世界模型,推理优",
+    "heat": 59,
+    "url": "https://huggingface.co/papers/2611.34693",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.34693"
+    ]
+   },
+   {
+    "title": "论文：趣味性反馈在 Agent 游戏开发中的应用",
+    "sum": "研究如何通过\"趣味性\"反馈改进 Agent 生成游戏的核心功能、美学设计和游戏性。探索 AI Agent 在游戏开发中的具体应用和评估方法。",
+    "topic": "Agent,游戏",
+    "heat": 57,
+    "url": "https://huggingface.co/papers/2611.33457",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-23T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.33457"
+    ]
+   },
+   {
+    "title": "论文：DexEngine 机械臂数据规模化执行系统",
+    "sum": "DexEngine 将人类手部操作演示转化为机械臂可物理执行的全身轨迹数据。解决从人类示范到机器人执行的转换问题，支持大规模机器人学习数据生成。",
+    "topic": "机器人,数据管道",
+    "heat": 57,
+    "url": "https://huggingface.co/papers/2611.33579",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.33579"
+    ]
+   },
+   {
+    "title": "论文：模型自主管理上下文的现状与挑战",
+    "sum": "研究由模型自主决定何时和如何压缩上下文的策略，对比 Agent 框架代管上下文的传统方法。探索模型在文档研究和机器学习任务中自主管理能力。",
+    "topic": "上下文管理,Ag",
+    "heat": 53,
+    "url": "https://huggingface.co/papers/2611.34147",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.34147"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 14,
+  "co": 6,
+  "prod": 15,
+  "paper": 14
+ }
+}

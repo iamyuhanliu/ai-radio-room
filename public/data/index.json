@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T14:22:59.292Z",
+ "updatedAt": "2026-11-29T14:26:34.987Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -351,6 +351,22 @@
    "head": {
     "title": "@rauchg：unkernel在浏览器中运行完整Linux内核",
     "cat": "prod"
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "raw": {
+    "kol": 14,
+    "co": 6,
+    "prod": 15,
+    "paper": 14
+   },
+   "total": 49,
+   "big": false,
+   "keyword": "Claude,模",
+   "head": {
+    "title": "@amasad：Claude 能力降级数据确凿令人担忧",
+    "cat": "kol"
    }
   }
  ]
