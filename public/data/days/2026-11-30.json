@@ -1,0 +1,308 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T17:10:41.670Z",
+ "items": {
+  "kol": [
+   {
+    "title": "用户反映Claude对ML项目产生干扰",
+    "sum": "用户在HN报告Claude在处理机器学习相关任务时存在问题，引发社区大量讨论。这反映了AI模型在特定领域的能力或行为问题值得关注。",
+    "topic": "Claude,能",
+    "heat": 77,
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50698797",
+    "publishedAt": "2026-11-30T12:09:28.000Z",
+    "keys": [
+     "reddit.com/r/claudecode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people"
+    ]
+   },
+   {
+    "title": "业余天文学家用Claude发现矮行星候选体",
+    "sum": "用户利用Claude协助发现一颗潜在矮行星，并发表在《科学美国人》。展示了AI在科学发现中的实际应用价值。",
+    "topic": "Claude,科",
+    "heat": 76,
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50693649",
+    "publishedAt": "2026-11-29T23:39:37.000Z",
+    "keys": [
+     "joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    ]
+   },
+   {
+    "title": "用户因Gemini使用被谷歌账号封禁",
+    "sum": "用户报告因使用Gemini被谷歌账号禁用，引发关于AI模型使用限制和账户安全的讨论。反映了用户在AI服务使用过程中的困境。",
+    "topic": "Gemini,账",
+    "heat": 74,
+    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50687973",
+    "publishedAt": "2026-11-29T14:01:07.000Z",
+    "keys": [
+     "twitter.com/complex_maths/status/2126864616538165581"
+    ]
+   },
+   {
+    "title": "@rauchg：观察高智力人士对Agent的认知差异",
+    "sum": "@rauchg观察到聪慧人士对AI Agent能力的认知差异，认为部分人难以接纳AI超越人类的可能性。反映对AI时代范式转变的思考。",
+    "topic": "Agent,AI",
+    "heat": 68,
+    "url": "https://x.com/rauchg/status/2127185069630713936",
+    "source": "X · @rauchg",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2127185069630713936",
+     "handle": "rauchg",
+     "name": "Guillermo Rauch"
+    },
+    "publishedAt": "2026-11-29T23:36:56.000Z",
+    "keys": [
+     "x.com/rauchg/status/2127185069630713936"
+    ]
+   },
+   {
+    "title": "@emollick：AI求解数学问题凸显学术知识吸收困境",
+    "sum": "Left to Solve网站上线后已有多个开放数学问题被AI求解，虽多为小问题，但暴露出一个学术界的系统性问题：没有机制快速吸收和验证新知识，而AI的产出速度将远超现有能力。",
+    "topic": "AI研究",
+    "heat": 62,
+    "url": "https://x.com/emollick/status/2127112175215136807",
+    "source": "X · @emollick",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2127112175215136807",
+     "handle": "emollick",
+     "name": "Ethan Mollick"
+    },
+    "publishedAt": "2026-11-29T18:47:17.000Z",
+    "keys": [
+     "x.com/emollick/status/2127112175215136807"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Anthropic在密码分析领域取得重大突破",
+    "sum": "Anthropic在理论密码分析方面实现重大突破，该成果在HN引发广泛讨论。这反映了AI在基础科学领域的应用潜力和学术界对Anthropic研究能力的关注。",
+    "topic": "Anthropi",
+    "heat": 83,
+    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50691466",
+    "publishedAt": "2026-11-29T19:54:02.000Z",
+    "keys": [
+     "twitter.com/andrewcurran_/status/2127127873802911864"
+    ]
+   },
+   {
+    "title": "MIT密码学研讨会讨论Anthropic研究成果",
+    "sum": "MIT举办密码学研讨会，专门讨论Anthropic的密码分析突破。表明该研究成果在学术界引发重视。",
+    "topic": "Anthropi",
+    "heat": 68,
+    "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50692564",
+    "publishedAt": "2026-11-29T21:46:02.000Z",
+    "keys": [
+     "github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+    ]
+   },
+   {
+    "title": "Anthropic暂停前沿模型预训练转向安全",
+    "sum": "Anthropic宣布推迟下一代模型预训练至少6周，转移100多名员工到安全团队。CEO Amodei同时推动AI立法，包括政府模型发布否决权和60-90天强制等待期。",
+    "topic": "AI安全、监管",
+    "heat": 51,
+    "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-11-30T14:55:18.000Z",
+    "keys": [
+     "the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation"
+    ]
+   },
+   {
+    "title": "Anthropic推迟下一代模型预训练",
+    "sum": "Anthropic将下一代AI模型的预训练推迟六周，CEO Amodei呼吁立法放缓前沿开发，但业界对其游说活动和草案法案持质疑态度。",
+    "topic": "模型开发",
+    "heat": 49,
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-11-30T15:59:45.000Z",
+    "keys": [
+     "techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier"
+    ]
+   },
+   {
+    "title": "Google与Molecule.one用AI发现新化学反应",
+    "sum": "Google和Molecule.one利用AI发现了具有商业价值的化学反应，展示了自动化实验室在药物发现和材料科学领域的潜力，预示AI在科学研究中的突破应用。",
+    "topic": "AI科学发现",
+    "heat": 47,
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-11-30T17:00:00.000Z",
+    "keys": [
+     "techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "用Gemini编写权重的LLM原型",
+    "sum": "开发者用Gemini 4作为初始权重代码生成器，构建LLM原型，97%字节由AI生成。展示AI在模型开发中的新应用思路。",
+    "topic": "Gemini,模",
+    "heat": 64,
+    "url": "https://weights-as-code.pages.dev/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50699217",
+    "publishedAt": "2026-11-30T13:00:19.000Z",
+    "keys": [
+     "weights-as-code.pages.dev"
+    ]
+   },
+   {
+    "title": "众包AI Agent求解P vs NP问题",
+    "sum": "项目尝试用众包AI Agent来探索P等于NP问题，展示AI在理论计算机科学中的应用尝试。",
+    "topic": "Agent,计算",
+    "heat": 54,
+    "url": "https://pequalnp.com/pnp",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50687817",
+    "publishedAt": "2026-11-29T13:43:04.000Z",
+    "keys": [
+     "pequalnp.com/pnp"
+    ]
+   },
+   {
+    "title": "Gemma 3本地Windows推理工具",
+    "sum": "开源项目提供Gemma 3在Windows本地部署的CUDA推理工具，支持FP8量化。便利开发者本地测试和使用。",
+    "topic": "开源模型,推理优",
+    "heat": 54,
+    "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-30T02:41:13.000Z",
+    "keys": [
+     "github.com/chunkbuffer/gemma-3-local-ai-win64",
+     "github.com/elderrampart/automatic1111-local-ai",
+     "github.com/umbercellar/fish-speech-local-ai",
+     "github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
+     "github.com/herongcc/kohya-ss-gui-local-ai-win64",
+     "github.com/memoize48507/topaz-video-ai-local"
+    ]
+   },
+   {
+    "title": "@rauchg：UI SDK创意应用超预期",
+    "sum": "@rauchg评价UI SDK在创意应用中表现超出预期。展示开发者工具在AI应用创新中的潜力。",
+    "topic": "开发工具,UI生",
+    "heat": 52,
+    "url": "https://x.com/rauchg/status/2127116788391616847",
+    "source": "X · @rauchg",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2127116788391616847",
+     "handle": "rauchg",
+     "name": "Guillermo Rauch"
+    },
+    "publishedAt": "2026-11-29T19:05:36.000Z",
+    "keys": [
+     "x.com/rauchg/status/2127116788391616847"
+    ]
+   },
+   {
+    "title": "开源视频去水印工具支持AI批量处理",
+    "sum": "GitHub开源项目提供AI驱动的视频水印去除、字幕移除功能，支持批量处理抖音、YouTube等平台内容，使用视频修复技术实现无痕编辑。",
+    "topic": "视频编辑",
+    "heat": 49,
+    "url": "https://github.com/xuliang2024/video-watermark-remover",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T22:48:47.000Z",
+    "keys": [
+     "github.com/xuliang2024/video-watermark-remover"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "EponaX：自动驾驶世界-行动模型部署方案",
+    "sum": "EponaX论文介绍了如何在实车部署世界-行动模型，解决多摄像头处理和算力约束问题。针对自动驾驶的实际部署挑战提供创新方案。",
+    "topic": "世界模型,自动驾",
+    "heat": 67,
+    "url": "https://huggingface.co/papers/2611.35081",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.35081"
+    ]
+   },
+   {
+    "title": "LongWM-Bench：长时间交互世界模型基准",
+    "sum": "LongWM-Bench基准测试评估世界模型在60-180秒长期交互中的稳定性，包含300个任务。为长期视觉理解和控制能力提供量化评测。",
+    "topic": "世界模型,基准测",
+    "heat": 57,
+    "url": "https://huggingface.co/papers/2611.36088",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-25T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.36088"
+    ]
+   },
+   {
+    "title": "REE：AI科研Agent能力评测基准",
+    "sum": "REE基准测试AI Agent的科学研究能力，提出开放性研究问题并评测改进幅度。为autonomous research agent提供标准化评测。",
+    "topic": "Agent评测,",
+    "heat": 57,
+    "url": "https://huggingface.co/papers/2611.34646",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.34646"
+    ]
+   },
+   {
+    "title": "Maco-RL：混合任务强化学习扩展方案",
+    "sum": "Maco-RL框架通过混合任务强化学习直接训练统一策略，支持跨域能力扩展。解决Agent在多任务场景下的稳定性和算力分配问题。",
+    "topic": "强化学习,Age",
+    "heat": 55,
+    "url": "https://huggingface.co/papers/2611.34703",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-25T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.34703"
+    ]
+   },
+   {
+    "title": "循环模型的快速多令牌预测方法",
+    "sum": "论文研究循环模型实现快速多令牌预测的机制。为加速LLM推理提供新思路。",
+    "topic": "推理加速,多令牌",
+    "heat": 55,
+    "url": "https://arxiv.org/abs/2611.33896",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50694426",
+    "publishedAt": "2026-11-30T01:08:47.000Z",
+    "keys": [
+     "arxiv.org/abs/2611.33896"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 14,
+  "co": 17,
+  "prod": 17,
+  "paper": 27
+ }
+}

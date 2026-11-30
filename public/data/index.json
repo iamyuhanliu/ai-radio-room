@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T14:26:34.987Z",
+ "updatedAt": "2026-11-30T17:10:41.672Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -367,6 +367,22 @@
    "head": {
     "title": "@amasad：Claude 能力降级数据确凿令人担忧",
     "cat": "kol"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "raw": {
+    "kol": 14,
+    "co": 17,
+    "prod": 17,
+    "paper": 27
+   },
+   "total": 75,
+   "big": false,
+   "keyword": "Anthropi",
+   "head": {
+    "title": "Anthropic在密码分析领域取得重大突破",
+    "cat": "co"
    }
   }
  ]
