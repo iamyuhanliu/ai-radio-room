@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T00:04:30.773Z",
+ "items": {
+  "kol": [
+   {
+    "title": "DoorDash将LLM搜索成本降低98%",
+    "sum": "DoorDash分享优化LLM搜索成本的实践案例，实现大幅成本削减同时保持准确度，提供可参考的工程经验。",
+    "topic": "成本优化,搜索系",
+    "heat": 72,
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50703563",
+    "publishedAt": "2026-11-30T18:11:45.000Z",
+    "keys": [
+     "careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy"
+    ]
+   },
+   {
+    "title": "@rauchg：Gemini在AI网关市场攻占份额",
+    "sum": "Vercel AI Gateway数据显示，Gemini正在侵蚀OpenAI和Anthropic在该平台的花费占比。反映大模型市场竞争格局的新变化。",
+    "topic": "大模型竞争、市场",
+    "heat": 67,
+    "url": "https://x.com/rauchg/status/2127790057893601331",
+    "source": "X · @rauchg",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2127790057893601331",
+     "handle": "rauchg",
+     "name": "Guillermo Rauch"
+    },
+    "publishedAt": "2026-12-01T15:40:56.000Z",
+    "keys": [
+     "x.com/rauchg/status/2127790057893601331"
+    ]
+   },
+   {
+    "title": "Claude缓存成本对比GPT的影响分析",
+    "sum": "分析Claude 5分钟缓存与GPT 30分钟缓存的成本差异，涉及LLM实际使用成本优化的实践经验。",
+    "topic": "成本优化,缓存机",
+    "heat": 65,
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50717029",
+    "publishedAt": "2026-12-01T16:27:59.000Z",
+    "keys": [
+     "requesty.ai/blog/claude-5-minute-prompt-cache"
+    ]
+   },
+   {
+    "title": "@levelsio：AI时代的转型期预期",
+    "sum": "分享对AI时代过渡期的思考，预期5-20年重塑就业市场，认为这是转型元年，提醒关注长期社会影响。",
+    "topic": "AI趋势,社会影",
+    "heat": 61,
+    "url": "https://x.com/levelsio/status/2127832171171946553",
+    "source": "X · @levelsio",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2127832171171946553",
+     "handle": "levelsio",
+     "name": "@levelsio"
+    },
+    "publishedAt": "2026-12-01T18:28:17.000Z",
+    "keys": [
+     "x.com/levelsio/status/2127832171171946553"
+    ]
+   },
+   {
+    "title": "@levelsio：Google推Antigravity CLI对标Claude Code",
+    "sum": "Google发布Antigravity CLI工具对标Claude Code功能，免费用户可尝试，标志大厂积极跟进代码生成能力。",
+    "topic": "代码助手,产品竞",
+    "heat": 59,
+    "url": "https://x.com/levelsio/status/2127780455626014983",
+    "source": "X · @levelsio",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2127780455626014983",
+     "handle": "levelsio",
+     "name": "@levelsio"
+    },
+    "publishedAt": "2026-12-01T15:02:47.000Z",
+    "keys": [
+     "x.com/levelsio/status/2127780455626014983"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Anthropic在繁忙期暂停用户账户",
+    "sum": "某服务在业务高峰期被Anthropic暂停，引发用户讨论，涉及API政策和用户权益问题。",
+    "topic": "API政策,服务",
+    "heat": 71,
+    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50716345",
+    "publishedAt": "2026-12-01T15:41:50.000Z",
+    "keys": [
+     "weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year"
+    ]
+   },
+   {
+    "title": "Anthropic完成IPO定价",
+    "sum": "Anthropic宣布首次公开募股（IPO）定价，标志着这家AI安全公司成为独立上市企业，进一步推动AI行业的商业化发展。",
+    "topic": "融资、IPO、企",
+    "heat": 58,
+    "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+    "source": "Anthropic",
+    "alsoBy": [],
+    "publishedAt": null,
+    "keys": [
+     "anthropic.com/news/anthropic-prices-initial-public-offering"
+    ]
+   },
+   {
+    "title": "NVIDIA Vera Rubin超算将于2027年送入太空轨道",
+    "sum": "NVIDIA将与SpaceX合作，2027年发射Kyber Galaxy轨道超级计算机系统（基于Vera Rubin NVL72平台），用于太空计算应用，标志着美国在轨计算能力建设的新进展。",
+    "topic": "超算、物理AI、",
+    "heat": 54,
+    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+    "source": "NVIDIA",
+    "alsoBy": [],
+    "publishedAt": "2026-12-01T22:12:59.000Z",
+    "keys": [
+     "blogs.nvidia.com/blog/ian-buck-gtc-dc-26"
+    ]
+   },
+   {
+    "title": "NVIDIA Groq 3 LPX突破量子纠错算法性能",
+    "sum": "NVIDIA研究显示，Groq 3 LPX系统在量子纠错解码算法上实现5倍精度提升和14倍速度提升，为实用量子超级计算机建设提供新突破。",
+    "topic": "量子计算、纠错、",
+    "heat": 50,
+    "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+    "source": "NVIDIA",
+    "alsoBy": [],
+    "publishedAt": "2026-12-01T10:00:02.000Z",
+    "keys": [
+     "blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction"
+    ]
+   },
+   {
+    "title": "Amazon开源模型接入Vercel AI Gateway",
+    "sum": "Vercel宣布将采用Amazon开源权重的AI模型并通过Vercel AI Gateway提供服务。这是Amazon与Vercel生态合作的具体体现，为开发者提供开源模型的便利部署选项。",
+    "topic": "开源模型,推理平",
+    "heat": 49,
+    "url": "https://x.com/rauchg/status/2127848599102857551",
+    "source": "X · @rauchg",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2127848599102857551",
+     "handle": "rauchg",
+     "name": "Guillermo Rauch"
+    },
+    "publishedAt": "2026-12-01T19:33:34.000Z",
+    "keys": [
+     "x.com/rauchg/status/2127848599102857551"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Amazon发布首个开权重模型Ergo",
+    "sum": "Amazon推出Ergo开权重大模型，主打高效低成本，已在HuggingFace发布，标志Amazon进入开源模型竞争领域。",
+    "topic": "开源模型,成本效",
+    "heat": 86,
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50718402",
+    "publishedAt": "2026-12-01T17:52:30.000Z",
+    "keys": [
+     "aboutamazon.com/amazon-ergo"
+    ]
+   },
+   {
+    "title": "CrowdGPT：众包协作训练AI",
+    "sum": "CrowdGPT通过众包方式实现协作式AI训练，探索新型模型训练范式，在社区获得关注。",
+    "topic": "众包,模型训练",
+    "heat": 75,
+    "url": "https://www.crowdgpt.net/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50705136",
+    "publishedAt": "2026-11-30T19:48:01.000Z",
+    "keys": [
+     "crowdgpt.net"
+    ]
+   },
+   {
+    "title": "Hetzner推出推理API服务",
+    "sum": "Hetzner云基础设施提供商推出推理API，为用户提供模型部署和推理服务。",
+    "topic": "云计算,推理服务",
+    "heat": 70,
+    "url": "https://www.hetzner.com/ai/inference-api/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50712416",
+    "publishedAt": "2026-12-01T08:51:47.000Z",
+    "keys": [
+     "hetzner.com/ai/inference-api"
+    ]
+   },
+   {
+    "title": "同态加密Llama模型实现隐私推理",
+    "sum": "利用同态加密技术实现Llama 3.1 8B的隐私推理，速度达1.7 tokens/秒，兼顾安全性与性能。",
+    "topic": "隐私计算,加密",
+    "heat": 67,
+    "url": "https://bel.belfortlabs.com/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50707490",
+    "publishedAt": "2026-11-30T22:27:19.000Z",
+    "keys": [
+     "bel.belfortlabs.com"
+    ]
+   },
+   {
+    "title": "Clara：为AI编码Agent优化的项目管理工具",
+    "sum": "Clara是一个开源项目管理平台，特别为与编码Agent协作的团队设计。支持Markdown看板、CLI、Web界面和MCP集成，让Agent和人类可以在同一套系统中协作。",
+    "topic": "Agent工具、",
+    "heat": 64,
+    "url": "https://github.com/sherwinvishesh/clara",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-26T23:46:06.000Z",
+    "keys": [
+     "github.com/sherwinvishesh/clara"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "Anthropic格密码学研究初步评估",
+    "sum": "Anthropic对格密码学的研究发现获得广泛关注，这是后量子密码学领域的重要研究方向，涉及AI时代密码安全的关键议题。",
+    "topic": "密码学,安全",
+    "heat": 84,
+    "url": "https://cirg.org/statements/1/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50707834",
+    "publishedAt": "2026-11-30T22:55:32.000Z",
+    "keys": [
+     "cirg.org/statements/1"
+    ]
+   },
+   {
+    "title": "NL2Repo-Pro：多语言生产级库开发基准",
+    "sum": "新基准用于评估编码Agent从自然语言需求构建完整代码库的能力。解决依赖性需求和增量交付验证的评估难题，推进Agent在真实工程中的应用。",
+    "topic": "编码Agent、",
+    "heat": 60,
+    "url": "https://huggingface.co/papers/2611.38050",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.38050"
+    ]
+   },
+   {
+    "title": "流式交互视频生成的语义演化框架",
+    "sum": "提出Semantic Forcing框架实现流式交互式视频生成，通过高层语义演化建模和长视野规划改进视频连贯性。",
+    "topic": "视频生成,扩散模",
+    "heat": 59,
+    "url": "https://huggingface.co/papers/2611.41909",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-29T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.41909"
+    ]
+   },
+   {
+    "title": "视频推理中时间定位的作用研究",
+    "sum": "研究时间定位推理(TGR)在视频问答中的实际作用，通过ReliaNeedle基准评估模型对视觉证据的依赖程度。",
+    "topic": "视频理解,评估方",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2611.37452",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-26T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.37452"
+    ]
+   },
+   {
+    "title": "Granite Docling V2：文档理解视觉语言模型",
+    "sum": "IBM开源的轻量级VLM，将文档图像直接转换为结构化DocLang标记。保留原文档的排版结构和阅读顺序，优化文档智能处理能力。",
+    "topic": "文档理解、开源模",
+    "heat": 57,
+    "url": "https://huggingface.co/papers/2611.37727",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-26T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.37727"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 15,
+  "co": 35,
+  "prod": 19,
+  "paper": 23
+ }
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T17:10:41.672Z",
+ "updatedAt": "2026-12-02T00:04:30.774Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -383,6 +383,22 @@
    "head": {
     "title": "Anthropic在密码分析领域取得重大突破",
     "cat": "co"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "raw": {
+    "kol": 15,
+    "co": 35,
+    "prod": 19,
+    "paper": 23
+   },
+   "total": 92,
+   "big": false,
+   "keyword": "开源模型,成本效",
+   "head": {
+    "title": "Amazon发布首个开权重模型Ergo",
+    "cat": "prod"
    }
   }
  ]
