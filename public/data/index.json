@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T00:04:30.774Z",
+ "updatedAt": "2026-12-03T05:20:43.464Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -398,6 +398,22 @@
    "keyword": "开源模型,成本效",
    "head": {
     "title": "Amazon发布首个开权重模型Ergo",
+    "cat": "prod"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "raw": {
+    "kol": 9,
+    "co": 28,
+    "prod": 18,
+    "paper": 29
+   },
+   "total": 84,
+   "big": false,
+   "keyword": "生物医药,AI应",
+   "head": {
+    "title": "CellGemma：加速癌症新疗法发现的AI模型",
     "cat": "prod"
    }
   }

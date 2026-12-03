@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T05:20:43.463Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@levelsio：EU AI Act或致欧洲AI产业衰退",
+    "sum": "levelsio评论EU AI Act过度监管导致欧洲AI产业竞争力下降，错失地缘政治重要性的AI浪潮。指出AI令牌支出替代工程师薪资，经济动能向海外转移。",
+    "topic": "AI政策,地缘政",
+    "heat": 63,
+    "url": "https://x.com/levelsio/status/2128065676262957509",
+    "source": "X · @levelsio",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2128065676262957509",
+     "handle": "levelsio",
+     "name": "@levelsio"
+    },
+    "publishedAt": "2026-12-02T09:56:09.000Z",
+    "keys": [
+     "x.com/levelsio/status/2128065676262957509"
+    ]
+   },
+   {
+    "title": "@Simon Willison：后量子密码升级迫在眉睫",
+    "sum": "Cloudflare CEO Matthew Prince警告亚马逊、Anthropic等七家科技巨头联合声明：须紧急迁移加密系统至后量子（后AI）标准。暗示某重大安全威胁。",
+    "topic": "网络安全,量子计",
+    "heat": 46,
+    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "source": "Simon Willison",
+    "alsoBy": [],
+    "publishedAt": "2026-12-03T05:06:41.000Z",
+    "keys": [
+     "simonwillison.net/2026/dec/3/matthew-prince"
+    ]
+   },
+   {
+    "title": "@mitchellh：谈论品味、AI和工程实践",
+    "sum": "Mitchell Hashimoto在播客中讨论了品味、Ghostty、Rex以及AI等话题。从资深工程师视角分享对AI发展和软件设计的看法。",
+    "topic": "AI应用,工程实",
+    "heat": 45,
+    "url": "https://x.com/mitchellh/status/2128231479369207842",
+    "source": "X · @mitchellh",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2128231479369207842",
+     "handle": "mitchellh",
+     "name": "Mitchell Hashimoto"
+    },
+    "publishedAt": "2026-12-02T20:54:59.000Z",
+    "keys": [
+     "x.com/mitchellh/status/2128231479369207842"
+    ]
+   },
+   {
+    "title": "@George Hotz：当前AI编程能力已超越我",
+    "sum": "知名黑客George Hotz承认AI模型如Astra 6.2、Gemini Neon等的代码编写能力已超越自己，改口承认AI比他更聪明。这与其半年前批评编码智能体浪费成本的立场形成对比。",
+    "topic": "代码生成,AI能",
+    "heat": 45,
+    "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T20:37:49.000Z",
+    "keys": [
+     "the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake"
+    ]
+   },
+   {
+    "title": "@hwchase17：知识工厂框架推进",
+    "sum": "LangChain团队推进知识工厂框架落地，收集客户反馈并举办专题研讨会。反映AI应用架构的实践进展。",
+    "topic": "Agent,应用",
+    "heat": 40,
+    "url": "https://x.com/hwchase17/status/2128215609968353549",
+    "source": "X · @hwchase17",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2128215609968353549",
+     "handle": "hwchase17",
+     "name": "Harrison Chase"
+    },
+    "publishedAt": "2026-12-02T19:51:56.000Z",
+    "keys": [
+     "x.com/hwchase17/status/2128215609968353549"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Google发布Gemini 4 Live及实时翻译功能",
+    "sum": "Google推出Gemini 4 Live和Gemini 4 Live Translate，提供实时对话AI能力、2000+预设语音、3倍更快音频响应和自定义语音复制等功能。已在Gemini API中可用，代表实时对话AI的重要进展。",
+    "topic": "大模型,实时AI",
+    "heat": 73,
+    "url": "https://x.com/OfficialLoganK/status/2128177250336166383",
+    "source": "X · @OfficialLoganK",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2128177250336166383",
+     "handle": "OfficialLoganK",
+     "name": "Logan Kilpatrick"
+    },
+    "publishedAt": "2026-12-02T17:19:30.000Z",
+    "keys": [
+     "x.com/officiallogank/status/2128177250336166383"
+    ]
+   },
+   {
+    "title": "英伟达CEO黄仁勋作证：芯片流向中国",
+    "sum": "黄仁勋在12小时闭门听证会上承认芯片转向中国的情况，并透露JD Vance曾施压其重返英伟达董事会。事件涉及国家安全和公司治理。",
+    "topic": "芯片,国家安全,",
+    "heat": 51,
+    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T16:55:23.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
+    ]
+   },
+   {
+    "title": "NVIDIA发布物理AI机器人模型和芯片",
+    "sum": "NVIDIA副总裁在GTC大会宣布开源人形机器人和导航模型，并推出安全认证机器人芯片。标志物理AI成为下一代技术浪潮。",
+    "topic": "机器人,物理AI",
+    "heat": 50,
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "source": "NVIDIA",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T01:19:00.000Z",
+    "keys": [
+     "blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian"
+    ]
+   },
+   {
+    "title": "Google发布Gemini 4 Live语音模型，响应速度提升3倍",
+    "sum": "Google推出Gemini 4 Live和Gemini 4 Live Translate两款实时音频模型，响应延迟从1.2秒降至0.39秒，速度提升3倍以上。新模型支持无提示主动发言，在客服基准测试中排名第四。",
+    "topic": "多模态模型,语音",
+    "heat": 49,
+    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "source": "Ars Technica",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T19:21:36.000Z",
+    "keys": [
+     "arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+    ]
+   },
+   {
+    "title": "八家科技巨头支持后量子密码学标准",
+    "sum": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI和Oracle联合声明支持NIST的后量子密码学标准。应对量子计算对现有密码学的威胁。",
+    "topic": "安全,行业合作",
+    "heat": 48,
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "source": "OpenAI",
+    "alsoBy": [
+     "Anthropic"
+    ],
+    "publishedAt": "2026-12-02T08:00:00.000Z",
+    "keys": [
+     "openai.com/index/joint-statement-post-quantum-cryptography",
+     "anthropic.com/news/joint-statement-post-quantum-cryptography"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "CellGemma：加速癌症新疗法发现的AI模型",
+    "sum": "CellGemma 是一个专为生物医学领域设计的AI模型，旨在加速新型癌症治疗药物的发现过程。该项目将基础AI能力应用于医药研究，具有重要的现实应用价值。",
+    "topic": "生物医药,AI应",
+    "heat": 74,
+    "url": "https://deepmind.google/models/gemma/cellgemma/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50726701",
+    "publishedAt": "2026-12-02T08:41:23.000Z",
+    "keys": [
+     "deepmind.google/models/gemma/cellgemma"
+    ]
+   },
+   {
+    "title": "Forma：为AI Agent优化的Rust版Blender",
+    "sum": "wrong-nebula/forma 是用纯Rust重写的1.2MB轻量级Blender，包含3D建模引擎、CLI和MCP服务器，为AI Agent提供3D设计能力。这是针对Agent工具链的创新尝试。",
+    "topic": "Agent,3D",
+    "heat": 69,
+    "url": "https://github.com/wrong-nebula/forma",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T18:09:07.000Z",
+    "keys": [
+     "github.com/wrong-nebula/forma"
+    ]
+   },
+   {
+    "title": "Truss：为Agent编写软件优化的编程语言",
+    "sum": "Truss 是一门针对AI Agent生成代码优化设计的编程语言，旨在让Agent能更有效地编写和管理软件。这是适应AI自主编程发展的新型编程语言探索。",
+    "topic": "Agent,编程",
+    "heat": 66,
+    "url": "https://github.com/finiteloop/truss",
+    "source": "Hacker News",
+    "alsoBy": [
+     "GitHub"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50733838",
+    "publishedAt": "2026-12-02T18:51:35.000Z",
+    "keys": [
+     "github.com/finiteloop/truss"
+    ]
+   },
+   {
+    "title": "unprompted：AI编码Agent的网页设计引擎",
+    "sum": "为AI编码Agent设计的艺术指导型网页设计引擎，包含6种WCAG原型、Tailwind v4导出、25条规则CLI门卫和5工具MCP服务器，可防止低质生成。",
+    "topic": "代码助手, 工具",
+    "heat": 58,
+    "url": "https://github.com/mocasus/unprompted",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-29T15:09:21.000Z",
+    "keys": [
+     "github.com/mocasus/unprompted"
+    ]
+   },
+   {
+    "title": "yoji：Agent工作空间管理工具",
+    "sum": "轻量级Agent工作空间，整合任务管理和上下文信息。帮助用户在单一界面管理Agent工作流，提高效率。",
+    "topic": "Agent, 工",
+    "heat": 55,
+    "url": "https://github.com/firecrawl/yoji",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-27T22:17:06.000Z",
+    "keys": [
+     "github.com/firecrawl/yoji"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "用Agent和形式验证发现更快的量子算法",
+    "sum": "研究展示如何通过AI Agent和形式验证技术来发现性能更优的量子算法。融合AI与量子计算研究的创新方向。",
+    "topic": "量子计算,Age",
+    "heat": 57,
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50731215",
+    "publishedAt": "2026-12-02T16:20:23.000Z",
+    "keys": [
+     "deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
+    ]
+   },
+   {
+    "title": "Beers：视觉语言模型的像素空间生成方法",
+    "sum": "Beers是一个端到端的统一多模态模型，直接在预训练的视觉编码器和语言骨干基础上实现图像生成，无需独立扩散模型。在视觉生成方面取得新进展。",
+    "topic": "视觉生成,多模态",
+    "heat": 54,
+    "url": "https://huggingface.co/papers/2612.03216",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-01T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.03216"
+    ]
+   },
+   {
+    "title": "GameBench：LLM游戏开发能力基准测试",
+    "sum": "3AGameFactory-GameBench是首个全周期游戏开发基准，评估LLM完整游戏创建能力。解决了端到端游戏生成评估的难题。",
+    "topic": "游戏生成,LLM",
+    "heat": 54,
+    "url": "https://huggingface.co/papers/2612.01413",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-30T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.01413"
+    ]
+   },
+   {
+    "title": "FrontierCS 2：Agent改进已发表论文",
+    "sum": "伯克利发起FrontierCS 2基准，AI Agent在48篇已发表论文中成功改进28篇的核心贡献。展示前沿Agent的研究能力进展。",
+    "topic": "Agent,评测",
+    "heat": 54,
+    "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "source": "Berkeley AI Research",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "keys": [
+     "bair.berkeley.edu/blog/2026/12/02/fcs2"
+    ]
+   },
+   {
+    "title": "群体进化：Agent多智能体科研发现系统",
+    "sum": "多Agent科学发现系统，通过同伴评审机制自动验证研究成果。每个Agent提出和评审结果，三个盲审Agent检验声称与证据，建立科学成果库。",
+    "topic": "Agent, 科",
+    "heat": 52,
+    "url": "https://huggingface.co/papers/2612.00750",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-30T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.00750"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 9,
+  "co": 28,
+  "prod": 18,
+  "paper": 29
+ }
+}
