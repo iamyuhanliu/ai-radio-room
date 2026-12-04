@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T05:20:43.464Z",
+ "updatedAt": "2026-12-04T06:12:10.869Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -414,6 +414,22 @@
    "keyword": "生物医药,AI应",
    "head": {
     "title": "CellGemma：加速癌症新疗法发现的AI模型",
+    "cat": "prod"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "raw": {
+    "kol": 7,
+    "co": 31,
+    "prod": 20,
+    "paper": 26
+   },
+   "total": 84,
+   "big": false,
+   "keyword": "开源模型,欧洲,",
+   "head": {
+    "title": "Prelude 9B：欧洲开源语言模型",
     "cat": "prod"
    }
   }

@@ -1,0 +1,305 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T06:12:10.867Z",
+ "items": {
+  "kol": [
+   {
+    "title": "开源权重模型与闭源模型差距讨论",
+    "sum": "HN 社区讨论开源模型与闭源模型的性能差距，获得 605 点关注和 484 条评论。反映开发者对开源模型发展现状的关切。",
+    "topic": "开源模型,模型对",
+    "heat": 83,
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50748168",
+    "publishedAt": "2026-12-03T16:22:57.000Z",
+    "keys": [
+     "sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+    ]
+   },
+   {
+    "title": "@HN：我离职大厂用 AI Agent 创业做物理引擎",
+    "sum": "23 年硬件工程师分享离职大厂用 LLM Coding Agent 独立开发物理仿真引擎的经历。展现 AI Agent 在工程设计中的实际应用潜力。",
+    "topic": "Agent,应用",
+    "heat": 73,
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50754860",
+    "publishedAt": "2026-12-04T00:55:48.000Z",
+    "keys": [
+     "drawsolve.com/blog/building-with-ai"
+    ]
+   },
+   {
+    "title": "@emollick：最后击败AI的人类",
+    "sum": "分析了Marion Tinsley、Lee Sedol等是人类在特定任务上最后击败最强AI的\"约翰·亨利\"式人物。指出无法在比赛时知道自己是否是这样的角色，但很快会有更多这样的人出现。",
+    "topic": "AI突破",
+    "heat": 47,
+    "url": "https://x.com/emollick/status/2128673975689412611",
+    "source": "X · @emollick",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2128673975689412611",
+     "handle": "emollick",
+     "name": "Ethan Mollick"
+    },
+    "publishedAt": "2026-12-04T02:13:19.000Z",
+    "keys": [
+     "x.com/emollick/status/2128673975689412611"
+    ]
+   },
+   {
+    "title": "@ShayaZarkesh：Anthropic利用OpenAI树敌",
+    "sum": "Anthropic前研究基础设施负责人指控公司将OpenAI妖魔化来为加速发展辩护，导致安全承诺被削弱。他呼吁两家公司直接对话而非公开争执，涉及业界竞争与安全平衡的核心问题。",
+    "topic": "安全文化、企业竞",
+    "heat": 47,
+    "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-03T20:52:29.000Z",
+    "keys": [
+     "the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman"
+    ]
+   },
+   {
+    "title": "@levelsio：Google 模型存在严重问题",
+    "sum": "开发者指出 Google AI 模型存在重大缺陷，导致其缺乏实用性。反映出业界对 Google 模型质量的普遍关切。",
+    "topic": "大模型",
+    "heat": 46,
+    "url": "https://x.com/levelsio/status/2128713573945967014",
+    "source": "X · @levelsio",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2128713573945967014",
+     "handle": "levelsio",
+     "name": "@levelsio"
+    },
+    "publishedAt": "2026-12-04T04:50:40.000Z",
+    "keys": [
+     "x.com/levelsio/status/2128713573945967014"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Google 旧金山举办 Gemini 4 庆祝活动",
+    "sum": "Google 12 月 10 日在旧金山举办 Gemini 4 发布庆祝活动，邀请创业者体验演示。推进 Gemini 在初创生态的推广。",
+    "topic": "Gemini,发",
+    "heat": 66,
+    "url": "https://x.com/OfficialLoganK/status/2128647420531851513",
+    "source": "X · @OfficialLoganK",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2128647420531851513",
+     "handle": "OfficialLoganK",
+     "name": "Logan Kilpatrick"
+    },
+    "publishedAt": "2026-12-04T00:27:48.000Z",
+    "keys": [
+     "x.com/officiallogank/status/2128647420531851513"
+    ]
+   },
+   {
+    "title": "黄仁勋在参议院受质询，信誉遭质疑",
+    "sum": "Nvidia CEO黄仁勋在参议院听证会上受到两党参议员质询，涉及芯片走私中国、与特朗普关系、与前Megaspeed高管的婚外情等问题。",
+    "topic": "芯片",
+    "heat": 51,
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-04T00:35:52.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate"
+    ]
+   },
+   {
+    "title": "英伟达Shainer：网络连接服务器为一体计算机",
+    "sum": "英伟达网络高管Gilad Shainer在GTC大会上阐述了超级智能工厂架构理念，认为多样化硬件组件应被视为统一的计算单元。反映AI基础设施的发展方向。",
+    "topic": "算力、超算、基础",
+    "heat": 49,
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "source": "NVIDIA",
+    "alsoBy": [],
+    "publishedAt": "2026-12-03T23:53:06.000Z",
+    "keys": [
+     "blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer"
+    ]
+   },
+   {
+    "title": "沃伦称黄仁勋作伪证，建议起诉",
+    "sum": "参议院银行委员会民主党领袖沃伦指控Nvidia CEO黄仁勋向国会作伪证，表示将与同事讨论是否向司法部转介以考虑刑事起诉。",
+    "topic": "芯片",
+    "heat": 49,
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-04T00:14:12.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says"
+    ]
+   },
+   {
+    "title": "美国政府警告AI威胁现有加密系统",
+    "sum": "NSA、CISA、ONCD发出联合警告，称AI模型对现有加密构成新风险，部分系统已破解加密数学原理。虽无即时威胁但强烈推动迁移后量子密码学，对手已采集数据待后续解密。",
+    "topic": "量子安全、国家安",
+    "heat": 49,
+    "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-03T10:02:11.000Z",
+    "keys": [
+     "the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Prelude 9B：欧洲开源语言模型",
+    "sum": "新发布的 Prelude 9B 开源欧洲语言模型在 HN 获得 852 点和 213 条评论，成为近期关注热点。该模型针对欧洲语言和应用场景进行优化。",
+    "topic": "开源模型,欧洲,",
+    "heat": 87,
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50749376",
+    "publishedAt": "2026-12-03T17:32:51.000Z",
+    "keys": [
+     "openeurollm.eu/blog/prelude-announcement"
+    ]
+   },
+   {
+    "title": "MiniMax-M4：开源混合专家多模态模型",
+    "sum": "MiniMax 发布 M4 开源权重模型，原生支持多模态混合专家架构。该模型在开源模型中具有竞争力，在 HN 获得 464 点关注和 154 条评论。",
+    "topic": "开源模型,多模态",
+    "heat": 82,
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "source": "Hacker News",
+    "alsoBy": [
+     "GitHub"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50747624",
+    "publishedAt": "2026-12-03T15:52:34.000Z",
+    "keys": [
+     "github.com/minimax-ai/minimax-m4"
+    ]
+   },
+   {
+    "title": "DeepSeek-v4.1-Flash 单卡 RTX 4090 推理",
+    "sum": "748B 参数 DeepSeek 模型实现单张 RTX 4090 显卡推理运行。展示大规模模型本地推理的可行性和优化进展。",
+    "topic": "推理优化,大模型",
+    "heat": 71,
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50751970",
+    "publishedAt": "2026-12-03T20:30:54.000Z",
+    "keys": [
+     "axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    ]
+   },
+   {
+    "title": "Mistral Crash Dynamics 物理模拟工具",
+    "sum": "Mistral 发布 Crashtral 碰撞动力学物理模拟工具。在 GitHub 和 HN 获得关注，展示 AI 模型在物理仿真领域的应用。",
+    "topic": "物理仿真,工具",
+    "heat": 65,
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "source": "Hacker News",
+    "alsoBy": [
+     "Mistral AI"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50745806",
+    "publishedAt": "2026-12-03T14:02:25.000Z",
+    "keys": [
+     "mistral.ai/news/mistral-crash-dynamics"
+    ]
+   },
+   {
+    "title": "ArtexPot：反制黑客Agent的蜜罐项目",
+    "sum": "GitHub 开源项目，通过蜜罐技术反制针对系统的攻击 Agent。可用于安全研究和防御 AI 驱动的自动化攻击，获得 623 星关注。",
+    "topic": "安全防御,Age",
+    "heat": 55,
+    "url": "https://github.com/NebuSec/ArtexPot",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-30T23:33:35.000Z",
+    "keys": [
+     "github.com/nebusec/artexpot"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "WeGen2：统一多模态生成基础模型",
+    "sum": "WeGen2 提出非对称混合 Transformer 架构实现原生像素空间的文本、图像统一生成。首次实现理解和生成的统一多模态基础模型。",
+    "topic": "多模态,生成模型",
+    "heat": 70,
+    "url": "https://huggingface.co/papers/2612.01618",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-30T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.01618"
+    ]
+   },
+   {
+    "title": "Seoul World Model 2：真实城市场景仿真",
+    "sum": "Seoul World Model 2 实现从街景图像生成真实城市完整视角仿真，支持多视角和高度灵活选择。推进真实世界 AI 仿真的实用性。",
+    "topic": "世界模型,仿真,",
+    "heat": 64,
+    "url": "https://huggingface.co/papers/2612.05086",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.05086"
+    ]
+   },
+   {
+    "title": "ScreenSpot-Efficiency：GUI 任务智能体效率评估",
+    "sum": "提出首个以人类效率为基准的 GUI 任务智能体效率评估框架 ScreenSpot-Efficiency。揭示推理延迟与准确率的权衡问题。",
+    "topic": "Agent,评估",
+    "heat": 60,
+    "url": "https://huggingface.co/papers/2611.41659",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-29T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.41659"
+    ]
+   },
+   {
+    "title": "Recurloop Transformer：深度和序列维度权重复用",
+    "sum": "提出在深度和序列两个维度复用权重的 Recurloop Transformer，突破固定参数下的模型效率瓶颈。展示参数高效缩放新方向。",
+    "topic": "高效模型,参数复",
+    "heat": 60,
+    "url": "https://huggingface.co/papers/2612.03907",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-01T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.03907"
+    ]
+   },
+   {
+    "title": "AI 研究前沿发现评估：专家验证框架",
+    "sum": "提出 ML 研究领域 AI 驱动发现的专家验证评估框架。解决 ML 领域缺乏可靠进度验证的问题，为 AI 研究助手奠定基础。",
+    "topic": "Agent,评估",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2612.03329",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-01T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.03329"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 7,
+  "co": 31,
+  "prod": 20,
+  "paper": 26
+ }
+}
