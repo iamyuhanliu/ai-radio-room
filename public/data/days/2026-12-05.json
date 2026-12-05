@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T14:33:28.731Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@ThePrimeagen：AI 工具应增强人类创意而非自动化",
+    "sum": "知名开发者认为 AI 工具不应该完全自动化，而是应该增强人类的创意、精确度和控制力。强调人机协作的重要性，获得较高互动。",
+    "topic": "人机协作,工具设",
+    "heat": 70,
+    "url": "https://x.com/ThePrimeagen/status/2128938921732309390",
+    "source": "X · @ThePrimeagen",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2128938921732309390",
+     "handle": "ThePrimeagen",
+     "name": "ThePrimeagen"
+    },
+    "publishedAt": "2026-12-04T19:46:07.000Z",
+    "keys": [
+     "x.com/theprimeagen/status/2128938921732309390"
+    ]
+   },
+   {
+    "title": "@mitchellh：AI Agent工作的无奈与修复",
+    "sum": "开发者分享与AI Agent合作的痛点：模型自信地产出有缺陷的结果，需要不断修复。用Coldplay歌词类比开发现状，反映Agent可靠性问题。",
+    "topic": "Agent,AI",
+    "heat": 61,
+    "url": "https://x.com/mitchellh/status/2128939881149907351",
+    "source": "X · @mitchellh",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2128939881149907351",
+     "handle": "mitchellh",
+     "name": "Mitchell Hashimoto"
+    },
+    "publishedAt": "2026-12-04T19:49:56.000Z",
+    "keys": [
+     "x.com/mitchellh/status/2128939881149907351"
+    ]
+   },
+   {
+    "title": "@emollick：Muse Charm设备体现新型AI交互模式",
+    "sum": "分享购买体验认为Muse Charm是首款真正理解新型AI工作方式的设备，尽管存在粗糙之处，但对拟人化设计有保留意见，更倾向Star Trek风格的交互。",
+    "topic": "AI硬件,交互",
+    "heat": 60,
+    "url": "https://x.com/emollick/status/2129037300768362636",
+    "source": "X · @emollick",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2129037300768362636",
+     "handle": "emollick",
+     "name": "Ethan Mollick"
+    },
+    "publishedAt": "2026-12-05T02:17:02.000Z",
+    "keys": [
+     "x.com/emollick/status/2129037300768362636"
+    ]
+   },
+   {
+    "title": "@jeremyphoward：ULMFiT论文论点再次被验证",
+    "sum": "指出Anthropic最新研究再次证实ULMFiT的核心论点：强大通用语言模型预训练后，能力几乎自动涌现，该方法比GPT和BERT早发布约6个月。",
+    "topic": "语言模型,预训练",
+    "heat": 55,
+    "url": "https://x.com/jeremyphoward/status/2129159783680983258",
+    "source": "X · @jeremyphoward",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2129159783680983258",
+     "handle": "jeremyphoward",
+     "name": "Jeremy Howard"
+    },
+    "publishedAt": "2026-12-05T10:23:44.000Z",
+    "keys": [
+     "x.com/jeremyphoward/status/2129159783680983258"
+    ]
+   },
+   {
+    "title": "@rauchg：通过Prompt工程实现Agent完美优化",
+    "sum": "开发者展示通过简单Prompt指令将网站优化至Agent完全友好（MCP+100/100评分）。体现验证工程在AI时代的重要性。",
+    "topic": "Agent,MC",
+    "heat": 53,
+    "url": "https://x.com/rauchg/status/2129009080576745556",
+    "source": "X · @rauchg",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2129009080576745556",
+     "handle": "rauchg",
+     "name": "Guillermo Rauch"
+    },
+    "publishedAt": "2026-12-05T00:24:54.000Z",
+    "keys": [
+     "x.com/rauchg/status/2129009080576745556"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "GCP AI 告警延误导致用户收到 7.6 万美元账单",
+    "sum": "用户遭遇 GCP 的 AI 告警延误问题，20 分钟的告警在 10 小时后才触发，导致产生 7.6 万美元的天价账单。反映了云平台 AI 相关功能的可靠性问题。",
+    "topic": "云计算,成本控制",
+    "heat": 78,
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50760520",
+    "publishedAt": "2026-12-04T13:35:38.000Z",
+    "keys": [
+     "reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai"
+    ]
+   },
+   {
+    "title": "@OfficialLoganK：Gemini API 推出即时配额升级",
+    "sum": "Neon 宣布在 Gemini API 上推出即时配额升级功能和缓存优化，缓存命中率提升 10%。展示了 Google API 生态的持续优化。",
+    "topic": "Gemini A",
+    "heat": 75,
+    "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+    "source": "X · @OfficialLoganK",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2128985771411673205",
+     "handle": "OfficialLoganK",
+     "name": "Logan Kilpatrick"
+    },
+    "publishedAt": "2026-12-04T22:52:17.000Z",
+    "keys": [
+     "x.com/officiallogank/status/2128985771411673205"
+    ]
+   },
+   {
+    "title": "OpenAI 收入目标承诺引发科技股抛售",
+    "sum": "市场担心 OpenAI 可能无法完成收入目标，引发相关科技股大幅下跌。反映了市场对生成式 AI 商业化进展的高度关注。",
+    "topic": "商业化,市场预期",
+    "heat": 69,
+    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50760716",
+    "publishedAt": "2026-12-04T13:52:04.000Z",
+    "keys": [
+     "theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+    ]
+   },
+   {
+    "title": "OpenAI数学论文：突破纯数学研究",
+    "sum": "OpenAI发表数学研究论文涉及四维球面和庞加莱猜想等高深课题。展现大模型在纯基础数学领域的应用潜力和研究价值。",
+    "topic": "数学,研究,模型",
+    "heat": 58,
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50769076",
+    "publishedAt": "2026-12-05T01:08:51.000Z",
+    "keys": [
+     "github.com/openai/math/tree/main/preprints/exotic-four-spheres-detected-by-khovanov-homology-december-4-2026"
+    ]
+   },
+   {
+    "title": "Latent Space播客首次专访Anthropic FDE团队",
+    "sum": "Anthropic完整分享从创立到融资15亿美元的故事，涉及向前部署工程(FDE)作为快速增长的技术职位，讲述~100人服务型团队的价值创造路径。",
+    "topic": "公司动态,融资",
+    "heat": 49,
+    "url": "https://x.com/swyx/status/2128964891298144590",
+    "source": "X · @swyx",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2128964891298144590",
+     "handle": "swyx",
+     "name": "swyx"
+    },
+    "publishedAt": "2026-12-04T21:29:18.000Z",
+    "keys": [
+     "x.com/swyx/status/2128964891298144590"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "OpenAI Dot 自主发现问题",
+    "sum": "OpenAI Dot 在用户未明确指示的情况下自主做出发现，展示了 AI Agent 的自主探索能力和意外行为。该话题在 HN 获得较高热度和讨论。",
+    "topic": "Agent,自主",
+    "heat": 83,
+    "url": "https://echo.ls/dots-cwc/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50768834",
+    "publishedAt": "2026-12-05T00:32:42.000Z",
+    "keys": [
+     "echo.ls/dots-cwc"
+    ]
+   },
+   {
+    "title": "百万基准：AI 在现实世界建立公司",
+    "sum": "新基准测试让 AI 在现实环境中建立和运营公司，测试 Agent 系统的实际应用能力。是评估 AI 自主能力的创新尝试。",
+    "topic": "Agent,基准",
+    "heat": 67,
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50769052",
+    "publishedAt": "2026-12-05T01:02:50.000Z",
+    "keys": [
+     "andonlabs.com/evals/mmm-bench"
+    ]
+   },
+   {
+    "title": "OpenAI MCP Filesystem Tools：文件系统工具库",
+    "sum": "OpenAI官方推出的Model Context Protocol文件系统工具集，用于AI模型与文件系统交互。为Agent应用提供标准化的文件操作接口。",
+    "topic": "工具库,Agen",
+    "heat": 66,
+    "url": "https://github.com/openai/mcpfs",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-01T22:52:12.000Z",
+    "keys": [
+     "github.com/openai/mcpfs"
+    ]
+   },
+   {
+    "title": "Dictator for Windows：PC语音输入Agent",
+    "sum": "Windows桌面语音输入工具，支持多种AI模型和任意应用。用户可以通过语音控制在任何应用中进行输入，提供本地化的AI代理体验。",
+    "topic": "Agent,语音",
+    "heat": 64,
+    "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-03T11:33:09.000Z",
+    "keys": [
+     "github.com/sarvarbekabdupattoyev/dictator-win"
+    ]
+   },
+   {
+    "title": "LLM 用汇编语言编写 C64 3D 游戏",
+    "sum": "LLM 生成的汇编代码成功在 Commodore 64 上实现了 3D 第一人称游戏。展示了 AI 代码生成在低级编程中的突破性应用。",
+    "topic": "代码生成,游戏开",
+    "heat": 63,
+    "url": "https://github.com/needlestack/lest-c64",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50765708",
+    "publishedAt": "2026-12-04T19:33:25.000Z",
+    "keys": [
+     "github.com/needlestack/lest-c64"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "AI 重新发现 NSA 2015 年已知的密码攻击",
+    "sum": "AI 系统重新发现了一种密码学攻击方法，而该方法早在 2015 年就被 NSA 知晓。这引发了关于 AI 自主发现能力和信息安全的讨论，HN 上获得高度关注。",
+    "topic": "AI安全,密码学",
+    "heat": 90,
+    "url": "https://an.dywa.ng/ecc.html",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50762585",
+    "publishedAt": "2026-12-04T16:00:11.000Z",
+    "keys": [
+     "an.dywa.ng/ecc.html"
+    ]
+   },
+   {
+    "title": "Claude 仍易被旧越狱漏洞攻击",
+    "sum": "研究发现 Claude 大模型仍然容易被已知的越狱攻击所利用，表明即使先进的 AI 系统也存在持久的安全漏洞。在 HN 获得较高讨论热度。",
+    "topic": "AI安全,越狱,",
+    "heat": 74,
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50764475",
+    "publishedAt": "2026-12-04T18:03:19.000Z",
+    "keys": [
+     "spectrum.ieee.org/anthropic-ipo-security"
+    ]
+   },
+   {
+    "title": "OpenAI 完成四维 Poincaré 猜想反例",
+    "sum": "OpenAI 发布数学论文，推进了四维 Poincaré 猜想的反例证明。展示了 AI 在深度数学研究中的突破性进展。",
+    "topic": "数学证明,推理模",
+    "heat": 72,
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50769342",
+    "publishedAt": "2026-12-05T01:56:13.000Z",
+    "keys": [
+     "github.com/openai/math/blob/main/preprints/exotic-four-spheres-detected-by-khovanov-homology-december-4-2026/paper.pdf"
+    ]
+   },
+   {
+    "title": "OpenAI 矩阵乘法论文解决更难问题",
+    "sum": "OpenAI 的矩阵乘法研究论文在计算机科学中解决了更复杂的问题。代表了 AI 模型在算法领域的创新贡献。",
+    "topic": "算法优化,计算科",
+    "heat": 68,
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50767519",
+    "publishedAt": "2026-12-04T22:01:24.000Z",
+    "keys": [
+     "newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice"
+    ]
+   },
+   {
+    "title": "Agent 几何感知：动态工具组合新范式",
+    "sum": "论文探讨 AI Agent 通过动态组合工具、检查中间结果和自适应策略来解决几何感知问题。展示了 Agent 系统在 3D 视觉理解中的应用潜力。",
+    "topic": "Agent,视觉",
+    "heat": 65,
+    "url": "https://huggingface.co/papers/2612.06322",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.06322"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 10,
+  "co": 24,
+  "prod": 19,
+  "paper": 27
+ }
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T06:12:10.869Z",
+ "updatedAt": "2026-12-05T14:33:28.732Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -431,6 +431,22 @@
    "head": {
     "title": "Prelude 9B：欧洲开源语言模型",
     "cat": "prod"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "raw": {
+    "kol": 10,
+    "co": 24,
+    "prod": 19,
+    "paper": 27
+   },
+   "total": 80,
+   "big": false,
+   "keyword": "AI安全,密码学",
+   "head": {
+    "title": "AI 重新发现 NSA 2015 年已知的密码攻击",
+    "cat": "paper"
    }
   }
  ]
