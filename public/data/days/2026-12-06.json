@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T14:33:37.386Z",
+ "items": {
+  "kol": [
+   {
+    "title": "Agent内存的痛苦教训",
+    "sum": "探讨Agent系统中内存管理的关键挑战。这是Agent架构设计中的重要问题，反映了实践中的经验总结。",
+    "topic": "Agent、架构",
+    "heat": 69,
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50779419",
+    "publishedAt": "2026-12-06T00:06:28.000Z",
+    "keys": [
+     "hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+    ]
+   },
+   {
+    "title": "评论：Anthropic未能践行其理想",
+    "sum": "HN讨论帖批评Anthropic在某些方面未能践行其公开承诺的理想。反映了开发者社区对AI公司价值观和实践一致性的关注。",
+    "topic": "企业文化、伦理",
+    "heat": 67,
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50777628",
+    "publishedAt": "2026-12-05T20:43:01.000Z",
+    "keys": [
+     "lesswrong.com/posts/drj97tmuiwf3e9xya/anthropic-is-not-living-up-to-its-ideals"
+    ]
+   },
+   {
+    "title": "给Claude配备$100无人机的实验",
+    "sum": "开发者将Claude与物理设备（无人机）集成，测试AI Agent的实际控制能力。展示了AI与现实世界交互的新方向。",
+    "topic": "Agent、物理",
+    "heat": 63,
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50778976",
+    "publishedAt": "2026-12-05T23:13:03.000Z",
+    "keys": [
+     "oleksgorpynich.com/blog/claude-drone"
+    ]
+   },
+   {
+    "title": "AI驱动诈骗经济与消费者保护",
+    "sum": "分析AI技术如何被用于诈骗，以及消费者需要哪些保护措施。重要的AI伦理和社会影响研究议题。",
+    "topic": "伦理、安全",
+    "heat": 54,
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50773867",
+    "publishedAt": "2026-12-05T14:23:49.000Z",
+    "keys": [
+     "journals.sagepub.com/doi/10.1177/10949968261487442"
+    ]
+   },
+   {
+    "title": "@PangramAI CEO：AI检测器准确性被过度信任",
+    "sum": "Pangram CEO Max Spero坦言公司AI检测工具准确性有限，在混合人类-AI写作上准确率仅65%。这反映AI检测技术的实际局限性。",
+    "topic": "检测,准确性,工",
+    "heat": 35,
+    "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T11:44:43.000Z",
+    "keys": [
+     "the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Anthropic和OpenAI联合声明：密码学进展",
+    "sum": "Anthropic和OpenAI发布联合声明，讨论近期密码学领域的进展。这反映了两家AI领先企业在基础技术研究上的合作态度，可能涉及AI安全、隐私保护等重要议题。",
+    "topic": "密码学、安全",
+    "heat": 99,
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "source": "Hacker News",
+    "alsoBy": [
+     "OpenAI",
+     "Simon Willison"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50775641",
+    "publishedAt": "2026-12-05T17:22:31.000Z",
+    "keys": [
+     "openai.com/index/joint-statement-recent-advances-cryptography",
+     "simonwillison.net/2026/dec/5/joint-statement-from-openai-and-anthropic",
+     "anthropic.com/news/joint-statement-cryptography"
+    ]
+   },
+   {
+    "title": "巴西向Google追缴YouTube虚假AI医生费用",
+    "sum": "巴西政府因YouTube平台上虚假AI医生内容向Google追责。反映了AI生成内容的监管挑战和AI滥用的社会影响。",
+    "topic": "监管、伦理",
+    "heat": 58,
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50777949",
+    "publishedAt": "2026-12-05T21:20:56.000Z",
+    "keys": [
+     "latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors"
+    ]
+   },
+   {
+    "title": "OpenAI与Anthropic发现互联网加密弱点",
+    "sum": "OpenAI和Anthropic独立发现互联网加密基础中的弱点，已向美国政府披露。两公司确认自身为\"前沿AI企业\"，这反映AI模型在密码分析能力上的突破。",
+    "topic": "安全,密码学,A",
+    "heat": 47,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "source": "The Verge",
+    "alsoBy": [],
+    "publishedAt": "2026-12-05T19:49:32.000Z",
+    "keys": [
+     "theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    ]
+   },
+   {
+    "title": "OpenAI与Anthropic披露密码学漏洞非即时威胁",
+    "sum": "OpenAI和Anthropic联合声明确认其未发布的AI模型发现互联网加密弱点，但表示这些漏洞不构成直接威胁。两公司计划于2027年中期过渡到NIST后量子标准。",
+    "topic": "安全,密码学,模",
+    "heat": 45,
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-05T20:22:40.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
+    ]
+   },
+   {
+    "title": "OpenAI和Anthropic确认发现加密漏洞2027升级",
+    "sum": "OpenAI和Anthropic正式确认未发布模型发现互联网加密弱点，并公布具体时间表：两公司计划2027年中期过渡到NIST后量子标准。",
+    "topic": "安全,密码学,规",
+    "heat": 44,
+    "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-05T20:04:56.000Z",
+    "keys": [
+     "the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Mistral Vibe：大型代码库编码Agent",
+    "sum": "Mistral发布Vibe，一款针对大型代码库优化的编码Agent工具。该产品展示了AI代码助手在处理复杂代码库方面的新能力，对开发者效率提升有实际意义。",
+    "topic": "代码助手、Age",
+    "heat": 72,
+    "url": "https://mistral.ai/products/vibe/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50774578",
+    "publishedAt": "2026-12-05T15:38:36.000Z",
+    "keys": [
+     "mistral.ai/products/vibe"
+    ]
+   },
+   {
+    "title": "Blender AI MCP插件：3D创意Agent",
+    "sum": "为Blender开发的AI助手MCP服务器，支持多Agent工作流、视觉聊天和场景工具。展示AI与专业3D软件深度集成的新可能。",
+    "topic": "Agent、创意",
+    "heat": 63,
+    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-04T15:18:15.000Z",
+    "keys": [
+     "github.com/okimesem1983/blender-ai-mcp-addon"
+    ]
+   },
+   {
+    "title": "Skills：Agent工作流构建框架",
+    "sum": "开源项目展示用Agent制作各类产品和功能。反映Agent技术向通用应用工具发展的趋势。",
+    "topic": "Agent、开源",
+    "heat": 58,
+    "url": "https://github.com/ibelick/skills",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-11-30T08:15:42.000Z",
+    "keys": [
+     "github.com/ibelick/skills"
+    ]
+   },
+   {
+    "title": "vibeOS：LLM生成的Rust OS",
+    "sum": "完全由LLM编写的ARM64操作系统，具有桌面环境且内核仅739KB。展示AI代码生成在系统级编程中的潜能。",
+    "topic": "代码生成、开源",
+    "heat": 56,
+    "url": "https://github.com/DimitriFourny/vibeOS",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-04T07:40:42.000Z",
+    "keys": [
+     "github.com/dimitrifourny/vibeos"
+    ]
+   },
+   {
+    "title": "Keystone：UniFi Protect本地AI扩展",
+    "sum": "开源项目为UniFi摄像头系统添加本地AI能力，支持自然语言搜索和事件识别。展示边缘AI在安防领域的应用。",
+    "topic": "边缘AI、开源",
+    "heat": 55,
+    "url": "https://github.com/seeARMS/keystone",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-01T19:40:17.000Z",
+    "keys": [
+     "github.com/seearms/keystone"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "EviPilot：视觉推理驱动的具身Agent",
+    "sum": "通过证据驱动的后训练方法，让VLM学会何时调用感知工具、如何整合输出。推进了具身Agent的视觉推理能力。",
+    "topic": "Agent、视觉",
+    "heat": 59,
+    "url": "https://huggingface.co/papers/2612.05163",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.05163"
+    ]
+   },
+   {
+    "title": "PrismGuard：Tool-Using Agent运行时保护",
+    "sum": "提出基于结构化风险信号而非单一判决的Agent保护框架，解决动态风险容错问题。对Agent安全部署具有重要意义。",
+    "topic": "Agent、安全",
+    "heat": 59,
+    "url": "https://huggingface.co/papers/2612.06137",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.06137"
+    ]
+   },
+   {
+    "title": "AnyFlow 2.0：视频扩散蒸馏新方法",
+    "sum": "提出改进的视频扩散蒸馏技术，通过轨迹和分布联合优化，解决少步扩散模型中的多样性丧失问题。推进了高效视频生成模型的研究。",
+    "topic": "视频生成、扩散模",
+    "heat": 56,
+    "url": "https://huggingface.co/papers/2612.05524",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.05524"
+    ]
+   },
+   {
+    "title": "视频编辑的不对称加速方法",
+    "sum": "利用源视频与目标视频的计算需求差异，大幅降低视频编辑模型的计算成本。为实时视频编辑提供新的优化思路。",
+    "topic": "视频编辑、效率",
+    "heat": 54,
+    "url": "https://huggingface.co/papers/2612.06310",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.06310"
+    ]
+   },
+   {
+    "title": "ABot-World-0.5：物理可靠性的规模化",
+    "sum": "结合视频生成和音视频合成模型，构建物理因果关联完整的交互世界模型。推进物理智能和具身AI的发展。",
+    "topic": "世界模型、物理推",
+    "heat": 53,
+    "url": "https://huggingface.co/papers/2612.05986",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.05986"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 6,
+  "co": 9,
+  "prod": 18,
+  "paper": 24
+ }
+}

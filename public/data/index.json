@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T14:33:28.732Z",
+ "updatedAt": "2026-12-06T14:33:37.387Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -447,6 +447,22 @@
    "head": {
     "title": "AI 重新发现 NSA 2015 年已知的密码攻击",
     "cat": "paper"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "raw": {
+    "kol": 6,
+    "co": 9,
+    "prod": 18,
+    "paper": 24
+   },
+   "total": 57,
+   "big": true,
+   "keyword": "密码学、安全",
+   "head": {
+    "title": "Anthropic和OpenAI联合声明：密码学进展",
+    "cat": "co"
    }
   }
  ]
