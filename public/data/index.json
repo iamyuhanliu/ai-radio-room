@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:33:37.387Z",
+ "updatedAt": "2026-12-07T17:19:11.857Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -463,6 +463,22 @@
    "head": {
     "title": "Anthropic和OpenAI联合声明：密码学进展",
     "cat": "co"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "raw": {
+    "kol": 14,
+    "co": 27,
+    "prod": 18,
+    "paper": 21
+   },
+   "total": 80,
+   "big": false,
+   "keyword": "LLM 应用",
+   "head": {
+    "title": "LLM UI 设计的常见问题及避免方法",
+    "cat": "kol"
    }
   }
  ]

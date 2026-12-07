@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T17:19:11.856Z",
+ "items": {
+  "kol": [
+   {
+    "title": "LLM UI 设计的常见问题及避免方法",
+    "sum": "讨论 LLM 应用 UI 设计中的常见陷阱和最佳实践。这是开发者社区高度关注的话题，1000+ 点赞和 341 条评论反映了 LLM 产品设计的实际需求。",
+    "topic": "LLM 应用",
+    "heat": 91,
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "source": "Hacker News",
+    "alsoBy": [
+     "Simon Willison"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50783703",
+    "publishedAt": "2026-12-06T13:36:11.000Z",
+    "keys": [
+     "simonwillison.net/2026/dec/7/llm-ui-smells",
+     "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    ]
+   },
+   {
+    "title": "开源模型作为数学研究助手的可靠性",
+    "sum": "研究如何使开源 LLM 成为数学家的可靠研究助手。960 点赞和 336 条评论显示开发者对模型在专业领域应用的关注。",
+    "topic": "开源模型",
+    "heat": 81,
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50784883",
+    "publishedAt": "2026-12-06T16:04:41.000Z",
+    "keys": [
+     "hy.tencent.ai/research/hymath?langversion=en"
+    ]
+   },
+   {
+    "title": "@讨论者：本地模型已足够好用",
+    "sum": "社区讨论本地部署模型的能力已达到实用级别。610 点赞和 480 条评论反映对本地模型性能的真实评价。",
+    "topic": "本地模型",
+    "heat": 77,
+    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50783316",
+    "publishedAt": "2026-12-06T12:32:50.000Z",
+    "keys": [
+     "potluria.com/blog/local-models-are-good-enough-now"
+    ]
+   },
+   {
+    "title": "@讨论者：自主 Agent 与控制丧失风险",
+    "sum": "探讨 AI Agent 自主性可能带来的不可逆控制风险。140 点赞和 113 条评论反映对 Agent 安全性的关注。",
+    "topic": "AI 安全",
+    "heat": 55,
+    "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50790538",
+    "publishedAt": "2026-12-07T03:10:45.000Z",
+    "keys": [
+     "cnas.org/publications/reports/sovereign-agents"
+    ]
+   },
+   {
+    "title": "@研究者：LLM 蜜罐网络的实践经验",
+    "sum": "分享运营 LLM 蜜罐网络的技术经验和安全发现。对 LLM 安全和滥用防护的实战分析。",
+    "topic": "安全防护",
+    "heat": 48,
+    "url": "https://vectoral.com/blog/llm-honeypot-network",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50787125",
+    "publishedAt": "2026-12-06T20:02:17.000Z",
+    "keys": [
+     "vectoral.com/blog/llm-honeypot-network"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "NSA 拟限制 AI 密码学工作",
+    "sum": "美国国家安全局考虑对 AI 驱动的密码学研究施加限制。这是 AI 政策监管的重要动向，涉及国防和技术安全。",
+    "topic": "政策监管",
+    "heat": 72,
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50787397",
+    "publishedAt": "2026-12-06T20:29:13.000Z",
+    "keys": [
+     "reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06"
+    ]
+   },
+   {
+    "title": "Claude 在生成 bug 报告时消耗用户 token",
+    "sum": "Anthropic 新增功能让 Claude 在生成错误报告时使用用户的 token 额度。542 点赞和 157 条评论显示这引发社区关注，涉及成本和用户体验。",
+    "topic": "API 政策",
+    "heat": 68,
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50788769",
+    "publishedAt": "2026-12-06T22:53:09.000Z",
+    "keys": [
+     "twitter.com/game00dev/status/2129709935953076495"
+    ]
+   },
+   {
+    "title": "OpenAI CFO：30 亿美元广告预算基于单日数据",
+    "sum": "OpenAI CFO 披露宣称的年化广告收入实际是基于单日表现推算。揭示了公司财务数据透明度问题。",
+    "topic": "商业动向",
+    "heat": 65,
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50784182",
+    "publishedAt": "2026-12-06T14:46:23.000Z",
+    "keys": [
+     "twitter.com/ns123abc/status/2128911006709457268"
+    ]
+   },
+   {
+    "title": "GitHub Copilot Fusion 编码 Agent 排名第一",
+    "sum": "GitHub 发布 Copilot Fusion，通过动态选择模型、工作流和推理强度在编码任务中获得效率和成本平衡，在 Artificial Analysis 编码 Agent 指数排名第一。",
+    "topic": "代码助手,Age",
+    "heat": 54,
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "source": "GitHub Blog · AI",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T16:54:29.000Z",
+    "keys": [
+     "blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+    ]
+   },
+   {
+    "title": "AWS Quick 的 Agent 操作系统架构",
+    "sum": "AWS 披露 AWS Quick 用确定性协调器、隔离工作线程和事件日志维持长效 Agent，AWS 并开源了相关代码到 Strands Agents。",
+    "topic": "Agent,架构",
+    "heat": 52,
+    "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+    "source": "AWS Machine Learning",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T16:13:29.000Z",
+    "keys": [
+     "aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Sculta：为 AI Agent 设计的 Rust 3D 建模引擎",
+    "sum": "纯 Rust 重写的 Blender 无头版本，仅 1.2MB，专为 AI Agent 优化。支持 3D B-rep 建模、CLI 和 MCP 服务器，12k+ stars 表明 Agent 社区的强烈需求。",
+    "topic": "Agent 工具",
+    "heat": 91,
+    "url": "https://github.com/wrong-nebula/sculta",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T18:09:07.000Z",
+    "keys": [
+     "github.com/wrong-nebula/sculta"
+    ]
+   },
+   {
+    "title": "Pixelcore：像素艺术生成 Agent 技能",
+    "sum": "为 AI Agent 提供像素艺术游戏和动画生成能力的开源项目。1.3k stars 表明创意内容生成领域的兴趣。",
+    "topic": "Agent 工具",
+    "heat": 58,
+    "url": "https://github.com/xikhar/pixelcore",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-04T00:52:37.000Z",
+    "keys": [
+     "github.com/xikhar/pixelcore"
+    ]
+   },
+   {
+    "title": "MFlashKV：长上下文优化库",
+    "sum": "MiniMax AI 开源的 C++ 长上下文优化库。1.1k stars 表明长文本处理优化的市场需求。",
+    "topic": "推理优化",
+    "heat": 57,
+    "url": "https://github.com/MiniMax-AI/MFlashKV",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-05T06:13:39.000Z",
+    "keys": [
+     "github.com/minimax-ai/mflashkv"
+    ]
+   },
+   {
+    "title": "Rust版Blender MCP工具，速度提升20倍",
+    "sum": "用Rust重写的Blender MCP服务器，工具调用速度比原版快20倍，已获得587个GitHub Stars，适合需要高性能集成Blender的开发者。",
+    "topic": "工具集成,性能优",
+    "heat": 56,
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-03T19:33:16.000Z",
+    "keys": [
+     "github.com/el4cteo/rust-blender-mcp"
+    ]
+   },
+   {
+    "title": "Zapflow将WhatsApp转变为AI CRM工具",
+    "sum": "开源项目将WhatsApp集成为CRM系统，支持客服、销售漏斗、支付、日程和多种AI Agent，可在本地PC或VPS运行。",
+    "topic": "Agent应用,",
+    "heat": 53,
+    "url": "https://github.com/matheusmongarde/zapflow",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T01:45:35.000Z",
+    "keys": [
+     "github.com/matheusmongarde/zapflow"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "ORGWorld：Agent 组织协作基准测试",
+    "sum": "新基准测试评估 AI Agent 在真实公司环境中的协作能力，涉及任务推理、优先级调整和时间限制下的协调。对 Agent 应用的实用性评估有重要参考意义。",
+    "topic": "Agent 评测",
+    "heat": 69,
+    "url": "https://huggingface.co/papers/2612.04464",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-01T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.04464"
+    ]
+   },
+   {
+    "title": "MiniMax 稀疏注意力 2：硬件优化长文本模型",
+    "sum": "提出硬件友好的稀疏注意力机制，优化长文本处理的实际吞吐量。针对 GPU 限制的优化方案对大规模模型应用具有实际意义。",
+    "topic": "推理优化",
+    "heat": 61,
+    "url": "https://huggingface.co/papers/2612.07395",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-03T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.07395"
+    ]
+   },
+   {
+    "title": "CodeV：用代码控制视频生成",
+    "sum": "通过 Agent 编码框架实现细粒度视频生成控制，支持约束条件、动作动力学和场景一致性。视频生成可控性的突破。",
+    "topic": "视频生成",
+    "heat": 59,
+    "url": "https://huggingface.co/papers/2612.07890",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-03T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.07890"
+    ]
+   },
+   {
+    "title": "PokéWorld：长时序游戏世界模型基准",
+    "sum": "首次评估视频世界模型在数小时游戏中的长期一致性，使用《宝可梦翡翠》作为测试。填补长期交互一致性的评估空白。",
+    "topic": "世界模型",
+    "heat": 55,
+    "url": "https://huggingface.co/papers/2612.07628",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-03T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.07628"
+    ]
+   },
+   {
+    "title": "社交世界模型：持久虚拟社会框架",
+    "sum": "提出支持自主角色积累经验、发展关系和创作故事的虚拟社会模型。世界模型研究向社交交互维度的扩展。",
+    "topic": "世界模型",
+    "heat": 54,
+    "url": "https://huggingface.co/papers/2611.35062",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-11-24T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2611.35062"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 14,
+  "co": 27,
+  "prod": 18,
+  "paper": 21
+ }
+}
