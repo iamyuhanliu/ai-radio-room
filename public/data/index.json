@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T17:19:11.857Z",
+ "updatedAt": "2026-12-08T16:57:00.888Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -478,6 +478,22 @@
    "keyword": "LLM 应用",
    "head": {
     "title": "LLM UI 设计的常见问题及避免方法",
+    "cat": "kol"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "raw": {
+    "kol": 8,
+    "co": 37,
+    "prod": 21,
+    "paper": 25
+   },
+   "total": 91,
+   "big": false,
+   "keyword": "AI技能",
+   "head": {
+    "title": "@ThePrimeagen：AI技能可能无关紧要",
     "cat": "kol"
    }
   }

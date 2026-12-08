@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T16:57:00.885Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@ThePrimeagen：AI技能可能无关紧要",
+    "sum": "开发者讨论AI工作流后认为，AI技能的重要性被高估，用户的领域知识和模型能力才是决定因素。这个观点引发了社区的广泛讨论，涉及如何有效利用AI工具的本质问题。",
+    "topic": "AI技能",
+    "heat": 75,
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50796504",
+    "publishedAt": "2026-12-07T15:39:06.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=50796504"
+    ]
+   },
+   {
+    "title": "本地LLM开发时代已来",
+    "sum": "开发者讨论本地LLM开发的现状和可行性，该话题在HN获得高热度和评论，反映社区对本地模型部署的持续关注。",
+    "topic": "本地模型",
+    "heat": 62,
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50806994",
+    "publishedAt": "2026-12-08T11:43:29.000Z",
+    "keys": [
+     "blog.klabbet.com/2026/12/07/local-llm-development-is-here"
+    ]
+   },
+   {
+    "title": "OpenAI 首席科学家：担忧 AI 军备竞赛",
+    "sum": "OpenAI 首席科学家 Jakub Pachocki 表示最担心的是陷入 AI 军备竞赛，认为不受控制的开发可能导致难以预测的系统风险。反映了 AI 领域领军人物对行业发展方向的深层忧虑。",
+    "topic": "AI 安全",
+    "heat": 47,
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "source": "MIT Technology Review",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T11:21:08.000Z",
+    "keys": [
+     "technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
+    ]
+   },
+   {
+    "title": "@Mohamed Ali Alabbar：AI Agent 商用实践与安全告诫",
+    "sum": "哈利法塔建筑商埃玛尔集团创始人分享 AI Agent 在招聘、成本审查和员工评估中的应用，同时警告 AI 厂商若不能控制模型安全将面临诉讼。展现企业对 AI 应用的积极和谨慎态度。",
+    "topic": "Agent 应用",
+    "heat": 37,
+    "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T15:37:59.000Z",
+    "keys": [
+     "the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check"
+    ]
+   },
+   {
+    "title": "@Victor Gao：开源 AI 是对抗美国垄断武器",
+    "sum": "中国政策分析人士 Victor Gao 认为开源 AI 是应对美国技术垄断的关键，警示国家若依赖外国 AI 平台将失去主权和文化认同。同时批评美国 AI 泡沫风险和德国能源政策。",
+    "topic": "开源 AI",
+    "heat": 35,
+    "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-08T12:00:06.000Z",
+    "keys": [
+     "the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "纽约学校关闭谷歌搜索AI功能",
+    "sum": "纽约公立学校关闭Google Search的AI摘要功能，以防学生过度依赖AI，引发关于教育场景下AI应用的讨论。",
+    "topic": "教育应用",
+    "heat": 59,
+    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50798847",
+    "publishedAt": "2026-12-07T18:47:02.000Z",
+    "keys": [
+     "thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology"
+    ]
+   },
+   {
+    "title": "Nvidia与中国监管部门密约曝光",
+    "sum": "DeepSeek透露其利用Nvidia与中国政府达成的密秘协议中的技术训练前沿LLM。揭示了芯片出口限制背后的复杂政治因素。",
+    "topic": "芯片政策，出口管",
+    "heat": 51,
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T21:23:35.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up"
+    ]
+   },
+   {
+    "title": "澳大利亚联邦银行用Agent实现数据溯源分析",
+    "sum": "澳大利亚联邦银行与AWS合作基于Bedrock AgentCore和Neptune Analytics构建CommDataIQ应用，用自然语言查询数据资产并模拟下游影响，将数据影响分析时间缩短超过50%。",
+    "topic": "Agent,金融",
+    "heat": 50,
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+    "source": "AWS Machine Learning",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T16:45:13.000Z",
+    "keys": [
+     "aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage"
+    ]
+   },
+   {
+    "title": "Carbon Arc用Bedrock Agent将数据管道开发从59天降至2.5小时",
+    "sum": "数据基础设施创业公司Carbon Arc基于Bedrock AgentCore自动生成数据管道代码，将管道上线时间从中位数59天降至2.5小时，工程师只需审查而无需手写代码。",
+    "topic": "Agent,数据",
+    "heat": 50,
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+    "source": "AWS Machine Learning",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T16:03:32.000Z",
+    "keys": [
+     "aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore"
+    ]
+   },
+   {
+    "title": "CNX基于Bedrock构建治理型企业AI助手",
+    "sum": "CNX Resources与AWS Partner Pariveda合作，基于Amazon Bedrock构建企业AI助手Dwight，可在76TB文档和Snowflake数据湖中带引用进行查询，数据保留在企业内部，第二个工作负载可复用该基础架构。",
+    "topic": "Agent,企业",
+    "heat": 49,
+    "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+    "source": "AWS Machine Learning",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T16:20:15.000Z",
+    "keys": [
+     "aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "how-agentic：从零开始设计智能体开源教材",
+    "sum": "数据鲸鱼开源的Agent设计入门教材项目，提供系统的智能体设计学习资源，获得1000+星标，适合开发者学习Agent开发实践。",
+    "topic": "Agent开源",
+    "heat": 67,
+    "url": "https://github.com/datawhalechina/how-agentic",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-04T11:00:47.000Z",
+    "keys": [
+     "github.com/datawhalechina/how-agentic"
+    ]
+   },
+   {
+    "title": "zword：为AI Agent设计的逆向工程引擎",
+    "sum": "开源项目zword是为AI Agent优化的逆向工程工具，可快速反汇编二进制文件，所有输出均有原始字节支持，获得1000+星标。",
+    "topic": "开源工具",
+    "heat": 66,
+    "url": "https://github.com/sai2fast/zword",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T06:58:03.000Z",
+    "keys": [
+     "github.com/sai2fast/zword"
+    ]
+   },
+   {
+    "title": "Vidu S3：实时交互编辑的开源视频生成模型",
+    "sum": "奇想智能开源Vidu S3项目，支持实时交互、编辑和代码驱动游戏生成，展示视频生成模型在创意应用中的发展。",
+    "topic": "视频生成",
+    "heat": 61,
+    "url": "https://github.com/shengshu-ai/Vidu-S3",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T12:41:56.000Z",
+    "keys": [
+     "github.com/shengshu-ai/vidu-s3"
+    ]
+   },
+   {
+    "title": "meshmuse：Blender的AI助手和MCP桥接",
+    "sum": "开源项目meshmuse将AI模型与Blender集成，支持本地或云端模型实时建造场景中的物体、材质和灯光。",
+    "topic": "3D创作",
+    "heat": 60,
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T01:16:07.000Z",
+    "keys": [
+     "github.com/liebridunin1973/meshmuse"
+    ]
+   },
+   {
+    "title": "Jeveration：冻结视觉语言模型的高效图像处理",
+    "sum": "新方案使用冻结的视觉语言模型处理512像素图像，作为单个决策单元，在HN获得关注，显示在效率和效果间的新平衡。",
+    "topic": "视觉模型",
+    "heat": 59,
+    "url": "https://carol-lyh.github.io/Jeveration/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50805459",
+    "publishedAt": "2026-12-08T07:54:20.000Z",
+    "keys": [
+     "carol-lyh.github.io/jeveration"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "Seoul Drive Model：首个交通流可编程驾驶世界模型",
+    "sum": "新论文提出Seoul Drive Model，不仅将街景图像作为条件，还首次在世界模型中加入交通流、信号变化等真实动态要素，使得城市驾驶世界模型更加完整和可编程。",
+    "topic": "世界模型",
+    "heat": 75,
+    "url": "https://huggingface.co/papers/2612.11222",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.11222"
+    ]
+   },
+   {
+    "title": "LoopMax：环形变压器推测解码加速方案",
+    "sum": "论文提出LoopMax方法，通过推测解码加速环形变压器的解码速度。环形变压器虽然参数高效，但递归结构导致解码延迟较高，该方案可有效缓解这一瓶颈。",
+    "topic": "推理加速",
+    "heat": 63,
+    "url": "https://huggingface.co/papers/2612.11533",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.11533"
+    ]
+   },
+   {
+    "title": "统一连续扩散模型：多模态生成新范式",
+    "sum": "论文提出用连续扩散替代自回归方式生成文本，统一语言和视觉的生成目标，解决多模态模型中两种目标竞争的问题。",
+    "topic": "多模态模型",
+    "heat": 59,
+    "url": "https://huggingface.co/papers/2612.06732",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-03T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.06732"
+    ]
+   },
+   {
+    "title": "ManyUp：多视图特征上采样框架",
+    "sum": "论文介绍ManyUp框架，解决将2D视觉基础模型特征投影到3D几何时的分辨率低和跨视图不一致问题，支持开放世界3D场景理解。",
+    "topic": "3D视觉",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2612.10935",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-03T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.10935"
+    ]
+   },
+   {
+    "title": "ReEmbody：跨机器人零样本数据转移方案",
+    "sum": "论文提出ReEmbody框架，实现不同机器人体型间的零样本数据转移，解决机械结构差异导致的机器人学习数据不可用问题。",
+    "topic": "机器人学习",
+    "heat": 57,
+    "url": "https://huggingface.co/papers/2612.11007",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.11007"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 8,
+  "co": 37,
+  "prod": 21,
+  "paper": 25
+ }
+}
