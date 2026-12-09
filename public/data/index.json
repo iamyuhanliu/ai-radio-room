@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T16:57:00.888Z",
+ "updatedAt": "2026-12-09T19:10:49.760Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -494,6 +494,22 @@
    "keyword": "AI技能",
    "head": {
     "title": "@ThePrimeagen：AI技能可能无关紧要",
+    "cat": "kol"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "raw": {
+    "kol": 11,
+    "co": 31,
+    "prod": 40,
+    "paper": 22
+   },
+   "total": 104,
+   "big": false,
+   "keyword": "代码助手,AI评",
+   "head": {
+    "title": "Knuth论文：Claude与计算机艺术",
     "cat": "kol"
    }
   }

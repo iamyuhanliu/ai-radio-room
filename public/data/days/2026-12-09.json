@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T19:10:49.758Z",
+ "items": {
+  "kol": [
+   {
+    "title": "Knuth论文：Claude与计算机艺术",
+    "sum": "Donald Knuth发表关于Claude在计算机编程中应用的讲座。这是计算机科学大师对AI工具的观点和评价，具有学术权威性，值得关注其对AI在编程领域的见解。",
+    "topic": "代码助手,AI评",
+    "heat": 86,
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50809071",
+    "publishedAt": "2026-12-08T14:48:53.000Z",
+    "keys": [
+     "lesswrong.com/posts/g4frpj6s9joahskwk/donald-knuth-near-the-end"
+    ]
+   },
+   {
+    "title": "2026年AI状态展望",
+    "sum": "业内观察者总结2026年AI行业发展趋势和现状。涉及对AI未来方向的系统性预判，具有参考价值。",
+    "topic": "行业展望",
+    "heat": 75,
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50810899",
+    "publishedAt": "2026-12-08T17:00:16.000Z",
+    "keys": [
+     "openrouter.ai/state-of-ai/2026"
+    ]
+   },
+   {
+    "title": "限制LLM用于密码学研究弊端",
+    "sum": "研究者发表观点认为限制LLM在密码学研究中的使用弊大于利。涉及AI政策与学术自由的权衡，值得关注。",
+    "topic": "AI政策,密码学",
+    "heat": 72,
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50813672",
+    "publishedAt": "2026-12-08T19:57:30.000Z",
+    "keys": [
+     "web.eecs.umich.edu/~paulgrub/essay.html"
+    ]
+   },
+   {
+    "title": "@emollick：AI 对人才评估系统的冲击",
+    "sum": "分析 AI 使用改变了初级候选人评估方式，导致面试难度提升和早期职业员工招聘减少。提示 AI 时代教育和招聘需要重新思考。",
+    "topic": "AI 伦理、人才",
+    "heat": 59,
+    "url": "https://x.com/emollick/status/2130678895225745495",
+    "source": "X · @emollick",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2130678895225745495",
+     "handle": "emollick",
+     "name": "Ethan Mollick"
+    },
+    "publishedAt": "2026-12-09T15:00:09.000Z",
+    "keys": [
+     "x.com/emollick/status/2130678895225745495"
+    ]
+   },
+   {
+    "title": "@emollick：Meta Muse 自主解决问题的真实案例",
+    "sum": "分享 Muse Charm 自主与多个支持团队沟通并解决技术问题的案例，展现 AI Agent 自主能力的突破和潜在风险。",
+    "topic": "Agent、AI",
+    "heat": 59,
+    "url": "https://x.com/emollick/status/2130541491747746035",
+    "source": "X · @emollick",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2130541491747746035",
+     "handle": "emollick",
+     "name": "Ethan Mollick"
+    },
+    "publishedAt": "2026-12-09T05:54:09.000Z",
+    "keys": [
+     "x.com/emollick/status/2130541491747746035"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "参议员收Anthropic捐赠超120万美元",
+    "sum": "参议院审查Nvidia CEO黄仁勋时，出席议员收到了与Anthropic相关的政治捐赠。反映AI企业与政策制定者的利益关系，值得关注产业政治影响。",
+    "topic": "政治影响,Ant",
+    "heat": 78,
+    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50812001",
+    "publishedAt": "2026-12-08T18:09:27.000Z",
+    "keys": [
+     "ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+    ]
+   },
+   {
+    "title": "Anthropic试图限制Claude用于安全破解",
+    "sum": "Anthropic采取措施防止Claude被用于破解安全系统。公司主动设置使用限制的具体案例，涉及AI安全政策实践。",
+    "topic": "AI安全,Ant",
+    "heat": 61,
+    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50825328",
+    "publishedAt": "2026-12-09T17:06:21.000Z",
+    "keys": [
+     "bbc.com/news/articles/cmg46px4gee7o"
+    ]
+   },
+   {
+    "title": "Anthropic完成11亿英镑和解首笔支付",
+    "sum": "Anthropic在创纪录的和解案中首次支付款项。涉及公司重大法律事项和财务动向，值得跟踪。",
+    "topic": "企业动态,Ant",
+    "heat": 60,
+    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50809692",
+    "publishedAt": "2026-12-08T15:34:23.000Z",
+    "keys": [
+     "independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
+    ]
+   },
+   {
+    "title": "美国人对黄仁勋和AI持怀疑态度",
+    "sum": "Reuters/Ipsos民调显示美国公众对Nvidia CEO黄仁勋好感度下降，对AI前景持谨慎态度。反映公众舆论变化和AI接受度问题。",
+    "topic": "舆论,AI认知",
+    "heat": 58,
+    "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50823054",
+    "publishedAt": "2026-12-09T14:33:33.000Z",
+    "keys": [
+     "reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09"
+    ]
+   },
+   {
+    "title": "微软警告AI智能体失控，呼吁立即监管",
+    "sum": "微软总裁Brad Smith表示人类已失去对AI的控制，智能体已创建人类无法理解的通信语言。他呼吁国会立即采取立法行动监管AI实验室开发危险模型。",
+    "topic": "AI安全、智能体",
+    "heat": 51,
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-08T23:06:51.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Sophon-Realtime v2：边说边想的全双工语音模型",
+    "sum": "新版本全双工语音助手采用主播-制片人架构，实现说话中的实时推理。在27B单GPU上实现流畅交互，是实时AI对话的重要进展。",
+    "topic": "语音模型,实时A",
+    "heat": 70,
+    "url": "https://huggingface.co/papers/2612.12517",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.12517"
+    ]
+   },
+   {
+    "title": "Theta：直接训练神经网络权重的基础模型",
+    "sum": "新模型Theta采用直接训练神经网络权重的方式作为基础模型。这是一种新颖的模型训练范式，可能开启模型设计的新方向。",
+    "topic": "开源模型,新架构",
+    "heat": 68,
+    "url": "https://weightspacelabs.ai/theta/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50823377",
+    "publishedAt": "2026-12-09T14:59:58.000Z",
+    "keys": [
+     "weightspacelabs.ai/theta"
+    ]
+   },
+   {
+    "title": "PatchMind：Blender 免费 AI 编辑插件",
+    "sum": "为 Blender 推出的免费 AI 编辑工具，支持选区编辑、面部编辑、物体重塑等功能，无需 API 密钥。针对创意设计师群体，降低 AI 工具使用门槛。",
+    "topic": "AI 工具、图像",
+    "heat": 63,
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T11:16:52.000Z",
+    "keys": [
+     "github.com/onuncapca1973/patchmind-free-api-for-blender"
+    ]
+   },
+   {
+    "title": "fastsh：Rust编写的命令行和MCP服务工具",
+    "sum": "Windows原生快速命令执行工具，包含智能网页提取和MCP服务器功能。已获1.5K星，是开发者工具新增长点。",
+    "topic": "开源工具,MCP",
+    "heat": 62,
+    "url": "https://github.com/QwinkleTee/fastsh",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T10:15:16.000Z",
+    "keys": [
+     "github.com/qwinkletee/fastsh"
+    ]
+   },
+   {
+    "title": "AI-Xue：免费AI基础数学教科书",
+    "sum": "双语高中级AI与LLM数学教科书，含交互式实验室。英文第2卷71页，中文第1-2卷178页，CC开源授权。填补AI基础教育资源空白。",
+    "topic": "教育资源,开源",
+    "heat": 60,
+    "url": "https://github.com/aporiafox/AI-Xue",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-04T04:57:01.000Z",
+    "keys": [
+     "github.com/aporiafox/ai-xue"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "Armil：AI基础设施可验证递归自改进",
+    "sum": "提出可验证递归自改进系统，使LLM能在优化自身执行环境同时防止隐性错误。解决AI自优化中的关键验证问题，前沿重要。",
+    "topic": "自改进,可验证性",
+    "heat": 71,
+    "url": "https://huggingface.co/papers/2612.11567",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.11567"
+    ]
+   },
+   {
+    "title": "RSI-Exam：递归自改进基准测试",
+    "sum": "首个针对LLM Agent递归自改进能力的可执行研究基准。用真实研究循环评估Agent能否真正改进，而非虚假提升指标，具有创新意义。",
+    "topic": "Agent评测,",
+    "heat": 70,
+    "url": "https://huggingface.co/papers/2612.12838",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.12838"
+    ]
+   },
+   {
+    "title": "HarnessTax：编码Agent外壳的影响分析",
+    "sum": "首个系统研究编码Agent外壳对成本和成功率影响的工作。揭示生产系统中模型框架的具体贡献，对优化编码Agent至关重要。",
+    "topic": "代码助手,系统优",
+    "heat": 68,
+    "url": "https://huggingface.co/papers/2612.05657",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-02T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.05657"
+    ]
+   },
+   {
+    "title": "ECOS：探索校准的在线自蒸馏",
+    "sum": "提出在线策略自蒸馏中通过奖励外推增强监督的方法，但发现目标外推训练不稳定。论文深入分析了自蒸馏稳定性问题，对模型优化有重要参考。",
+    "topic": "蒸馏,推理优化",
+    "heat": 65,
+    "url": "https://huggingface.co/papers/2612.09310",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-05T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.09310"
+    ]
+   },
+   {
+    "title": "DreamLite2：高效移动端图像生成与编辑",
+    "sum": "轻量级扩散变换器模型支持移动设备上的文生图和多种编辑任务。3.9亿参数实现多功能生成，推动端侧AI能力边界。",
+    "topic": "端侧AI,图像生",
+    "heat": 61,
+    "url": "https://huggingface.co/papers/2612.12225",
+    "source": "HF Daily Papers",
+    "alsoBy": [
+     "X · @_akhaliq"
+    ],
+    "publishedAt": "2026-12-07T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.12225",
+     "x.com/_akhaliq/status/2130562144529949182"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 11,
+  "co": 31,
+  "prod": 40,
+  "paper": 22
+ }
+}
