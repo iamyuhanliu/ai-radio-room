@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T19:10:49.760Z",
+ "updatedAt": "2026-12-10T21:04:10.770Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -511,6 +511,22 @@
    "head": {
     "title": "Knuth论文：Claude与计算机艺术",
     "cat": "kol"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "raw": {
+    "kol": 8,
+    "co": 38,
+    "prod": 21,
+    "paper": 22
+   },
+   "total": 89,
+   "big": false,
+   "keyword": "视觉模型,多模态",
+   "head": {
+    "title": "CausalViT：百万级视觉Token的因果编码器",
+    "cat": "paper"
    }
   }
  ]

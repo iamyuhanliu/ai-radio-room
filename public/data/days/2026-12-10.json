@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T21:04:10.768Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@levelsio：Google新模型冲击AI创业生态",
+    "sum": "投资人Levelsio观点：Google不断发布强大模型对现有创业公司构成威胁，其股票价值被低估。反映了业内对大模型竞争格局和投资机会的思考。",
+    "topic": "大模型竞争",
+    "heat": 64,
+    "url": "https://x.com/levelsio/status/2131091147082915923",
+    "source": "X · @levelsio",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2131091147082915923",
+     "handle": "levelsio",
+     "name": "@levelsio"
+    },
+    "publishedAt": "2026-12-10T18:18:17.000Z",
+    "keys": [
+     "x.com/levelsio/status/2131091147082915923"
+    ]
+   },
+   {
+    "title": "@bcherny：Duet AI编程助手实际应用体验",
+    "sum": "开发者分享使用Claude的Duet功能进行实时协作编程的经验，AI能在代码审查和PR提交上提供实质帮助。反映AI编程助手的实用价值和用户接受度。",
+    "topic": "代码助手,AI编",
+    "heat": 61,
+    "url": "https://x.com/bcherny/status/2131105499487887415",
+    "source": "X · @bcherny",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2131105499487887415",
+     "handle": "bcherny",
+     "name": "Boris Cherny"
+    },
+    "publishedAt": "2026-12-10T19:15:19.000Z",
+    "keys": [
+     "x.com/bcherny/status/2131105499487887415"
+    ]
+   },
+   {
+    "title": "@levelsio：GPT-3.5时代的AGI思考",
+    "sum": "创业者分享2022年的思考：AI将自动化编程和构建，建议转向分发和影响力积累。体现早期从业者对AI发展轨迹的前瞻性判断。",
+    "topic": "AGI,创业思考",
+    "heat": 57,
+    "url": "https://x.com/levelsio/status/2131056881653387642",
+    "source": "X · @levelsio",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2131056881653387642",
+     "handle": "levelsio",
+     "name": "@levelsio"
+    },
+    "publishedAt": "2026-12-10T16:02:08.000Z",
+    "keys": [
+     "x.com/levelsio/status/2131056881653387642"
+    ]
+   },
+   {
+    "title": "@amasad：印有模型权重的T恤抗争",
+    "sum": "开发者创意致敬1990年代RSA加密T恤抗争，将语言模型权重印在T恤上象征言论自由。反映AI时代对知识流通自由的思考。",
+    "topic": "开源文化",
+    "heat": 54,
+    "url": "https://x.com/amasad/status/2131109776130252818",
+    "source": "X · @amasad",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2131109776130252818",
+     "handle": "amasad",
+     "name": "Amjad Masad"
+    },
+    "publishedAt": "2026-12-10T19:32:19.000Z",
+    "keys": [
+     "x.com/amasad/status/2131109776130252818"
+    ]
+   },
+   {
+    "title": "@simonw：Agent透明度的重要性",
+    "sum": "Simon Willison指出智能体应该让用户清晰看到自己的行为过程，这样才能发现那些预设结论的搜索。强调Agent系统中透明度和可控性对用户信任的核心作用。",
+    "topic": "Agent,透明",
+    "heat": 53,
+    "url": "https://x.com/simonw/status/2131033941788524745",
+    "source": "X · @simonw",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2131033941788524745",
+     "handle": "simonw",
+     "name": "Simon Willison"
+    },
+    "publishedAt": "2026-12-10T14:30:59.000Z",
+    "keys": [
+     "x.com/simonw/status/2131033941788524745"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Kimi K3.1 Pro性能媲美Claude Mythos 5",
+    "sum": "Kimi K3.1 Pro在新的网络安全测试环境中表现与Claude Mythos 5相当，展示了国内大模型在高端任务上的竞争力。",
+    "topic": "大语言模型,基准",
+    "heat": 72,
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50826435",
+    "publishedAt": "2026-12-09T18:24:12.000Z",
+    "keys": [
+     "aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    ]
+   },
+   {
+    "title": "Google推出Gemini Transcribe 1语音识别模型",
+    "sum": "Google发布Gemini Transcribe 1和Live 1，支持8小时音频处理、1000自定义关键词、8人说话者识别等功能，提升语音转文本能力。",
+    "topic": "语音识别,多模态",
+    "heat": 72,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50841026",
+    "publishedAt": "2026-12-10T17:17:34.000Z",
+    "keys": [
+     "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"
+    ]
+   },
+   {
+    "title": "DeepSeek寻求2500亿美元融资上市",
+    "sum": "DeepSeek据报道寻求在上海IPO融资2500亿美元，标志着该公司估值大幅提升，反映国内AI企业融资热度。",
+    "topic": "融资,估值",
+    "heat": 70,
+    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50842707",
+    "publishedAt": "2026-12-10T19:11:45.000Z",
+    "keys": [
+     "maccus.fr/en/deepseek-ipo-250-billion"
+    ]
+   },
+   {
+    "title": "@OfficialLoganK：Google发布Gemini Transcribe模型",
+    "sum": "Google推出Gemini Transcribe 1和Live 1语音识别模型，支持8小时音频、1000自定义关键词、8人识别等高级功能。",
+    "topic": "语音识别",
+    "heat": 68,
+    "url": "https://x.com/OfficialLoganK/status/2131076177406406705",
+    "source": "X · @OfficialLoganK",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2131076177406406705",
+     "handle": "OfficialLoganK",
+     "name": "Logan Kilpatrick"
+    },
+    "publishedAt": "2026-12-10T17:18:48.000Z",
+    "keys": [
+     "x.com/officiallogank/status/2131076177406406705"
+    ]
+   },
+   {
+    "title": "Waymo自动驾驶安全性领先行业",
+    "sum": "瑞银保险集团基于2.2亿英里驾驶数据的分析显示，Waymo的财产损害赔偿率比最严格基准低87.5%，人身伤害低86.6%。验证了自动驾驶的商业可行性。",
+    "topic": "自动驾驶,安全",
+    "heat": 59,
+    "url": "https://x.com/emollick/status/2131091377408876851",
+    "source": "X · @emollick",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2131091377408876851",
+     "handle": "emollick",
+     "name": "Ethan Mollick"
+    },
+    "publishedAt": "2026-12-10T18:19:12.000Z",
+    "keys": [
+     "x.com/emollick/status/2131091377408876851"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Anthropic推出Claude应用商店Explore",
+    "sum": "Anthropic发布Explore功能，为Claude的artifact提供应用商店，扩展Claude的可用性和应用生态。",
+    "topic": "AI应用,生态",
+    "heat": 64,
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50829443",
+    "publishedAt": "2026-12-09T21:50:25.000Z",
+    "keys": [
+     "claude.com/resources/articles/explore-artifacts"
+    ]
+   },
+   {
+    "title": "SleepyToken：后台利用剩余AI tokens的项目生成工具",
+    "sum": "开源Rust项目，可在夜间自动利用剩余的AI tokens，将笔记中的想法转化为实际项目代码。面向开发者的Token利用效率工具。",
+    "topic": "开源工具,AI助",
+    "heat": 60,
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-08T11:07:44.000Z",
+    "keys": [
+     "github.com/erkamyaman/sleepytoken"
+    ]
+   },
+   {
+    "title": "Nanolize：代码库精简工具开源",
+    "sum": "NVlabs开源Nanolize工具，可将任何代码库精简至一半大小同时保留所选功能行为，助力高效代码管理。",
+    "topic": "开源工具,代码优",
+    "heat": 58,
+    "url": "https://github.com/NVlabs/nanolize",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-04T16:03:58.000Z",
+    "keys": [
+     "github.com/nvlabs/nanolize"
+    ]
+   },
+   {
+    "title": "Gora：一体化AI团队应用",
+    "sum": "开源项目提供集成在单个应用中的完整AI团队能力，可在自有服务器上部署运行。面向追求数据隐私和自主性的用户。",
+    "topic": "开源工具,AI应",
+    "heat": 52,
+    "url": "https://github.com/coytx/gora",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-05T15:53:49.000Z",
+    "keys": [
+     "github.com/coytx/gora"
+    ]
+   },
+   {
+    "title": "Pawn：超小国际象棋Transformer",
+    "sum": "仅94万参数的国际象棋Transformer，无需搜索即可在DeepMind难题上达到74.6%准确率。展示小型专用模型的高效能力。",
+    "topic": "小模型,棋类AI",
+    "heat": 52,
+    "url": "https://github.com/d3xvn/pawn",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T10:39:07.000Z",
+    "keys": [
+     "github.com/d3xvn/pawn"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "CausalViT：百万级视觉Token的因果编码器",
+    "sum": "介绍CausalViT，一个支持百万级视觉Token的原生因果视觉编码器，采用混合时空骨干结构（KDA和MoT注意力机制），在保持固定内存的同时保留细粒度空间语义，适用于长序列视觉任务。",
+    "topic": "视觉模型,多模态",
+    "heat": 75,
+    "url": "https://huggingface.co/papers/2612.11463",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.11463"
+    ]
+   },
+   {
+    "title": "Meta通用脑模型支持五类脑部设备",
+    "sum": "Meta发布通用脑模型，单个编码器支持五种脑部植入设备，训练数据达113k小时，推进脑机接口技术发展。",
+    "topic": "脑机接口,神经技",
+    "heat": 75,
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50832741",
+    "publishedAt": "2026-12-10T02:39:35.000Z",
+    "keys": [
+     "github.com/facebookresearch/universal-brain"
+    ]
+   },
+   {
+    "title": "WeMM多模态通用嵌入模型扩展能力",
+    "sum": "WeMM-Embedding-Omni支持文本、图像、音频、视频等多模态输入，模型规模0.9B到35B，提供灵活的输出维度和通用嵌入能力。",
+    "topic": "多模态,嵌入模型",
+    "heat": 62,
+    "url": "https://huggingface.co/papers/2612.15097",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-08T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.15097"
+    ]
+   },
+   {
+    "title": "Spec2Repo：编码Agent代码生成基准测试",
+    "sum": "介绍Spec2Repo基准测试，评估编码Agent从自然语言规范生成完整软件的能力，使用单元测试验证代码正确性。",
+    "topic": "代码生成,Age",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2612.13254",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-08T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.13254"
+    ]
+   },
+   {
+    "title": "ClickWise：GUI智能体的点击决策基准",
+    "sum": "提出ClickWise基准测试，评估GUI智能体何时不应点击的能力，不仅测试目标定位，还测试目标被对话框阻挡或禁用时的拒绝决策。解决了现有基准只关注目标定位、忽视拒绝场景的问题。",
+    "topic": "Agent,GU",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2612.11116",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-07T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.11116"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 8,
+  "co": 38,
+  "prod": 21,
+  "paper": 22
+ }
+}
