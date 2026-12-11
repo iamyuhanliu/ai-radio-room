@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T21:04:10.770Z",
+ "updatedAt": "2026-12-11T22:11:03.462Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -527,6 +527,22 @@
    "head": {
     "title": "CausalViT：百万级视觉Token的因果编码器",
     "cat": "paper"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "raw": {
+    "kol": 17,
+    "co": 37,
+    "prod": 24,
+    "paper": 25
+   },
+   "total": 103,
+   "big": true,
+   "keyword": "大语言模型,多模",
+   "head": {
+    "title": "OpenAI 发布 GPT-6.3 Astra，支持视频音频理解",
+    "cat": "co"
    }
   }
  ]
