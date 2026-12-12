@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T22:11:03.462Z",
+ "updatedAt": "2026-12-12T20:55:15.015Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -543,6 +543,22 @@
    "head": {
     "title": "OpenAI 发布 GPT-6.3 Astra，支持视频音频理解",
     "cat": "co"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "raw": {
+    "kol": 3,
+    "co": 11,
+    "prod": 10,
+    "paper": 5
+   },
+   "total": 29,
+   "big": false,
+   "keyword": "MCP、开发工具",
+   "head": {
+    "title": "GemBridge：本地仓库与云AI客户端的MCP网桥",
+    "cat": "prod"
    }
   }
  ]

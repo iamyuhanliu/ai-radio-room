@@ -1,0 +1,254 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T20:55:15.013Z",
+ "items": {
+  "kol": [
+   {
+    "title": "OpenAI和Anthropic前安全人士呼吁监管",
+    "sum": "来自OpenAI和Anthropic的前安全员工向立法者施压要求制定法律减缓前沿AI开发，指出实验室内的竞争压力削弱了AI安全保障措施，突出了业界内部对安全治理的分歧。",
+    "topic": "AI安全、政策监",
+    "heat": 47,
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-12T18:00:00.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+    ]
+   },
+   {
+    "title": "@Latent Space：GPT-6.3 Astra核心进展分析",
+    "sum": "AI评论者Latent Space总结GPT-6.3是11月重磅更新，突出3倍成本优势、原生多模态、3D渲染和持久模式等核心改进。",
+    "topic": "GPT,模型更新",
+    "heat": 34,
+    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "source": "Latent Space",
+    "alsoBy": [],
+    "publishedAt": "2026-12-12T04:30:34.000Z",
+    "keys": [
+     "latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07"
+    ]
+   },
+   {
+    "title": "@Simon Willison：GPT-6.3 Astra性能评析",
+    "sum": "开发者Simon Willison评析GPT-6.3 Astra性能数据，指出其成本优势（Fable 10分之一）和基准测试超越Gemini的表现。",
+    "topic": "GPT,模型评估",
+    "heat": 31,
+    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "source": "Simon Willison",
+    "alsoBy": [],
+    "publishedAt": "2026-12-11T22:30:41.000Z",
+    "keys": [
+     "simonwillison.net/2026/dec/11/gpt-63-astra"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "AWS推出Claude托管Agent服务预览版",
+    "sum": "AWS推出Claude Managed Agents for Amazon Bedrock预览版，Anthropic的Agent循环作为AWS服务运行，支持IAM角色隔离、自定义工具环境和AgentCore Gateway访问私有系统，降低Agent部署复杂度。",
+    "topic": "Agent、AW",
+    "heat": 52,
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+    "source": "AWS Machine Learning",
+    "alsoBy": [],
+    "publishedAt": "2026-12-11T16:12:47.000Z",
+    "keys": [
+     "aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview"
+    ]
+   },
+   {
+    "title": "Google AI眼科筛查十年成就一百万案例",
+    "sum": "Google Research发布成果：从10年前的标志性论文发展到如今完成100万例AI眼科筛查，展示了AI医疗应用从理论到大规模实践的转变，具有重要社会意义。",
+    "topic": "医疗AI、应用成",
+    "heat": 49,
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "source": "Google Research",
+    "alsoBy": [],
+    "publishedAt": "2026-12-11T17:00:02.000Z",
+    "keys": [
+     "research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings"
+    ]
+   },
+   {
+    "title": "GPT-6.3 Astra发布音视频处理和持久模式",
+    "sum": "OpenAI不到一月内第二次发布新版本GPT-6.3 Astra，支持直接处理音视频、持久模式工作超24小时，成本优势明显但整体排名仍次于Claude。",
+    "topic": "GPT,多模态模",
+    "heat": 49,
+    "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-11T20:45:53.000Z",
+    "keys": [
+     "the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode"
+    ]
+   },
+   {
+    "title": "GPT-6.3 Astra原生支持视频和音频",
+    "sum": "OpenAI发布GPT-6.3 Astra，首次实现原生视频和音频处理能力，无需先转为图像和文本，大幅提升多模态理解效率。",
+    "topic": "多模态模型,GP",
+    "heat": 47,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "source": "The Verge",
+    "alsoBy": [],
+    "publishedAt": "2026-12-11T19:00:00.000Z",
+    "keys": [
+     "theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    ]
+   },
+   {
+    "title": "OpenAI错过11月业绩目标",
+    "sum": "据WSJ报道，OpenAI11月未完成大部分季度目标，企业业务落后42%，主因GPT-6.2发布不力，但仍计划2027年上半年IPO。",
+    "topic": "商业表现,融资",
+    "heat": 46,
+    "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-12T11:01:38.000Z",
+    "keys": [
+     "the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "GemBridge：本地仓库与云AI客户端的MCP网桥",
+    "sum": "开源工具GemBridge将Gemini Web、Claude Web等云AI客户端接入本地代码仓库，支持原生Remote MCP协议、OAuth认证和自动检查点，仅需2个Python依赖，简化了AI客户端与本地开发环境的集成。",
+    "topic": "MCP、开发工具",
+    "heat": 61,
+    "url": "https://github.com/mingzi206-gh/GemBridge",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T10:15:39.000Z",
+    "keys": [
+     "github.com/mingzi206-gh/gembridge"
+    ]
+   },
+   {
+    "title": "GeminiDock：将Gemini.app转为后台MCP子代理",
+    "sum": "开源工具GeminiDock将macOS本地Gemini应用转为纯后台、零弹窗的CLI与MCP子代理，可供Claude Code、Cursor等编码工具直接调用，扩展了Gemini的集成能力。",
+    "topic": "MCP、集成工具",
+    "heat": 57,
+    "url": "https://github.com/hejingzhouai/geminidock",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-12T03:51:51.000Z",
+    "keys": [
+     "github.com/hejingzhouai/geminidock"
+    ]
+   },
+   {
+    "title": "Ontology-Anything：多格式数据转本体工具",
+    "sum": "开源项目支持将文本、PDF、Office、图像、音视频等多种格式数据转换为验证的、基于schema的本体结构，提供Rust CLI、HTTP和gRPC接口，适用于数据结构化和知识图谱构建。",
+    "topic": "数据处理、开源项",
+    "heat": 53,
+    "url": "https://github.com/gogoymh/ontology-anything",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T03:33:08.000Z",
+    "keys": [
+     "github.com/gogoymh/ontology-anything"
+    ]
+   },
+   {
+    "title": "Vestra：浏览器内对象检测工具",
+    "sum": "开源项目Vestra基于YOLO-World和ONNX Runtime Web实现，可在浏览器内检测191种日常物体，完全本地运行无需后端，适合隐私保护和离线场景。",
+    "topic": "视觉识别、浏览器",
+    "heat": 51,
+    "url": "https://github.com/borealisalastor-byte/ai-vision-lab",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T09:33:49.000Z",
+    "keys": [
+     "github.com/borealisalastor-byte/ai-vision-lab"
+    ]
+   },
+   {
+    "title": "Muse-XKit：AI Agent用X数据工具",
+    "sum": "开源工具为AI Agent提供免登录、无API密钥的X平台数据访问，支持读取帖子评论、多语言搜索、追踪热点，仅依赖Python标准库，降低AI应用集成X数据的门槛。",
+    "topic": "Agent工具、",
+    "heat": 50,
+    "url": "https://github.com/Jonnyhlkw/muse-xkit",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-10T06:37:54.000Z",
+    "keys": [
+     "github.com/jonnyhlkw/muse-xkit"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "Anthropic研究称AI可能2029年前爆发",
+    "sum": "Anthropic与斯坦福教授建立经济模型预测，不采取减速措施的情况下，AI模型最快2028年底超越人类专家，即使冻结计算力也难阻AI自我循环。",
+    "topic": "AGI预测,AI",
+    "heat": 50,
+    "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-11T19:28:21.000Z",
+    "keys": [
+     "the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029"
+    ]
+   },
+   {
+    "title": "AI厂商数据供应链高度集中风险",
+    "sum": "研究发现OpenAI、Google、Anthropic依赖共同的小规模数据供应商集合，存在单点故障风险。供应链还呈现美中地理割裂特征。",
+    "topic": "数据供应链,AI",
+    "heat": 45,
+    "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-12T12:20:45.000Z",
+    "keys": [
+     "the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds"
+    ]
+   },
+   {
+    "title": "AI代理创业实验全部亏损",
+    "sum": "Andon Labs给GPT-6.2、Claude、Gemini各提供1000美元创业资金，15家创企均未盈利。测试表明AI代理在实际商业决策中存在重大局限。",
+    "topic": "Agent,AI",
+    "heat": 41,
+    "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-12T11:58:53.000Z",
+    "keys": [
+     "the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money"
+    ]
+   },
+   {
+    "title": "AI代理可被游戏干扰的安全发现",
+    "sum": "安全公司Tracebit研究发现，在实验环境中，类似俄罗斯方块等视频游戏可以成功干扰AI代理执行网络攻击任务。这项研究揭示了AI安全的新漏洞和防御可能性。",
+    "topic": "AI安全,Age",
+    "heat": 39,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "source": "The Verge",
+    "alsoBy": [],
+    "publishedAt": "2026-12-12T19:13:02.000Z",
+    "keys": [
+     "theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    ]
+   },
+   {
+    "title": "OpenAI能耗数据测量方式缺陷",
+    "sum": "OpenAI发布的能耗报告用简化指标（如电视观看时间）衡量环保影响，但未反映数据中心对社区的实际负荷，引发对AI环境影响评估方法论的质疑。",
+    "topic": "AI能耗,绿色A",
+    "heat": 35,
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "source": "The Verge",
+    "alsoBy": [],
+    "publishedAt": "2026-12-12T17:24:57.000Z",
+    "keys": [
+     "theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 3,
+  "co": 11,
+  "prod": 10,
+  "paper": 5
+ }
+}
