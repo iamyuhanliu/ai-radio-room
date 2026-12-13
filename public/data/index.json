@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T20:55:15.015Z",
+ "updatedAt": "2026-12-13T20:06:19.007Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -559,6 +559,22 @@
    "head": {
     "title": "GemBridge：本地仓库与云AI客户端的MCP网桥",
     "cat": "prod"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "raw": {
+    "kol": 11,
+    "co": 7,
+    "prod": 13,
+    "paper": 19
+   },
+   "total": 50,
+   "big": false,
+   "keyword": "OpenAI,商",
+   "head": {
+    "title": "OpenAI收入增速放缓",
+    "cat": "co"
    }
   }
  ]

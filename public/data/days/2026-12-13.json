@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T20:06:19.006Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@thsottiaux：用GPT-6.3执行复杂视频编辑任务",
+    "sum": "展示GPT-6.3 Astra模型能按指令从长文本中提取信息并生成配乐视频。体现大模型在多模态创意任务上的实际能力进展。",
+    "topic": "多模态模型,GP",
+    "heat": 71,
+    "url": "https://x.com/thsottiaux/status/2131944016975696273",
+    "source": "X · @thsottiaux",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2131944016975696273",
+     "handle": "thsottiaux",
+     "name": "Tibo"
+    },
+    "publishedAt": "2026-12-13T02:47:17.000Z",
+    "keys": [
+     "x.com/thsottiaux/status/2131944016975696273"
+    ]
+   },
+   {
+    "title": "@ThePrimeagen：Astra 6.3过度询问阻碍执行",
+    "sum": "开发者反馈GPT-6.3 Astra模型过度谨慎，执行任务时频繁停下来提问确认，影响工作流程效率。这是首次遇到此行为的模型。",
+    "topic": "大模型,推理模型",
+    "heat": 71,
+    "url": "https://x.com/ThePrimeagen/status/2131859385513128427",
+    "source": "X · @ThePrimeagen",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2131859385513128427",
+     "handle": "ThePrimeagen",
+     "name": "ThePrimeagen"
+    },
+    "publishedAt": "2026-12-12T21:11:00.000Z",
+    "keys": [
+     "x.com/theprimeagen/status/2131859385513128427"
+    ]
+   },
+   {
+    "title": "@simonw：GPT-6.3发布速度快引关注",
+    "sum": "指出OpenAI在三周半内从6.2升级到6.3，并认为6.3相比6.2是巨大升级。对OpenAI快速迭代能力提出疑问。",
+    "topic": "GPT-6,模型",
+    "heat": 65,
+    "url": "https://x.com/simonw/status/2131886021113713028",
+    "source": "X · @simonw",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2131886021113713028",
+     "handle": "simonw",
+     "name": "Simon Willison"
+    },
+    "publishedAt": "2026-12-12T22:56:50.000Z",
+    "keys": [
+     "x.com/simonw/status/2131886021113713028"
+    ]
+   },
+   {
+    "title": "@OfficialLoganK：AI陷阱是产出内容量增加而非质量提升",
+    "sum": "指出AI工具易导致低质量内容泛滥，真正价值在于提升工作品质和设计水准。提醒开发者要在AI时代维持专业标准。",
+    "topic": "AI应用,质量管",
+    "heat": 57,
+    "url": "https://x.com/OfficialLoganK/status/2132190247186489765",
+    "source": "X · @OfficialLoganK",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2132190247186489765",
+     "handle": "OfficialLoganK",
+     "name": "Logan Kilpatrick"
+    },
+    "publishedAt": "2026-12-13T19:05:43.000Z",
+    "keys": [
+     "x.com/officiallogank/status/2132190247186489765"
+    ]
+   },
+   {
+    "title": "@mckaywrigley：GPT 6.3 Astra展现最强AGI特征",
+    "sum": "McKay Wrigley体验后认为GPT 6.3 Astra是迄今最具AGI气质的模型，其协作方式自然温暖且富有人性，创造了令人愉悦的交互体验。这代表了用户对新一代模型能力的真实反馈。",
+    "topic": "AGI,模型能力",
+    "heat": 57,
+    "url": "https://x.com/mckaywrigley/status/2132146535282675872",
+    "source": "X · @mckaywrigley",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2132146535282675872",
+     "handle": "mckaywrigley",
+     "name": "Mckay Wrigley"
+    },
+    "publishedAt": "2026-12-13T16:12:02.000Z",
+    "keys": [
+     "x.com/mckaywrigley/status/2132146535282675872"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "OpenAI收入增速放缓",
+    "sum": "据报道，OpenAI面临重要的收入增速放缓问题。这反映出AI商业化的市场挑战和用户获取成本问题，值得关注行业发展趋势。",
+    "topic": "OpenAI,商",
+    "heat": 76,
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "source": "Hacker News",
+    "alsoBy": [
+     "TechCrunch"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50869544",
+    "publishedAt": "2026-12-12T21:00:02.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+     "wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+    ]
+   },
+   {
+    "title": "OpenAI发布12篇数学论文，黎曼猜想证明引热议",
+    "sum": "OpenAI发布12篇数学论文，包括约150页的黎曼猜想推广版本证明。数学教授称其风格\"超现实\"，MIT数学家报告提议证明通过Lean形式化验证，展示AI在高阶数学领域的突破。",
+    "topic": "数学推理,AI研",
+    "heat": 51,
+    "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-13T11:22:52.000Z",
+    "keys": [
+     "the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai"
+    ]
+   },
+   {
+    "title": "英国AI安全研究所发布前沿模型技术指南",
+    "sum": "英国AI安全研究所发布首套三份技术指南，规范前沿AI系统的监测、研究报告和风险文档要求。获Anthropic、Google DeepMind、OpenAI反馈，但强调遵循指南不足以确保安全。",
+    "topic": "AI安全,监管政",
+    "heat": 46,
+    "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-12T17:18:55.000Z",
+    "keys": [
+     "the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models"
+    ]
+   },
+   {
+    "title": "GPT-6.3 Astra：20分钟学会操作微缩胶片扫描仪",
+    "sum": "历史学家测试显示，OpenAI的GPT-6.3 Astra通过Computer Use功能自主学会操作微缩胶片扫描仪，每页耗时3.7秒、成本约50美分，展示AI在档案馆实际工作中的应用潜力。",
+    "topic": "多模态,Comp",
+    "heat": 45,
+    "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-13T14:35:39.000Z",
+    "keys": [
+     "the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes"
+    ]
+   },
+   {
+    "title": "Anthropic调查：用户担心依赖AI导致思考能力退化",
+    "sum": "Anthropic对近50万Claude用户的调查显示，约62%的受访者已经注意到自己或他人过度依赖AI，最大担忧是失去独立思考能力。这反映了AI广泛应用带来的社会心理问题。",
+    "topic": "AI依赖,用户研",
+    "heat": 43,
+    "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-13T19:15:52.000Z",
+    "keys": [
+     "the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "LangCore Live2D虚拟形象生成工具开源",
+    "sum": "GitHub开源项目提供零SDK的WebGL2 Live2D形象生成能力，支持本地人脸追踪和多语言UI。整合Agent能力，为虚拟人物创意应用提供低门槛方案。",
+    "topic": "虚拟形象,Age",
+    "heat": 69,
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-09T12:17:22.000Z",
+    "keys": [
+     "github.com/misakago/langcore-live2d-studio"
+    ]
+   },
+   {
+    "title": "免费AI API集合项目上线",
+    "sum": "GitHub开源项目汇总89个免费AI服务商和458个免费模型，提供每月高达20万免费请求额度。为开发者降低成本、快速原型设计提供参考。",
+    "topic": "开源项目,API",
+    "heat": 66,
+    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-10T15:21:20.000Z",
+    "keys": [
+     "github.com/ritonchain/awesome-free-ai-apis"
+    ]
+   },
+   {
+    "title": "AI交易代理团队开源项目",
+    "sum": "GitHub开源项目，集成多个AI交易代理框架（Vibe-Trading、TradingAgents、OpenAI Agents SDK）和GPT-6.3 Astra，支持回测和实时交易，提供从零学习量化交易和实时交易两条路径。",
+    "topic": "Agent,交易",
+    "heat": 63,
+    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-11T21:31:11.000Z",
+    "keys": [
+     "github.com/51bodila/awesome-chatgpt-trading"
+    ]
+   },
+   {
+    "title": "单图2.5D视差动画生成工具开源",
+    "sum": "开源项目通过原生RGBA层分解将平面图像转为60fps 2.5D视差视频，支持自动补画和零AI变形。为内容创作提供新能力。",
+    "topic": "视频生成,开源工",
+    "heat": 58,
+    "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-09T16:31:18.000Z",
+    "keys": [
+     "github.com/maobao-ai/banana3-25d-parallax"
+    ]
+   },
+   {
+    "title": "开源模型确定性BitTorrent哈希标准",
+    "sum": "提出为开源模型建立确定性BitTorrent信息哈希的方案，便于版本追踪和去中心化分发。促进模型开源生态的透明和互操作性。",
+    "topic": "开源模型,基础设",
+    "heat": 57,
+    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50876782",
+    "publishedAt": "2026-12-13T14:26:20.000Z",
+    "keys": [
+     "github.com/pirateface/pirateface_cli/blob/main/docs/packing_spec.md"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "OpenAI宣称证明Schanuel猜想",
+    "sum": "OpenAI发表论文声称提供Schanuel猜想的证明。这是数论领域的重大问题，若证明成立将具有重要数学意义。",
+    "topic": "数学证明,AI定",
+    "heat": 67,
+    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50869920",
+    "publishedAt": "2026-12-12T21:35:37.000Z",
+    "keys": [
+     "github.com/openai/math/blob/main/preprints/schanuels-conjecture-december-11-2026/paper.pdf"
+    ]
+   },
+   {
+    "title": "Qwen-SVG：统一视觉语言音频生成方法",
+    "sum": "通过纯代码表示实现多模态生成，桥接语言、图像、音频等不同表示的语义差距。为统一多模态模型设计提供新思路。",
+    "topic": "多模态,生成模型",
+    "heat": 62,
+    "url": "https://huggingface.co/papers/2612.15631",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-08T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.15631"
+    ]
+   },
+   {
+    "title": "JoyAI电商专用多模态基础模型",
+    "sum": "京东发布电商领域多模态大模型JoyAI-Retail-VL，针对在线零售视觉搜索、购物助手等场景优化，在成本和延迟约束下兼顾通用能力和领域专长。",
+    "topic": "多模态,垂直模型",
+    "heat": 59,
+    "url": "https://huggingface.co/papers/2612.16321",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-09T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.16321"
+    ]
+   },
+   {
+    "title": "编码Agent能否开发搜索引擎基准测试",
+    "sum": "首次发布搜索引擎开发基准测试，包含47个任务覆盖现代搜索栈全环节。评估编码Agent在实际工程问题上的能力。",
+    "topic": "Agent,编码",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2612.16984",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-09T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.16984"
+    ]
+   },
+   {
+    "title": "Code as Pixels：用语言模型程序改进图像扩散模型",
+    "sum": "将代码作为像素级表示，增强扩散模型对文本、布局和结构的控制能力。解决传统图生文模型的准确性问题。",
+    "topic": "图像生成,提示词",
+    "heat": 57,
+    "url": "https://huggingface.co/papers/2612.17346",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-09T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.17346"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 11,
+  "co": 7,
+  "prod": 13,
+  "paper": 19
+ }
+}
