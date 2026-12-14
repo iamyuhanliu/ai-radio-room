@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T23:00:23.278Z",
+ "items": {
+  "kol": [
+   {
+    "title": "年轻用户对 AI 生成内容兴趣下降",
+    "sum": "HN 讨论表明年轻观众对 AI 生成的内容失去兴趣。这反映了用户对 AI 内容质量和真实性的态度变化，是值得关注的用户行为趋势。",
+    "topic": "AI内容",
+    "heat": 76,
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50883914",
+    "publishedAt": "2026-12-14T01:37:28.000Z",
+    "keys": [
+     "kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content"
+    ]
+   },
+   {
+    "title": "AI 每 15 天生成互联网规模数据",
+    "sum": "分析指出 AI 模型生成的数据量达到互联网规模，每 15 天生成等量内容。反映 AI 对数据生态的深刻影响。",
+    "topic": "数据规模",
+    "heat": 71,
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50879862",
+    "publishedAt": "2026-12-13T19:06:06.000Z",
+    "keys": [
+     "sid.ai/research/llm-output-vs-human-text"
+    ]
+   },
+   {
+    "title": "开发者如何应对 AI 焦虑",
+    "sum": "开发者讨论如何处理过去两年的 AI 相关焦虑，包括对行业炒作、过度承诺和监管风险的担忧。反映了技术社区对 AI 发展的理性反思。",
+    "topic": "行业观察",
+    "heat": 70,
+    "url": "https://news.ycombinator.com/item?id=50890747",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50890747",
+    "publishedAt": "2026-12-14T14:50:12.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=50890747"
+    ]
+   },
+   {
+    "title": "反对开源模型身份验证要求",
+    "sum": "技术社区呼吁国会反对对开源 AI 模型实施身份验证检查。涉及开源模型的监管政策讨论。",
+    "topic": "开源模型",
+    "heat": 62,
+    "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50892409",
+    "publishedAt": "2026-12-14T16:32:17.000Z",
+    "keys": [
+     "osaidefense.org/campaigns/stop-the-trace-act"
+    ]
+   },
+   {
+    "title": "@steipete：Astra 原生音视频理解带来突破",
+    "sum": "@steipete：Astra 原生支持音视频理解，无需依赖转录等技巧，显著降低成本、提升速度。评价这是多模态能力发展的重要进步。",
+    "topic": "多模态模型",
+    "heat": 62,
+    "url": "https://x.com/steipete/status/2132570587646365909",
+    "source": "X · @steipete",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2132570587646365909",
+     "handle": "steipete",
+     "name": "Peter Steinberger"
+    },
+    "publishedAt": "2026-12-14T20:17:03.000Z",
+    "keys": [
+     "x.com/steipete/status/2132570587646365909"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "OpenAI发布Skydive电脑操控功能",
+    "sum": "OpenAI推出Skydive，让ChatGPT能实时查看和操控Mac电脑，用户可通过文字或语音指令引导AI执行任务，是视觉Agent的重要应用进展。",
+    "topic": "Agent,视觉",
+    "heat": 54,
+    "url": "https://openai.com/index/meet-skydive",
+    "source": "OpenAI",
+    "alsoBy": [],
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "keys": [
+     "openai.com/index/meet-skydive"
+    ]
+   },
+   {
+    "title": "Perplexity融资350亿美元估值获Nvidia参投",
+    "sum": "Perplexity完成融资，估值达350亿美元，Nvidia等机构参投。反映AI搜索/Agent赛道的资本热度。",
+    "topic": "融资",
+    "heat": 49,
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-14T20:41:52.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia"
+    ]
+   },
+   {
+    "title": "AWS发布Agent成本控制和治理工具",
+    "sum": "AWS在re:Invent 2026推出Bedrock AgentCore和Strands等新工具，帮助企业控制AI成本、治理Agent集群。反映Agent应用进入生产阶段的关键需求。",
+    "topic": "Agent",
+    "heat": 48,
+    "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+    "source": "AWS Machine Learning",
+    "alsoBy": [],
+    "publishedAt": "2026-12-14T18:44:07.000Z",
+    "keys": [
+     "aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands"
+    ]
+   },
+   {
+    "title": "Google推出新Gemini Agent对标竞品",
+    "sum": "Google发布增强的Gemini Agent，在美国等地上线，与其他厂商Agent产品竞争。体现大模型厂商Agent能力竞争升级。",
+    "topic": "Agent",
+    "heat": 46,
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-14T17:00:00.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct"
+    ]
+   },
+   {
+    "title": "Meta秘密书籍扫描项目曝光",
+    "sum": "政治新闻网Politico报道Meta实施\"Project Vellum\"计划，购买数百万本书籍通过工业扫描器处理用于AI训练。这反映AI模型训练的数据获取方式和潜在的版权、隐私争议。",
+    "topic": "数据伦理,版权",
+    "heat": 46,
+    "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "source": "The Verge",
+    "alsoBy": [],
+    "publishedAt": "2026-12-14T15:27:04.000Z",
+    "keys": [
+     "theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "DeepSeek v4.1 Flash 1214 发布",
+    "sum": "DeepSeek 发布新版本 v4.1 Flash 1214。该模型在 HN 获得高热度讨论，用户关注其性能表现和实际使用体验。",
+    "topic": "开源模型",
+    "heat": 87,
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50889013",
+    "publishedAt": "2026-12-14T12:40:17.000Z",
+    "keys": [
+     "api-docs.deepseek.com/zh-cn/updates"
+    ]
+   },
+   {
+    "title": "Gemini Agent 发布",
+    "sum": "Google 发布 Gemini Agent 产品。在 HN 获得较高关注度，代表 Agent 技术的新进展。",
+    "topic": "Agent",
+    "heat": 66,
+    "url": "https://gemini.google/overview/agent/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50893169",
+    "publishedAt": "2026-12-14T17:12:31.000Z",
+    "keys": [
+     "gemini.google/overview/agent"
+    ]
+   },
+   {
+    "title": "P-Accept 论文录取概率预测工具",
+    "sum": "开源工具 P-Accept 使用零样本转移为顶级 AI 会议（ICLR、NeurIPS、ICML）预测论文录取概率，提供 Web GUI 和智能体接口。",
+    "topic": "开源工具",
+    "heat": 62,
+    "url": "https://github.com/mikutyan4/P-Accept",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-08T08:20:41.000Z",
+    "keys": [
+     "github.com/mikutyan4/p-accept"
+    ]
+   },
+   {
+    "title": "GPT代码视频生成技能包",
+    "sum": "整合662个开源AI视频生成提示词和脚本，支持多款模型，提供反推提示词和逆向拆解功能。为GPT、Claude等模型用户提供开箱即用的视频生成工具库。",
+    "topic": "视频生成,代码工",
+    "heat": 57,
+    "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-12T08:03:30.000Z",
+    "keys": [
+     "github.com/zhenbai123/gpt-code-video-skills"
+    ]
+   },
+   {
+    "title": "提示词和Agent工程实战指南",
+    "sum": "介绍提示词工程和代码Agent开发的实践方法，涵盖提示词评估、Agent开发、代码审查等核心技能。为开发者提供系统的Agent工程最佳实践。",
+    "topic": "Agent,提示",
+    "heat": 56,
+    "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-10T21:52:25.000Z",
+    "keys": [
+     "github.com/o2eg/prompt-and-agent-engineering"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "LingSante-3.1-flash 医疗大模型发布",
+    "sum": "开源医疗专用 MoE 模型 LingSante-3.1-flash，560B 总参数、25B 活跃参数，强化医学推理能力。针对医疗工作流设计，支持证据解释和环境交互。",
+    "topic": "医疗模型",
+    "heat": 74,
+    "url": "https://huggingface.co/papers/2612.16318",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-09T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.16318"
+    ]
+   },
+   {
+    "title": "机器人经验转移学习方法",
+    "sum": "研究如何通过编码智能体将本地机器人经验转化为可转移技能，支持跨机器人、相机和场景适配，无需新数据或重新训练。",
+    "topic": "机器人学习",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2612.17072",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.17072"
+    ]
+   },
+   {
+    "title": "Lento 1.0 实时机器人智能体框架",
+    "sum": "开源框架 Lento 1.0 通过最小化完整接口实现实时机器人操作智能体，解决专有 VLM 远程调用延迟问题，兼顾速度和通用性。",
+    "topic": "机器人智能体",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2612.18627",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.18627"
+    ]
+   },
+   {
+    "title": "Qwen-Image-2.1：通用快速图像生成模型",
+    "sum": "通义推出的开源图像生成基础模型，在文本渲染、人像、美学等多领域表现均衡。相比专有模型更轻量高效。",
+    "topic": "图像生成,开源模",
+    "heat": 55,
+    "url": "https://huggingface.co/papers/2612.18943",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.18943"
+    ]
+   },
+   {
+    "title": "Echo-RoboWorld 机器人数据平台",
+    "sum": "构建 Echo-RoboWorld 机器人视频数据平台，使用动作条件视频世界模型适配头摄像头视图，同步编码器目标和命令动作，提供审计的数据对。",
+    "topic": "机器人数据",
+    "heat": 54,
+    "url": "https://huggingface.co/papers/2612.18985",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.18985"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 9,
+  "co": 17,
+  "prod": 24,
+  "paper": 23
+ }
+}
