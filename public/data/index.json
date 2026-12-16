@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T23:00:23.280Z",
+ "updatedAt": "2026-12-16T01:25:53.650Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -590,6 +590,22 @@
    "keyword": "开源模型",
    "head": {
     "title": "DeepSeek v4.1 Flash 1214 发布",
+    "cat": "prod"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "raw": {
+    "kol": 10,
+    "co": 34,
+    "prod": 32,
+    "paper": 25
+   },
+   "total": 101,
+   "big": false,
+   "keyword": "Agent工具",
+   "head": {
+    "title": "Freefall：开源语音屏幕Agent工具",
     "cat": "prod"
    }
   }
