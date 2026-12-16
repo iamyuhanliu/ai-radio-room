@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T01:25:53.650Z",
+ "updatedAt": "2026-12-16T16:10:42.718Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -596,17 +596,17 @@
   {
    "date": "2026-12-16",
    "raw": {
-    "kol": 10,
-    "co": 34,
-    "prod": 32,
-    "paper": 25
+    "kol": 16,
+    "co": 27,
+    "prod": 26,
+    "paper": 26
    },
-   "total": 101,
+   "total": 95,
    "big": false,
-   "keyword": "Agent工具",
+   "keyword": "多模态模型,Ge",
    "head": {
-    "title": "Freefall：开源语音屏幕Agent工具",
-    "cat": "prod"
+    "title": "Google发布Gemini Decision 2多模态模型",
+    "cat": "co"
    }
   }
  ]

@@ -1,97 +1,85 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T01:25:53.649Z",
+ "generatedAt": "2026-12-16T16:10:42.716Z",
  "items": {
   "kol": [
    {
-    "title": "@amasad：DeepSeek Flash 最小却最聪慧",
-    "sum": "Amasad 评论 DeepSeek Flash 虽是列表中最小的模型，却是唯一解决某个问题的模型。指出在模型规模和能力间存在有趣的权衡，值得关注小模型的潜力。",
-    "topic": "小模型,Deep",
-    "heat": 64,
-    "url": "https://x.com/amasad/status/2132861659307745507",
-    "source": "X · @amasad",
-    "alsoBy": [],
-    "tweet": {
-     "id": "2132861659307745507",
-     "handle": "amasad",
-     "name": "Amjad Masad"
-    },
-    "publishedAt": "2026-12-15T15:33:40.000Z",
-    "keys": [
-     "x.com/amasad/status/2132861659307745507"
-    ]
-   },
-   {
-    "title": "Anthropic和OpenAI SDK导致Go二进制增大75MB",
-    "sum": "@thsottiaux指出使用Anthropic和OpenAI官方SDK会显著增加Go程序体积，提出了实际工程问题，对开发者有参考价值。",
-    "topic": "开发工具",
-    "heat": 62,
-    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "title": "AI医学诊断现状：10年后仍难以替代放射科医生",
+    "sum": "HN讨论热帖指出，尽管承诺多年，AI在完整CT报告诊断上失败率仍达81-93%，反映了AI医学应用距离实际临床部署仍有巨大鸿沟，引发对AI能力和医疗责任的思考。",
+    "topic": "AI医疗,诊断模",
+    "heat": 79,
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
     "source": "Hacker News",
     "alsoBy": [],
-    "discussion": "https://news.ycombinator.com/item?id=50906767",
-    "publishedAt": "2026-12-15T16:19:24.000Z",
+    "discussion": "https://news.ycombinator.com/item?id=50917761",
+    "publishedAt": "2026-12-16T11:02:32.000Z",
     "keys": [
-     "jo3-l.dev/posts/chonky-sdk"
+     "radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports"
     ]
    },
    {
-    "title": "@emollick：呼吁开放 Google Books 供 LLM 学习",
-    "sum": "Mollick 评论 Google Books 拥有巨量未被人类阅读的数据资源，建议至少向学者开放 LLM 访问权限，获得 1167 个赞表明这一观点引起共鸣。",
-    "topic": "数据,LLM,政",
-    "heat": 61,
-    "url": "https://x.com/emollick/status/2132888540396810515",
-    "source": "X · @emollick",
-    "alsoBy": [],
-    "tweet": {
-     "id": "2132888540396810515",
-     "handle": "emollick",
-     "name": "Ethan Mollick"
-    },
-    "publishedAt": "2026-12-15T17:20:29.000Z",
-    "keys": [
-     "x.com/emollick/status/2132888540396810515"
-    ]
-   },
-   {
-    "title": "@emollick：Agent在科研中让月度工作缩至下午",
-    "sum": "分享Anthropic报告数据，Agent在AI研究工作中的生产力提升极其显著，原需一个月的工作现在下午就能完成。展现了Agent在聚焦领域的实际效果。",
-    "topic": "Agent,生产",
-    "heat": 60,
-    "url": "https://x.com/emollick/status/2132866483365835141",
-    "source": "X · @emollick",
-    "alsoBy": [],
-    "tweet": {
-     "id": "2132866483365835141",
-     "handle": "emollick",
-     "name": "Ethan Mollick"
-    },
-    "publishedAt": "2026-12-15T15:52:51.000Z",
-    "keys": [
-     "x.com/emollick/status/2132866483365835141"
-    ]
-   },
-   {
-    "title": "保护开源模型和言论自由",
-    "sum": "HN讨论开源AI模型监管和言论自由的平衡问题，涉及重要的产业政策方向。",
-    "topic": "开源模型",
-    "heat": 55,
-    "url": "https://openintelligence.foundation/protect-open-models/",
+    "title": "@讨论：AI成本从便宜到不可或缺",
+    "sum": "HN热门讨论分析AI服务从低价便利工具演变为业务必需品的过程，以及随之而来的成本和依赖问题，反映AI商业模式的转变趋势。",
+    "topic": "AI成本,商业模",
+    "heat": 72,
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
     "source": "Hacker News",
     "alsoBy": [],
-    "discussion": "https://news.ycombinator.com/item?id=50913048",
-    "publishedAt": "2026-12-16T00:36:57.000Z",
+    "discussion": "https://news.ycombinator.com/item?id=50911359",
+    "publishedAt": "2026-12-15T21:57:34.000Z",
     "keys": [
-     "openintelligence.foundation/protect-open-models"
+     "thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it"
+    ]
+   },
+   {
+    "title": "LLM时代Go语言的贡献变化",
+    "sum": "HN讨论Go语言在LLM时代的开发贡献趋势，探讨大模型如何改变了编程语言的生态和开发者行为，反映AI工具对传统编程实践的影响。",
+    "topic": "编程语言,AI编",
+    "heat": 67,
+    "url": "https://go.dev/blog/llm-era",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50905666",
+    "publishedAt": "2026-12-15T14:53:47.000Z",
+    "keys": [
+     "go.dev/blog/llm-era"
+    ]
+   },
+   {
+    "title": "@讨论：AI攻击工具暴露技术债问题",
+    "sum": "HN讨论AI安全攻击工具如何揭示和加剧系统中的技术债问题，对企业基础设施稳定性造成压力，引发对AI安全性和系统脆弱性的关注。",
+    "topic": "AI安全,技术债",
+    "heat": 67,
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50914441",
+    "publishedAt": "2026-12-16T03:26:39.000Z",
+    "keys": [
+     "krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
+    ]
+   },
+   {
+    "title": "@讨论：LLM加速无损压缩速度",
+    "sum": "HN讨论利用LLM显著提高无损数据压缩效率的方法，展示大模型在传统计算任务中的新应用潜力，获得181个points和96条评论的高度关注。",
+    "topic": "压缩算法,LLM",
+    "heat": 63,
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50913660",
+    "publishedAt": "2026-12-16T01:42:12.000Z",
+    "keys": [
+     "blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms"
     ]
    }
   ],
   "co": [
    {
-    "title": "@OfficialLoganK：Gemini Decision 2模型发布",
-    "sum": "Google推出Gemini Decision 2决策模型，支持多模态输入，价格$0.1/百万输入token，输出免费，延迟120-170ms，上下文256K。这是Google官方产品发布。",
-    "topic": "多模态模型",
-    "heat": 83,
+    "title": "Google发布Gemini Decision 2多模态模型",
+    "sum": "Google推出Gemini Decision 2，支持图像、音频、视频、PDF和文本输入，输入价格$0.1/百万token，输出免费，端到端延迟120-170ms，上下文窗口256K。性能和价格相比竞品有竞争力。",
+    "topic": "多模态模型,Ge",
+    "heat": 88,
     "url": "https://x.com/OfficialLoganK/status/2132955991616741488",
     "source": "X · @OfficialLoganK",
     "alsoBy": [],
@@ -106,10 +94,10 @@
     ]
    },
    {
-    "title": "@OfficialLoganK：Lyria 4音乐模型发布",
-    "sum": "Google推出Lyria 4音乐模型，支持音乐理解、音频参考、分段编辑、音源分离等功能，通过API提供。这是官方产品发布动态。",
-    "topic": "多模态生成",
-    "heat": 73,
+    "title": "Google发布Lyria 4音乐生成模型",
+    "sum": "Google推出Lyria 4音乐模型，设计为协作工具，支持音乐理解、音频参考、分段编辑、音源分离、风格转换、音乐翻译等功能，通过API提供。展示AI在音乐创作领域的多功能应用。",
+    "topic": "音乐生成,多模态",
+    "heat": 74,
     "url": "https://x.com/OfficialLoganK/status/2132899753675628698",
     "source": "X · @OfficialLoganK",
     "alsoBy": [],
@@ -124,52 +112,57 @@
     ]
    },
    {
-    "title": "巴西Nubank为AI Agent提供MCP服务器",
-    "sum": "传统金融公司Nubank推出MCP服务器支持AI Agent集成，展现企业在AI代理接入方面的动作。",
-    "topic": "Agent应用",
-    "heat": 58,
-    "url": "https://nu-mcp.nubank.com.br/?lang=en",
+    "title": "DeepSeek Flash在编程Agent基准上提升12分",
+    "sum": "DeepSeek Flash模型在Artificial Analysis编程Agent指数上取得显著进展，提升12分。反映出DeepSeek在Agent应用领域的快速迭代和性能改进。",
+    "topic": "Agent,编程",
+    "heat": 70,
+    "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
     "source": "Hacker News",
     "alsoBy": [],
-    "discussion": "https://news.ycombinator.com/item?id=50899739",
-    "publishedAt": "2026-12-15T01:24:02.000Z",
+    "discussion": "https://news.ycombinator.com/item?id=50916885",
+    "publishedAt": "2026-12-16T09:15:56.000Z",
     "keys": [
-     "nu-mcp.nubank.com.br?lang=en"
+     "twitter.com/artificialanlys/status/2133008110524805444"
     ]
    },
    {
-    "title": "Anthropic 公开募股定价",
-    "sum": "Anthropic 完成首次公开募股定价，标志着 AI 领先企业的重要融资里程碑，反映市场对生成式 AI 领域的投资热情。",
-    "topic": "融资,公司动态",
-    "heat": 54,
-    "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-    "source": "Anthropic",
+    "title": "Neon支持Google Workspace账户付费订阅",
+    "sum": "Google发布通过Google Workspace账户订阅Neon付费计划的功能，简化企业用户的付费流程，降低使用门槛，扩大产品在企业市场的覆盖。",
+    "topic": "企业应用,支付集",
+    "heat": 58,
+    "url": "https://x.com/OfficialLoganK/status/2132981504137744639",
+    "source": "X · @OfficialLoganK",
     "alsoBy": [],
-    "publishedAt": null,
+    "tweet": {
+     "id": "2132981504137744639",
+     "handle": "OfficialLoganK",
+     "name": "Logan Kilpatrick"
+    },
+    "publishedAt": "2026-12-15T23:29:54.000Z",
     "keys": [
-     "anthropic.com/news/anthropic-prices-initial-public-offering"
+     "x.com/officiallogank/status/2132981504137744639"
     ]
    },
    {
-    "title": "OpenAI：企业AI应用差距正在扩大",
-    "sum": "OpenAI分析2026年企业AI使用翻倍增长，Agent应用遍布各行业，但先行者与落后者差距扩大。预示2027年Agent企业成为主流。",
-    "topic": "Agent,企业",
-    "heat": 49,
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
-    "source": "OpenAI",
+    "title": "Google发布AI交互数据：6000万次对话洞察",
+    "sum": "Google最新ATLAS数据显示AI涉及近80%职业，但90%交互发生在工作外，揭示AI在日常生活中的广泛渗透。",
+    "topic": "AI应用、数据分",
+    "heat": 52,
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "source": "Google AI",
     "alsoBy": [],
-    "publishedAt": "2026-12-15T06:00:00.000Z",
+    "publishedAt": "2026-12-15T14:00:00.000Z",
     "keys": [
-     "openai.com/index/enterprise-ai-in-2027"
+     "blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026"
     ]
    }
   ],
   "prod": [
    {
-    "title": "Freefall：开源语音屏幕Agent工具",
-    "sum": "GitHub开源项目，提供OpenAI Skydive的开源替代方案，支持macOS上的语音和屏幕交互，兼容任何AI模型。近7000星表明社区关注度高。",
-    "topic": "Agent工具",
-    "heat": 84,
+    "title": "Freefall：OpenAI Skydive开源替代品",
+    "sum": "GitHub上新兴的开源项目Freefall，是OpenAI Skydive的替代品，提供macOS上的语音+屏幕智能体功能，支持任何模型接入。已获得15660个star，展示了开源语音交互Agent的市场需求。",
+    "topic": "Agent,语音",
+    "heat": 87,
     "url": "https://github.com/walidboulanouar/freefall",
     "source": "GitHub",
     "alsoBy": [],
@@ -179,10 +172,39 @@
     ]
    },
    {
-    "title": "Omega：自进化Agent框架开源",
-    "sum": "开源项目提供长时间运行的自进化Agent团队框架，已获得近900星关注，支持复杂任务协作。",
-    "topic": "Agent框架",
-    "heat": 66,
+    "title": "DeskDive：Rust版屏幕交互Agent工具",
+    "sum": "GitHub开源项目DeskDive是OpenAI Skydive的跨平台Rust替代品，仅16MB大小，<6ms屏幕捕获延迟，支持DeepSeek、Gemini Live等多种模型，已获570个star。",
+    "topic": "Agent,屏幕",
+    "heat": 73,
+    "url": "https://github.com/lymvista/DeskDive",
+    "source": "GitHub",
+    "alsoBy": [
+     "Show HN"
+    ],
+    "publishedAt": "2026-12-15T09:45:49.000Z",
+    "keys": [
+     "github.com/lymvista/deskdive"
+    ]
+   },
+   {
+    "title": "Browser in the Agent API：浏览器Agent新能力",
+    "sum": "新的Agent API集成了浏览器能力，使AI Agent可直接控制浏览器执行任务。这是Agent应用从API调用向实际交互能力升级的重要进展。",
+    "topic": "Agent,AP",
+    "heat": 69,
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50905922",
+    "publishedAt": "2026-12-15T15:13:59.000Z",
+    "keys": [
+     "perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+    ]
+   },
+   {
+    "title": "Omega：自进化多Agent框架",
+    "sum": "GitHub开源项目Omega提供下一代自进化长周期自主Agent和Agent团队框架，采用Apache-2.0许可，已获1254个star，满足多Agent协作和持续学习的需求。",
+    "topic": "Agent,多A",
+    "heat": 68,
     "url": "https://github.com/future-agi/omega",
     "source": "GitHub",
     "alsoBy": [],
@@ -192,10 +214,10 @@
     ]
    },
    {
-    "title": "Plumb：自主多 Agent 零日漏洞挖掘系统",
-    "sum": "GitHub 项目实现闭源软件的自主零日漏洞研究系统，支持真实部署和实时 RCE 验证，702 stars 反映安全研究者的高度关注。",
-    "topic": "安全研究,Age",
-    "heat": 64,
+    "title": "Plumb：自动化0day漏洞挖掘Agent系统",
+    "sum": "开源项目Plumb实现多Agent自动化0day漏洞研究系统，支持闭源软件实际部署和RCE验证。展示AI Agent在安全研究领域的实际应用价值。",
+    "topic": "Agent,安全",
+    "heat": 65,
     "url": "https://github.com/Exploit-Garbage/Plumb",
     "source": "GitHub",
     "alsoBy": [],
@@ -203,108 +225,80 @@
     "keys": [
      "github.com/exploit-garbage/plumb"
     ]
-   },
-   {
-    "title": "nb3-pixel-character-craft：开源像素精灵生成工具",
-    "sum": "GitHub 开源项目提供 Nano Banana 3 Agent 技能，用于生成 2D 游戏像素精灵，包含 12 套风格模板和完整的骨骼绑定工具，829 stars 表明社区热情高涨。",
-    "topic": "开源项目,Age",
-    "heat": 61,
-    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-    "source": "GitHub",
-    "alsoBy": [],
-    "publishedAt": "2026-12-13T03:00:55.000Z",
-    "keys": [
-     "github.com/cayden970207/nb3-pixel-character-craft"
-    ]
-   },
-   {
-    "title": "Browser in the Agent API：浏览器集成 Agent 能力",
-    "sum": "新的 API 将浏览器功能整合到 Agent 系统中，HN 获得 91 分和 55 条评论，表明开发者对此功能有实际需求。",
-    "topic": "Agent,AP",
-    "heat": 57,
-    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-    "source": "Hacker News",
-    "alsoBy": [],
-    "discussion": "https://news.ycombinator.com/item?id=50905922",
-    "publishedAt": "2026-12-15T15:13:59.000Z",
-    "keys": [
-     "perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
-    ]
    }
   ],
   "paper": [
    {
-    "title": "OpenPhysics-Bench：AI自主研究基准",
-    "sum": "新论文介绍用于评估自主AI Agent在物理学开放问题上的进展的基准，包含50个跨7个物理子领域的任务，其中41个是开放研究问题。",
-    "topic": "Agent评估",
-    "heat": 73,
-    "url": "https://huggingface.co/papers/2612.18501",
+    "title": "360°-JEPA：全景图像潜在预测模型",
+    "sum": "论文提出360°-JEPA，通过潜在预测让预训练视觉编码器学习全景图几何。利用360度球面上光线对应的特性，可在无标注全景图数据上进行自监督学习，具有创新的几何处理方式。",
+    "topic": "视觉模型,自监督",
+    "heat": 72,
+    "url": "https://huggingface.co/papers/2612.22573",
     "source": "HF Daily Papers",
     "alsoBy": [],
-    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "publishedAt": "2026-12-13T19:00:00.000Z",
     "keys": [
-     "huggingface.co/papers/2612.18501"
+     "huggingface.co/papers/2612.22573"
     ]
    },
    {
-    "title": "NexTron：新一代模型训练引擎",
-    "sum": "论文介绍Physion Labs的GPU无关训练引擎，通过RAM为中心的架构突破显存限制，降低前沿模型的训练成本。",
-    "topic": "训练算法",
+    "title": "HiDream Video：物理和因果推理的视频生成",
+    "sum": "论文介绍HiDream Video系列模型（HiDream-O1-Video和HiDream-A1），通过多层次因果关联学习实现忠实的物理动力学和因果推理，推进视频生成从视觉逼真向物理智能的升级。",
+    "topic": "视频生成,物理推",
     "heat": 70,
-    "url": "https://huggingface.co/papers/2612.20313",
+    "url": "https://huggingface.co/papers/2612.22396",
     "source": "HF Daily Papers",
     "alsoBy": [],
-    "publishedAt": "2026-12-11T19:00:00.000Z",
+    "publishedAt": "2026-12-13T19:00:00.000Z",
     "keys": [
-     "huggingface.co/papers/2612.20313"
+     "huggingface.co/papers/2612.22396"
     ]
    },
    {
-    "title": "ArcheOne-3D：3D原生多模态模型",
-    "sum": "新论文提出首个3D原生的多模态大模型，扩展了现有2D模型的能力，支持3D物体的空间理解和交互，推进空间智能系统发展。",
-    "topic": "3D视觉",
-    "heat": 68,
-    "url": "https://huggingface.co/papers/2612.19038",
+    "title": "Just-in-Time Worlds：动态生成的Agent世界模型",
+    "sum": "论文提出动态生成的世界模型概念，不预先构建而是根据用户移动动态生成区域，结合视频模型和编码Agent优势实现实时交互和状态保持，推进Agent环境的可扩展性。",
+    "topic": "Agent,世界",
+    "heat": 67,
+    "url": "https://huggingface.co/papers/2612.22951",
     "source": "HF Daily Papers",
     "alsoBy": [],
-    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "publishedAt": "2026-12-13T19:00:00.000Z",
     "keys": [
-     "huggingface.co/papers/2612.19038"
+     "huggingface.co/papers/2612.22951"
     ]
    },
    {
-    "title": "Alpöge–Anonymous–Claude Lean证明验证",
-    "sum": "论文涉及Claude等AI模型在形式化数学证明中的应用，展现AI在数学推理领域的实际成果。",
-    "topic": "推理模型",
-    "heat": 64,
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-    "source": "Hacker News",
+    "title": "TAM：点追踪器变身机器人操作策略",
+    "sum": "论文创新性地将预训练视频扩散3D点追踪器改用为机器人操作策略，从RGB-D观察和指令预测密集3D场景运动和机器人动作，仅用合成数据训练却零样本迁移到真实环境。",
+    "topic": "机器人,视觉控制",
+    "heat": 63,
+    "url": "https://huggingface.co/papers/2612.22942",
+    "source": "HF Daily Papers",
     "alsoBy": [],
-    "discussion": "https://news.ycombinator.com/item?id=50899093",
-    "publishedAt": "2026-12-15T00:05:28.000Z",
+    "publishedAt": "2026-12-13T19:00:00.000Z",
     "keys": [
-     "math.mit.edu/~drew/alpoge-anon-claude/index.html"
+     "huggingface.co/papers/2612.22942"
     ]
    },
    {
-    "title": "CAMEL：多Agent系统框架",
-    "sum": "研究框架用于探索Agent系统的扩展规律，支持Agent数量、环境和进化的扩展，提供开源实现。",
-    "topic": "Agent框架",
-    "heat": 64,
-    "url": "https://huggingface.co/papers/2612.18082",
+    "title": "Sage Evolve：黑箱动态观测驱动的自进化框架",
+    "sum": "论文提出开源框架Sage Evolve v1.0，采用双环架构将模型优化与动态能力观测相结合，通过持续发现真实能力差距驱动训练优先级调整，解决静态基准饱和和过拟合问题。",
+    "topic": "模型优化,评估体",
+    "heat": 61,
+    "url": "https://huggingface.co/papers/2612.24800",
     "source": "HF Daily Papers",
     "alsoBy": [],
-    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "publishedAt": "2026-12-14T19:00:00.000Z",
     "keys": [
-     "huggingface.co/papers/2612.18082"
+     "huggingface.co/papers/2612.24800"
     ]
    }
   ]
  },
  "raw": {
-  "kol": 10,
-  "co": 34,
-  "prod": 32,
-  "paper": 25
+  "kol": 16,
+  "co": 27,
+  "prod": 26,
+  "paper": 26
  }
 }
