@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T11:50:16.394Z",
+ "items": {
+  "kol": [
+   {
+    "title": "用户呼吁停止滥用AI生成内容轰炸",
+    "sum": "开发者表达对被AI生成的大段文本轰炸的不满，指出仅用Claude提示语生成的内容并不代表专业能力。反映出AI工具滥用导致信息泛滥的现实问题。",
+    "topic": "AI伦理",
+    "heat": 91,
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50927814",
+    "publishedAt": "2026-12-16T23:28:40.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=50927814"
+    ]
+   },
+   {
+    "title": "@bcherny：模型进步导致工作延后现象",
+    "sum": "开发者观察到随着AI模型能力提升，团队成员倾向于将工作推迟到未来由更强大的模型完成，而不是现在就构建功能。这反映了AI快速进步对工程决策的深层影响。",
+    "topic": "AI应用",
+    "heat": 84,
+    "url": "https://x.com/bcherny/status/2133385146942529738",
+    "source": "X · @bcherny",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2133385146942529738",
+     "handle": "bcherny",
+     "name": "Boris Cherny"
+    },
+    "publishedAt": "2026-12-17T02:13:50.000Z",
+    "keys": [
+     "x.com/bcherny/status/2133385146942529738"
+    ]
+   },
+   {
+    "title": "AI削弱数十年的问题解决研究成果",
+    "sum": "研究指出AI使用可能削弱传统有效问题解决方法的研究价值。涉及AI对认知科学和教育长期影响的重要讨论。",
+    "topic": "AI伦理",
+    "heat": 75,
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50921804",
+    "publishedAt": "2026-12-16T16:23:17.000Z",
+    "keys": [
+     "fast.ai/posts/2026-12-09-problem-finding"
+    ]
+   },
+   {
+    "title": "@ThePrimeagen：AI生成个性化软件是未来方向",
+    "sum": "@ThePrimeagen认为为每个用户的独特流程生成定制化软件将是软件开发的未来方向，而非一刀切的通用产品。",
+    "topic": "AI应用",
+    "heat": 70,
+    "url": "https://x.com/ThePrimeagen/status/2133222193723298225",
+    "source": "X · @ThePrimeagen",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2133222193723298225",
+     "handle": "ThePrimeagen",
+     "name": "ThePrimeagen"
+    },
+    "publishedAt": "2026-12-16T15:26:18.000Z",
+    "keys": [
+     "x.com/theprimeagen/status/2133222193723298225"
+    ]
+   },
+   {
+    "title": "@ThePrimeagen：Google模型命名混乱",
+    "sum": "@ThePrimeagen吐槽无法跟上Google众多AI模型的命名和版本更新。反映出业界对模型爆炸和命名混乱的普遍困扰。",
+    "topic": "大模型",
+    "heat": 69,
+    "url": "https://x.com/ThePrimeagen/status/2133282861281050911",
+    "source": "X · @ThePrimeagen",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2133282861281050911",
+     "handle": "ThePrimeagen",
+     "name": "ThePrimeagen"
+    },
+    "publishedAt": "2026-12-16T19:27:23.000Z",
+    "keys": [
+     "x.com/theprimeagen/status/2133282861281050911"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Google发布Gemini Titanium模型",
+    "sum": "Google发布最新的Gemini Titanium模型。该发布在Hacker News获得高热度和广泛讨论，反映出业界对Google最新AI能力的关注。",
+    "topic": "大模型",
+    "heat": 95,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "source": "Hacker News",
+    "alsoBy": [
+     "Google DeepMind",
+     "Google AI"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50921547",
+    "publishedAt": "2026-12-16T16:03:28.000Z",
+    "keys": [
+     "deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+     "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+    ]
+   },
+   {
+    "title": "Google同意支付10亿美元和解FTC，允许学校禁用AI",
+    "sum": "Google与FTC达成和解，支付10亿美元并允许学校选择退出AI功能。反映出监管机构对教育领域AI应用的关注和学生隐私保护的重视。",
+    "topic": "AI监管",
+    "heat": 80,
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50921426",
+    "publishedAt": "2026-12-16T15:54:59.000Z",
+    "keys": [
+     "reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16"
+    ]
+   },
+   {
+    "title": "Allstate遭AI工具持续攻击",
+    "sum": "保险公司Allstate报告遭受AI工具的持续攻击。反映出AI技术被恶意利用进行自动化攻击的新威胁。",
+    "topic": "AI安全",
+    "heat": 77,
+    "url": "https://www.allstate.com/serviceupdate",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50921788",
+    "publishedAt": "2026-12-16T16:22:03.000Z",
+    "keys": [
+     "allstate.com/serviceupdate"
+    ]
+   },
+   {
+    "title": "Google发布Gemini Live 1和Duplex 1",
+    "sum": "Google发布Gemini Live 1和Gemini Live Duplex 1，为用户提供实时语音交互能力。推进AI对话系统的实时性和自然性。",
+    "topic": "大模型",
+    "heat": 73,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50925298",
+    "publishedAt": "2026-12-16T20:07:25.000Z",
+    "keys": [
+     "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
+    ]
+   },
+   {
+    "title": "DeepSeek Flash在编码基准上超越Sonnet和GPT",
+    "sum": "DeepSeek发布的Flash模型在编码基准测试中击败了Claude Sonnet 5.5和GPT-6 Astra。显示国内AI模型在特定领域的竞争力提升。",
+    "topic": "开源模型",
+    "heat": 72,
+    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50922254",
+    "publishedAt": "2026-12-16T16:53:55.000Z",
+    "keys": [
+     "requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Opensky：OpenAI Skydive的开源替代方案",
+    "sum": "新项目Opensky提供OpenAI Skydive服务的开源替代实现。为用户提供更开放、可自部署的选择。",
+    "topic": "开源项目",
+    "heat": 77,
+    "url": "https://github.com/saadkamal/opensky",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50920909",
+    "publishedAt": "2026-12-16T15:19:06.000Z",
+    "keys": [
+     "github.com/saadkamal/opensky"
+    ]
+   },
+   {
+    "title": "80岁老人用AI构建智慧游乐园",
+    "sum": "80岁创意工作者使用AI工具在iPad上构建了智慧互动系统，无需编程经验。展现AI民主化使各年龄段人群都能创造的可能性。",
+    "topic": "AI应用",
+    "heat": 71,
+    "url": "https://wisdomtable.ai/",
+    "source": "Show HN",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50927560",
+    "publishedAt": "2026-12-16T23:02:25.000Z",
+    "keys": [
+     "wisdomtable.ai"
+    ]
+   },
+   {
+    "title": "PixVerse-Omni：首个90秒2K视频生成模型",
+    "sum": "PixVerse-Omni是首个能原生生成90秒2K分辨率视频的多模态模型，支持文本、图像、多模态参考输入。在视频生成领域实现重要突破。",
+    "topic": "视频生成",
+    "heat": 69,
+    "url": "https://huggingface.co/papers/2612.25958",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-15T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.25958"
+    ]
+   },
+   {
+    "title": "OpenTV：开源短剧生成平台",
+    "sum": "开源Higgsfield和LibTV替代品，提供200+短剧和动画漫画模板，支持一键编辑工作流。兼容20多个AI编码Agent，本地成本低廉，可快速生成短视频内容。",
+    "topic": "视频生成、开源工",
+    "heat": 66,
+    "url": "https://github.com/nexu-io/opentv",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-14T16:35:31.000Z",
+    "keys": [
+     "github.com/nexu-io/opentv"
+    ]
+   },
+   {
+    "title": "NB3像素角色工具：开源游戏精灵生成",
+    "sum": "开源项目为Nano Banana 3提供像素2D游戏角色精灵生成能力，包含12种美术风格、100% CC0免费骨骼动画、等距和俯视图模板及自动镜像工具。适合游戏开发者快速创建角色资源。",
+    "topic": "游戏开发、开源工",
+    "heat": 65,
+    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-13T03:00:55.000Z",
+    "keys": [
+     "github.com/cayden970207/nb3-pixel-character-craft"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "人类-AI交互中的注意力错位问题研究",
+    "sum": "论文研究AI助手在多轮对话中生成的响应与用户实际注意力不匹配的问题，构建4万+轮真实数据集。针对AI交互中的沟通效率问题提出评估框架。",
+    "topic": "AI交互",
+    "heat": 70,
+    "url": "https://huggingface.co/papers/2612.11568",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-06T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.11568"
+    ]
+   },
+   {
+    "title": "人形智能体安全综合评估基准发布",
+    "sum": "论文提出Embodied-SafeWorld基准，强调以人为中心的具身智能体安全评估。指出现有评估忽视真实部署中的交互安全性问题。",
+    "topic": "机器人安全",
+    "heat": 63,
+    "url": "https://huggingface.co/papers/2612.21936",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-13T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.21936"
+    ]
+   },
+   {
+    "title": "AuraWorld：自进化代码世界模型",
+    "sum": "提出Agent驱动的代码世界模型自进化框架，通过Agent编写可执行程序作为世界设计，视频扩散模型指导现实观察生成。Agent负责观察、修订和迭代改进世界的真实性和一致性。",
+    "topic": "世界模型、Age",
+    "heat": 61,
+    "url": "https://huggingface.co/papers/2612.26709",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-15T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.26709"
+    ]
+   },
+   {
+    "title": "流式视频理解中的历史信息与现在的平衡",
+    "sum": "论文研究多模态大模型在流式视频理解中的记忆权衡问题，发现仅用最近帧的简单基线可匹配复杂记忆系统。提出通过互补自蒸馏改进的方法。",
+    "topic": "视频理解",
+    "heat": 60,
+    "url": "https://huggingface.co/papers/2612.26075",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-15T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.26075"
+    ]
+   },
+   {
+    "title": "Pull-Push向量量化：无辅助损失的码本学习",
+    "sum": "论文改进自回归图像生成器中的向量量化方法，消除辅助码本损失和承诺损失，直接优化重建损失。在VQ-tokenizer训练中实现效率提升。",
+    "topic": "图像生成",
+    "heat": 59,
+    "url": "https://huggingface.co/papers/2612.21769",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-14T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.21769"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 16,
+  "co": 30,
+  "prod": 21,
+  "paper": 25
+ }
+}

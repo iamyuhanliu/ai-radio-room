@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T16:10:42.718Z",
+ "updatedAt": "2026-12-17T11:50:16.395Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -606,6 +606,22 @@
    "keyword": "多模态模型,Ge",
    "head": {
     "title": "Google发布Gemini Decision 2多模态模型",
+    "cat": "co"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "raw": {
+    "kol": 16,
+    "co": 30,
+    "prod": 21,
+    "paper": 25
+   },
+   "total": 92,
+   "big": true,
+   "keyword": "大模型",
+   "head": {
+    "title": "Google发布Gemini Titanium模型",
     "cat": "co"
    }
   }
