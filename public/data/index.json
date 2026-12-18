@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T11:50:16.395Z",
+ "updatedAt": "2026-12-18T11:30:50.465Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -622,6 +622,22 @@
    "keyword": "大模型",
    "head": {
     "title": "Google发布Gemini Titanium模型",
+    "cat": "co"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "raw": {
+    "kol": 10,
+    "co": 26,
+    "prod": 18,
+    "paper": 25
+   },
+   "total": 79,
+   "big": true,
+   "keyword": "开源模型",
+   "head": {
+    "title": "Mistral发布5号Nano和Flash模型",
     "cat": "co"
    }
   }

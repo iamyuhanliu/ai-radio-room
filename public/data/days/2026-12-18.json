@@ -1,0 +1,298 @@
+{
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T11:30:50.464Z",
+ "items": {
+  "kol": [
+   {
+    "title": "Claude 5.5在华为GPU问题上触发安全防护",
+    "sum": "用户反映Claude Opus 5.5在询问华为Atlas300i GPU的技术细节时触发了安全防护机制，引发对模型内容审查政策的讨论。这个现象获得738点赞和339条评论，反映了AI安全政策的实际影响。",
+    "topic": "安全防护,内容审",
+    "heat": 83,
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50933107",
+    "publishedAt": "2026-12-17T09:18:12.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=50933107"
+    ]
+   },
+   {
+    "title": "Claude推出推测性猜想功能",
+    "sum": "Anthropic Claude推出新功能或特性。获得606点赞和356条评论，说明社区有较高关注度。",
+    "topic": "Claude,推",
+    "heat": 79,
+    "url": "https://www.anthropic.com/conjectures",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50938868",
+    "publishedAt": "2026-12-17T17:05:34.000Z",
+    "keys": [
+     "anthropic.com/conjectures"
+    ]
+   },
+   {
+    "title": "@rauchg：DeepSeek作为最优委托模型的优势",
+    "sum": "指出DeepSeek在作为大型模型的子任务委托模型中的强竞争力。提供了实操建议通过配置文件使用DeepSeek处理低复杂度任务以提升整体系统效能。",
+    "topic": "模型选择、Age",
+    "heat": 59,
+    "url": "https://x.com/rauchg/status/2133652411235614906",
+    "source": "X · @rauchg",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2133652411235614906",
+     "handle": "rauchg",
+     "name": "Guillermo Rauch"
+    },
+    "publishedAt": "2026-12-17T19:55:50.000Z",
+    "keys": [
+     "x.com/rauchg/status/2133652411235614906"
+    ]
+   },
+   {
+    "title": "@Meredith Whittaker：AI威胁两年内摧毁端对端加密",
+    "sum": "Signal基金会主席Whittaker警告AI可能在两年内使私密通讯变为不可能。她同时领导AI Now研究所，将AI安全与通讯隐私问题相联系。",
+    "topic": "隐私、安全",
+    "heat": 45,
+    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "source": "The Verge",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T15:00:00.000Z",
+    "keys": [
+     "theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+    ]
+   },
+   {
+    "title": "@swyx：Thinky是美国最有前景的新兴实验室",
+    "sum": "@swyx认为Thinky在交互模型API方面很有创意，紧跟Gemini Live和OpenAI Skydive发布，团队虽然资源远少于大模型厂商但竞争力强。观察新兴创新团队的战略方向。",
+    "topic": "Agent,交互",
+    "heat": 43,
+    "url": "https://x.com/swyx/status/2133743419722019090",
+    "source": "X · @swyx",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2133743419722019090",
+     "handle": "swyx",
+     "name": "swyx"
+    },
+    "publishedAt": "2026-12-18T01:57:28.000Z",
+    "keys": [
+     "x.com/swyx/status/2133743419722019090"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Mistral发布5号Nano和Flash模型",
+    "sum": "Mistral AI推出了新的模型版本，在HN获得1418个点赞和350条评论。这代表Mistral在模型产品线上的更新，可能涉及模型性能、效率或功能的改进。",
+    "topic": "开源模型",
+    "heat": 97,
+    "url": "https://mistral.ai/news/mistral-5/",
+    "source": "Hacker News",
+    "alsoBy": [
+     "Mistral AI"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50940325",
+    "publishedAt": "2026-12-17T18:33:57.000Z",
+    "keys": [
+     "mistral.ai/news/mistral-5",
+     "huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+    ]
+   },
+   {
+    "title": "Google因Gemini条款问题暂停整个GCP项目",
+    "sum": "用户报告Google因涉嫌违反Gemini服务条款而暂停了其整个GCP项目。获得439点赞和191条评论，反映AI服务条款执行的现实问题。",
+    "topic": "云服务,政策",
+    "heat": 72,
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50938539",
+    "publishedAt": "2026-12-17T16:45:43.000Z",
+    "keys": [
+     "canarics.com/blog/google-suspended-our-gcp-project"
+    ]
+   },
+   {
+    "title": "Mistral发布新模型版本",
+    "sum": "Mistral发布新的模型产品。获得134点赞。",
+    "topic": "开源模型",
+    "heat": 54,
+    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50937281",
+    "publishedAt": "2026-12-17T15:30:01.000Z",
+    "keys": [
+     "twitter.com/mistralai/status/2133584867233268201"
+    ]
+   },
+   {
+    "title": "GS Caltex用Agent加速MLOps上线流程",
+    "sum": "GS Caltex与AWS合作，利用Claude和Amazon Bedrock构建AI Agent自动化ML项目管理，将新模型上线时间从一周降至平均4.3小时。展示了Agent在生产MLOps中的实际价值。",
+    "topic": "Agent,ML",
+    "heat": 48,
+    "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+    "source": "AWS Machine Learning",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T18:31:34.000Z",
+    "keys": [
+     "aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2"
+    ]
+   },
+   {
+    "title": "OpenAI Astra模型引发隐私泄露争议",
+    "sum": "GPT-6.3 Astra因能识别PIN码、读唇语、恢复碎纸等能力引发争议。大量用户分享的视频展示其潜在的隐私风险。",
+    "topic": "多模态、安全",
+    "heat": 47,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "source": "The Verge",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T18:53:08.000Z",
+    "keys": [
+     "theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "icode-dive：OpenAI Skydive开源替代方案",
+    "sum": "开源的语音优先、本地优先计算机使用工具，支持多种代码助手集成（Claude、Gemini、GitHub Copilot等）。已获560个GitHub stars，提供Agent驱动的开发新范式。",
+    "topic": "代码助手、开源项",
+    "heat": 64,
+    "url": "https://github.com/icodehq/icode-dive",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-15T07:17:07.000Z",
+    "keys": [
+     "github.com/icodehq/icode-dive"
+    ]
+   },
+   {
+    "title": "A7s-builder：Agent原生全栈开发平台",
+    "sum": "为Cloudflare Workers、D1、R2等构建的Agent原生全栈开发工具，支持支付和分析集成。已获535个GitHub stars，代表Agent驱动开发工具的新方向。",
+    "topic": "开源项目、Age",
+    "heat": 63,
+    "url": "https://github.com/A7s-AI/a7s-builder",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-14T15:33:41.000Z",
+    "keys": [
+     "github.com/a7s-ai/a7s-builder"
+    ]
+   },
+   {
+    "title": "PaperDraw：论文图表生成工具",
+    "sum": "开源工具可让AI Agent自动生成和编辑研究论文的图表，获得797星。适合论文写作和学术工作流程自动化。",
+    "topic": "开源工具,代码助",
+    "heat": 60,
+    "url": "https://github.com/xzx34/PaperDraw",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-16T21:50:17.000Z",
+    "keys": [
+     "github.com/xzx34/paperdraw"
+    ]
+   },
+   {
+    "title": "AI-IAM：AI Agent身份和权限管理系统",
+    "sum": "为人类和AI Agent设计的企业级身份管理系统，支持OIDC、JWT、令牌交换和网关治理。解决了多Agent部署中的关键安全和治理问题。",
+    "topic": "Agent、安全",
+    "heat": 60,
+    "url": "https://github.com/huizhi-ai/AI-IAM",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-16T08:59:17.000Z",
+    "keys": [
+     "github.com/huizhi-ai/ai-iam"
+    ]
+   },
+   {
+    "title": "Blender-Anything：3D建模自动化工具",
+    "sum": "AI工具可自动将手机录制的场景转换为实际尺寸的3D Blender模型，获得747星，展示实用的3D内容创建应用。",
+    "topic": "开源工具,3D生",
+    "heat": 59,
+    "url": "https://github.com/TiElixir/blender-anything",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-16T12:56:18.000Z",
+    "keys": [
+     "github.com/tielixir/blender-anything"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "AASIST4：跨40种语言的语音深伪检测研究",
+    "sum": "研究展示了一个在26000小时、42个语料库、40+种语言上训练的语音深伪检测模型，解决了检测器在新型生成器和不同语言上的泛化问题，具有实际安全意义。",
+    "topic": "语音识别,安全",
+    "heat": 76,
+    "url": "https://huggingface.co/papers/2612.23279",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-13T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.23279"
+    ]
+   },
+   {
+    "title": "COOK-E：人机协作长期任务研究",
+    "sum": "研究首次评估了具身政策在与真人实时协作中的能力，考虑了机器人操控、规划、通信和延迟等多个维度，填补了现有基准的空白。",
+    "topic": "机器人,具身AI",
+    "heat": 61,
+    "url": "https://huggingface.co/papers/2612.27404",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-16T14:04:53.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.27404"
+    ]
+   },
+   {
+    "title": "WorldAtlas：统一的世界生成基准研究",
+    "sum": "提出了一个大规模基准测试，用于评估视频合成、3D/4D生成和交互式世界模型等多个任务，解决了这些领域评估标准不统一的问题。",
+    "topic": "视频生成,世界模",
+    "heat": 60,
+    "url": "https://huggingface.co/papers/2612.29238",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T12:43:42.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.29238"
+    ]
+   },
+   {
+    "title": "Recurva：通过嵌套循环实现显式递归自改进",
+    "sum": "研究提出了使AI系统能显式进行递归自改进的方法，不仅改进任务表现还改进改进机制本身，具有理论创新意义。",
+    "topic": "递归自改进,Ag",
+    "heat": 59,
+    "url": "https://huggingface.co/papers/2612.29132",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T11:56:37.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.29132"
+    ]
+   },
+   {
+    "title": "ESPA：消费端设备的高效隐私AI助手",
+    "sum": "提出在消费级设备本地运行万亿参数模型的方法，通过内存层级分布优化了设备推理能力，解决隐私问题。",
+    "topic": "边缘计算,推理优",
+    "heat": 57,
+    "url": "https://huggingface.co/papers/2612.29160",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T12:08:15.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.29160"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 10,
+  "co": 26,
+  "prod": 18,
+  "paper": 25
+ }
+}
