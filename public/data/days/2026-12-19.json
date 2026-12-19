@@ -1,0 +1,298 @@
+{
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T10:54:52.318Z",
+ "items": {
+  "kol": [
+   {
+    "title": "AI基准测试的可信度问题讨论",
+    "sum": "技术社区讨论AI基准测试中存在的问题和虚假宣传现象。该话题反映了对模型评估方法科学性的关注。",
+    "topic": "评估方法",
+    "heat": 72,
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50948647",
+    "publishedAt": "2026-12-18T08:44:07.000Z",
+    "keys": [
+     "hamel.dev/blog/posts/benchmarks"
+    ]
+   },
+   {
+    "title": "Anthropic Rattle解析器发现三个关键漏洞",
+    "sum": "开发者指出Anthropic验证的Rattle解析器存在的三个漏洞。该发现对语言设计的可靠性提出挑战。",
+    "topic": "工具",
+    "heat": 70,
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50958822",
+    "publishedAt": "2026-12-18T23:17:24.000Z",
+    "keys": [
+     "modulovalue.com/blog/bugs-in-a-verified-parser"
+    ]
+   },
+   {
+    "title": "AI时代开源许可证的价值探讨",
+    "sum": "开发者社区讨论AI时代开源许可证是否仍有约束力。在AI模型普遍使用人类知识内容的背景下，该问题引发法律和伦理思考。",
+    "topic": "开源许可",
+    "heat": 62,
+    "url": "https://news.ycombinator.com/item?id=50954030",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50954030",
+    "publishedAt": "2026-12-18T16:59:32.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=50954030"
+    ]
+   },
+   {
+    "title": "如何为开源模型改进做贡献",
+    "sum": "开发者讨论在Anthropic加强研究限制后，如何参与开源模型改进工作。反映社区对开放AI研发的关注。",
+    "topic": "开源模型",
+    "heat": 60,
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50960937",
+    "publishedAt": "2026-12-19T03:07:18.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=50960937"
+    ]
+   },
+   {
+    "title": "@Google员工：离职Google AI可解释性团队负责人",
+    "sum": "Google AI可解释性团队负责人宣布离职。该事件涉及技术人才流动和团队变化。",
+    "topic": "人事",
+    "heat": 59,
+    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50956920",
+    "publishedAt": "2026-12-18T20:30:37.000Z",
+    "keys": [
+     "twitter.com/neelnanda5/status/2134011578966216936"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Anthropic加强AI研究安全防护措施",
+    "sum": "Anthropic宣布扩展AI研究的安全防护政策。该举措在AI安全社区引发广泛讨论，涉及如何平衡开放研究与安全风险的问题。",
+    "topic": "AI安全",
+    "heat": 83,
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "Hacker News",
+    "alsoBy": [
+     "Anthropic"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50960304",
+    "publishedAt": "2026-12-19T01:45:19.000Z",
+    "keys": [
+     "anthropic.com/news/expanding-safeguards-ai-research"
+    ]
+   },
+   {
+    "title": "OpenAI发布GPT-Live 1.2全双工视频功能",
+    "sum": "OpenAI推出GPT-Live 1.2版本，支持实时全双工视频对话。该功能增强了AI交互的实时性和沉浸感。",
+    "topic": "多模态",
+    "heat": 81,
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "source": "Hacker News",
+    "alsoBy": [
+     "OpenAI"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50953208",
+    "publishedAt": "2026-12-18T16:04:39.000Z",
+    "keys": [
+     "openai.com/index/introducing-gpt-live-1-2"
+    ]
+   },
+   {
+    "title": "Google推出Gemini Helium新模型",
+    "sum": "Google发布Gemini Helium模型版本。作为Gemini系列的新成员，该模型发布引起技术社区关注和讨论。",
+    "topic": "大模型",
+    "heat": 80,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50953587",
+    "publishedAt": "2026-12-18T16:33:12.000Z",
+    "keys": [
+     "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+    ]
+   },
+   {
+    "title": "Anthropic推出Rattle编程语言",
+    "sum": "Anthropic发布Rattle编程语言用于AI研究。该语言旨在改进AI模型的可验证性和安全性。",
+    "topic": "工具",
+    "heat": 79,
+    "url": "https://github.com/anthropics/rattle",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50953345",
+    "publishedAt": "2026-12-18T16:15:01.000Z",
+    "keys": [
+     "github.com/anthropics/rattle"
+    ]
+   },
+   {
+    "title": "OpenAI发布GPT-Live-1.2支持视频实时交互",
+    "sum": "OpenAI用GPT-Live-1.2替代高级语音模式，可原生处理实时视频，支持ChatGPT同时看、听、说，新增15种声音。开发者也可通过API访问全双工视频能力。",
+    "topic": "多模态模型,实时",
+    "heat": 55,
+    "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-18T17:43:37.000Z",
+    "keys": [
+     "the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "开源30MB Go替代品，兼容OpenAI Skydive",
+    "sum": "GitHub上出现开源Go实现的轻量级模型推理工具，可作为Skydive的替代品。该项目具有较小的体积和良好的兼容性。",
+    "topic": "开源工具",
+    "heat": 71,
+    "url": "https://github.com/web-casa/divemakeup",
+    "source": "Hacker News",
+    "alsoBy": [
+     "GitHub"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50947359",
+    "publishedAt": "2026-12-18T05:30:04.000Z",
+    "keys": [
+     "github.com/web-casa/divemakeup"
+    ]
+   },
+   {
+    "title": "RTX 3090单卡达107.9tok/s，Mistral 5 Nano推理优化",
+    "sum": "开发者展示在单张RTX 3090上运行Mistral 5 Nano（95B）模型达到107.9token/s的推理速度。该成果表明显卡推理优化的新进展。",
+    "topic": "推理优化",
+    "heat": 67,
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "source": "Show HN",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50956530",
+    "publishedAt": "2026-12-18T19:57:18.000Z",
+    "keys": [
+     "github.com/v3sr/chonk.cpp"
+    ]
+   },
+   {
+    "title": "lowb：AI订阅卡网价格监控工具",
+    "sum": "开源工具lowb聚合1400+卡网商品报价，对比主流AI服务最低价，支持API中转站监控。为用户提供AI订阅比价服务。",
+    "topic": "工具",
+    "heat": 55,
+    "url": "https://github.com/xuliang2024/lowb",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-16T14:46:24.000Z",
+    "keys": [
+     "github.com/xuliang2024/lowb"
+    ]
+   },
+   {
+    "title": "AnyDive：统一语音控制Agent框架",
+    "sum": "开源项目AnyDive提供统一的Agent框架，支持实时可中断的语音控制计算机、手机和机器人。",
+    "topic": "Agent框架",
+    "heat": 55,
+    "url": "https://github.com/jd-opensource/AnyDive",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T05:47:05.000Z",
+    "keys": [
+     "github.com/jd-opensource/anydive"
+    ]
+   },
+   {
+    "title": "Wolfram Language集成Apple基础模型",
+    "sum": "Wolfram Language发布集成Apple基础模型的功能。支持在Wolfram会话中使用Apple的AI能力。",
+    "topic": "工具集成",
+    "heat": 51,
+    "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50951473",
+    "publishedAt": "2026-12-18T13:52:56.000Z",
+    "keys": [
+     "community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "ARC-AGI-3D：3D环境中的任务执行基准",
+    "sum": "新论文提出ARC-AGI-3D基准，评测AI代理在物理3D环境中从抽象目标执行任务的能力。涵盖12个场景、5个领域的48个难度递进任务。",
+    "topic": "Agent评估",
+    "heat": 66,
+    "url": "https://huggingface.co/papers/2612.28817",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T09:40:56.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.28817"
+    ]
+   },
+   {
+    "title": "AudioGram：LLM直接读写音频能力评估",
+    "sum": "介绍AudioGram基准，包含618个跨语音、音乐等12个任务的案例，评测LLM能否直接从光谱图读取音频并生成合成程序。展示了前沿LLM的音频处理潜力。",
+    "topic": "多模态模型,音频",
+    "heat": 60,
+    "url": "https://huggingface.co/papers/2612.22854",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-13T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.22854"
+    ]
+   },
+   {
+    "title": "Codar-Bio-Bench：自主Agent生物信息学评估基准",
+    "sum": "发布包含20个公开数据集研究的基准，评测自主Agent在开放式生物信息学研究中的性能，采用多模态评分器判断Agent的分析和论证质量。",
+    "topic": "智能体,生物信息",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2612.25928",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-16T00:24:25.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.25928"
+    ]
+   },
+   {
+    "title": "FEAL：AI代理实验室首个评估框架",
+    "sum": "论文提出FEAL框架，评测AI代理在科学实验中的可靠性和安全性。针对代理自主操控仪器决策的场景。",
+    "topic": "Agent安全",
+    "heat": 56,
+    "url": "https://huggingface.co/papers/2612.25628",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-14T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.25628"
+    ]
+   },
+   {
+    "title": "StereoGraft：免训练文生立体视频方法",
+    "sum": "提出StereoGraft方法将冻结的文生视频模型转化为立体视频生成器，利用中间预测的深度信息稳定性实现立体视图生成，无需额外训练。",
+    "topic": "视频生成,多模态",
+    "heat": 56,
+    "url": "https://huggingface.co/papers/2612.29130",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T11:53:57.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.29130"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 9,
+  "co": 22,
+  "prod": 14,
+  "paper": 16
+ }
+}

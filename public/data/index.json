@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T11:30:50.465Z",
+ "updatedAt": "2026-12-19T10:54:52.319Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -638,6 +638,22 @@
    "keyword": "开源模型",
    "head": {
     "title": "Mistral发布5号Nano和Flash模型",
+    "cat": "co"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "raw": {
+    "kol": 9,
+    "co": 22,
+    "prod": 14,
+    "paper": 16
+   },
+   "total": 61,
+   "big": false,
+   "keyword": "AI安全",
+   "head": {
+    "title": "Anthropic加强AI研究安全防护措施",
     "cat": "co"
    }
   }
