@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:54:52.319Z",
+ "updatedAt": "2026-12-20T10:58:02.864Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -655,6 +655,22 @@
    "head": {
     "title": "Anthropic加强AI研究安全防护措施",
     "cat": "co"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "raw": {
+    "kol": 6,
+    "co": 6,
+    "prod": 7,
+    "paper": 8
+   },
+   "total": 27,
+   "big": false,
+   "keyword": "AI安全、政策",
+   "head": {
+    "title": "@ylecun：Anthropic对科研自由构成威胁",
+    "cat": "kol"
    }
   }
  ]

@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T10:58:02.862Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@ylecun：Anthropic对科研自由构成威胁",
+    "sum": "Yann LeCun在推特讨论Anthropic的做法对科研自由的影响，引发技术社区关于AI安全政策与学术开放性的广泛讨论，获得高度关注。",
+    "topic": "AI安全、政策",
+    "heat": 91,
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50965083",
+    "publishedAt": "2026-12-19T14:06:24.000Z",
+    "keys": [
+     "twitter.com/mark_k/status/2134189805395120497"
+    ]
+   },
+   {
+    "title": "前员工爆料：OpenAI和Anthropic优先考虑竞争胜过安全",
+    "sum": "前员工披露两家AI公司在发展中优先考虑市场竞争而非安全问题，引发业界对AI公司优先级的担忧和讨论。",
+    "topic": "AI安全、公司治",
+    "heat": 75,
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50964854",
+    "publishedAt": "2026-12-19T13:39:22.000Z",
+    "keys": [
+     "npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    ]
+   },
+   {
+    "title": "社区呼吁取消Claude保持AI研究开放",
+    "sum": "技术社区发起倡议呼吁用户停止使用Claude，主张维持AI研究的开放性和学术自由。",
+    "topic": "开源、AI政策",
+    "heat": 67,
+    "url": "https://dumpclaude.com/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50970379",
+    "publishedAt": "2026-12-19T21:29:21.000Z",
+    "keys": [
+     "dumpclaude.com"
+    ]
+   },
+   {
+    "title": "Claude Conjectures复制未发表研究成果",
+    "sum": "技术社区发现Claude Conjectures将未发表的学术结果作为自有研究发表，引发关于AI生成内容来源透明度的讨论。",
+    "topic": "AI伦理、学术诚",
+    "heat": 62,
+    "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50964415",
+    "publishedAt": "2026-12-19T12:36:06.000Z",
+    "keys": [
+     "twitter.com/jwestrob/status/2133940936669581496"
+    ]
+   },
+   {
+    "title": "前研究员指控OpenAI和Anthropic为竞争压低安全标准",
+    "sum": "OpenAI和Anthropic前员工在宣誓证词中指控两公司因竞争压力削弱安全标准。Anthropic在Claude Opus 4发布前调整威胁模型，OpenAI员工被迫淡化模型不当行为。美国四州检察长推动独立监督。",
+    "topic": "AI安全、公司治",
+    "heat": 51,
+    "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-19T12:31:48.000Z",
+    "keys": [
+     "the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "OpenAI证明Birch-Swinnerton-Dyer猜想",
+    "sum": "OpenAI利用AI方法在数论领域取得突破，证明了椭圆曲线的重要猜想，展示AI在基础数学研究中的应用潜力。",
+    "topic": "数学、AI研究",
+    "heat": 67,
+    "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50972351",
+    "publishedAt": "2026-12-20T01:22:26.000Z",
+    "keys": [
+     "github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/the-rank-conjecture-of-birch-and-swinnerton-dyer-for-elliptic-curves-over-q-december-19-2026"
+    ]
+   },
+   {
+    "title": "Google发布代码Agent优化工具减少token消耗",
+    "sum": "Google推出开源工具帮助开发者优化代码生成Agent的token使用效率，降低运营成本，提升Agent应用实用性。",
+    "topic": "Agent、代码",
+    "heat": 62,
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50967147",
+    "publishedAt": "2026-12-19T16:58:16.000Z",
+    "keys": [
+     "cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+    ]
+   },
+   {
+    "title": "Manifold开源Chicane防御AI攻击工具",
+    "sum": "公司开源防御AI驱动攻击的工具Chicane，为应对AI安全威胁提供开源方案，受到安全社区关注。",
+    "topic": "安全、AI防御",
+    "heat": 57,
+    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50967788",
+    "publishedAt": "2026-12-19T17:41:33.000Z",
+    "keys": [
+     "manifold.security/blog/chicane-open-source-web-decoy"
+    ]
+   },
+   {
+    "title": "OpenAI推出Skydive实现ChatGPT实时视频控制电脑",
+    "sum": "OpenAI为ChatGPT macOS和Windows应用推出Skydive功能，允许AI通过实时视频流而非截图控制计算机，大幅提升了交互速度。该功能仅供Pro用户在欧洲以外地区使用。",
+    "topic": "Agent、多模",
+    "heat": 49,
+    "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-19T14:30:32.000Z",
+    "keys": [
+     "the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video"
+    ]
+   },
+   {
+    "title": "Anthropic将限制Claude进行预训练研究但豁免自有实验室",
+    "sum": "Anthropic宣布在下一版Opus模型中阻止用户进行大模型预训练相关请求，同时对自有实验室无此限制。该举措旨在防止公开版Claude在AI研究上能力过强，但差异化政策引发对真实意图的质疑。",
+    "topic": "模型能力、政策控",
+    "heat": 43,
+    "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-19T12:04:45.000Z",
+    "keys": [
+     "the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "MIT+NO CLAUDE开源许可证推出",
+    "sum": "开源社区推出MITNC-1.0许可证变体，限制Claude等特定AI模型的使用权，反映对AI模型训练数据使用的关注和制约。",
+    "topic": "开源许可、AI政",
+    "heat": 89,
+    "url": "https://github.com/the-shop/mitnc",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50966598",
+    "publishedAt": "2026-12-19T16:14:51.000Z",
+    "keys": [
+     "github.com/the-shop/mitnc"
+    ]
+   },
+   {
+    "title": "bob：轻量级3D建模工具发布",
+    "sum": "仅1.08MB无依赖的Python 3D建模和光线追踪工具专为AI Agent设计，获得高度关注，展示极简设计理念。",
+    "topic": "开源工具、Age",
+    "heat": 74,
+    "url": "https://github.com/Bndrwe/bob",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-18T20:56:48.000Z",
+    "keys": [
+     "github.com/bndrwe/bob"
+    ]
+   },
+   {
+    "title": "DeepSeek v4.1 Flash性能评测发布",
+    "sum": "开发者测试并分享DeepSeek v4.1 Flash的性能数据，显示其在成本和速度上的竞争力，吸引开发者关注替代方案。",
+    "topic": "开源模型、推理",
+    "heat": 67,
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50972876",
+    "publishedAt": "2026-12-20T02:44:21.000Z",
+    "keys": [
+     "compute.cheap/models/deepseek-v4-1-flash"
+    ]
+   },
+   {
+    "title": "rustyard：Rust应用包管理器及Agent服务开源",
+    "sum": "开源Rust应用包管理器，包含MCP服务器支持AI Agent集成，提供完整注册表和REST API，建立Rust生态的AI友好基础设施。",
+    "topic": "开源工具、Age",
+    "heat": 60,
+    "url": "https://github.com/rustyardorg/rustyard",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-14T13:17:13.000Z",
+    "keys": [
+     "github.com/rustyardorg/rustyard"
+    ]
+   },
+   {
+    "title": "physika：Blender物理模拟引擎加速",
+    "sum": "为AI Agent专设的物理引擎，集成Blender实现刚体和破裂模拟性能提升15倍，加速Agent在虚拟环境的交互学习。",
+    "topic": "Agent、模拟",
+    "heat": 60,
+    "url": "https://github.com/voyager-so/physika",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-16T06:51:36.000Z",
+    "keys": [
+     "github.com/voyager-so/physika"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "AutoCV-Bench：前沿模型自主解决视觉问题研究",
+    "sum": "研究大模型如何自主进行计算机视觉工程而非直接预测，包含46个应用级问题，探索模型在精密视觉任务中的实际效能。",
+    "topic": "视觉、Agent",
+    "heat": 64,
+    "url": "https://huggingface.co/papers/2612.29408",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T13:54:49.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.29408"
+    ]
+   },
+   {
+    "title": "PEAR-Go：机器人高效操作学习框架",
+    "sum": "提出改进的强化学习方法解决机器人Agent训练中的高成本问题，能分离接近成功的失败和实质失败，提升训练效率。",
+    "topic": "强化学习、Age",
+    "heat": 62,
+    "url": "https://huggingface.co/papers/2612.29072",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T11:26:37.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.29072"
+    ]
+   },
+   {
+    "title": "SubtleLens：交互中的细微行为感知框架",
+    "sum": "提出Agent行为感知新范式，通过DyadKit数据集实现对双向交互中非言语变化的上下文感知，拓展行为分析边界。",
+    "topic": "Agent、多模",
+    "heat": 55,
+    "url": "https://huggingface.co/papers/2612.29005",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T10:58:28.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.29005"
+    ]
+   },
+   {
+    "title": "SceneCompiler：视频空间推理token优化方法",
+    "sum": "针对视频问答中的高token消耗提出优化方案，通过智能提取相关帧而非处理全视频，显著降低计算成本。",
+    "topic": "视频理解、推理优",
+    "heat": 55,
+    "url": "https://huggingface.co/papers/2612.26210",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-16T04:25:33.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.26210"
+    ]
+   },
+   {
+    "title": "RoboForcing：跨体现流式动作条件模型",
+    "sum": "提出支持多样化物理交互学习的流式世界模型框架，实现跨不同机器人体现的通用行为模拟，促进embodied AI能力。",
+    "topic": "机器人、世界模型",
+    "heat": 53,
+    "url": "https://huggingface.co/papers/2612.28590",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T08:00:36.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.28590"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 6,
+  "co": 6,
+  "prod": 7,
+  "paper": 8
+ }
+}
