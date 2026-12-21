@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T10:58:02.864Z",
+ "updatedAt": "2026-12-21T13:18:12.385Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -671,6 +671,22 @@
    "head": {
     "title": "@ylecun：Anthropic对科研自由构成威胁",
     "cat": "kol"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "raw": {
+    "kol": 3,
+    "co": 12,
+    "prod": 5,
+    "paper": 23
+   },
+   "total": 43,
+   "big": false,
+   "keyword": "数据政策 爬虫",
+   "head": {
+    "title": "开发者呼吁封禁 Anthropic 爬虫",
+    "cat": "co"
    }
   }
  ]
