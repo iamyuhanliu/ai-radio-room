@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T13:18:12.385Z",
+ "updatedAt": "2026-12-22T12:52:47.835Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -687,6 +687,22 @@
    "head": {
     "title": "开发者呼吁封禁 Anthropic 爬虫",
     "cat": "co"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "raw": {
+    "kol": 22,
+    "co": 28,
+    "prod": 19,
+    "paper": 27
+   },
+   "total": 96,
+   "big": false,
+   "keyword": "模型安全",
+   "head": {
+    "title": "社区讨论：担忧 Anthropic 改变现状",
+    "cat": "kol"
    }
   }
  ]

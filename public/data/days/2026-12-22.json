@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T12:52:47.834Z",
+ "items": {
+  "kol": [
+   {
+    "title": "社区讨论：担忧 Anthropic 改变现状",
+    "sum": "开发者表达对 Anthropic 最近政策变化的担忧，认为可能会改变 AI 应用的现有格局。高互动量反映了社区对此话题的普遍关切。",
+    "topic": "模型安全",
+    "heat": 85,
+    "url": "https://simmsreeve.com/blog/lucky/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50991352",
+    "publishedAt": "2026-12-21T14:47:45.000Z",
+    "keys": [
+     "simmsreeve.com/blog/lucky"
+    ]
+   },
+   {
+    "title": "社区分析：DeepSeek 价格冲击监管",
+    "sum": "开发者讨论 DeepSeek 的低价策略可能影响市场竞争和政策制定，涉及商业模式和监管互动。高互动表明这是重要的产业观察。",
+    "topic": "价格战",
+    "heat": 82,
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51000839",
+    "publishedAt": "2026-12-22T02:18:16.000Z",
+    "keys": [
+     "mutable.cc/blog/deepseek-is-crushing-anthropic"
+    ]
+   },
+   {
+    "title": "@ThePrimeagen：Claude 安全限制影响实际应用",
+    "sum": "开发者反馈 Claude 最新版本的安全限制导致无法完成安全审计等正当工作，高赞数反映这是普遍关切的实际问题。",
+    "topic": "模型限制",
+    "heat": 82,
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51002442",
+    "publishedAt": "2026-12-22T06:05:14.000Z",
+    "keys": [
+     "comentr.com/aiml/01mae52zvhw781p059b8jc3b27"
+    ]
+   },
+   {
+    "title": "@bcherny：AI 时代的软件开发变革",
+    "sum": "资深开发者思考 AI 对软件编程、团队协作和项目规划的深刻影响，高互动反映对行业未来方向的关切。",
+    "topic": "开发模式",
+    "heat": 78,
+    "url": "https://x.com/bcherny/status/2135160262756123032",
+    "source": "X · @bcherny",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2135160262756123032",
+     "handle": "bcherny",
+     "name": "Boris Cherny"
+    },
+    "publishedAt": "2026-12-21T23:47:30.000Z",
+    "keys": [
+     "x.com/bcherny/status/2135160262756123032"
+    ]
+   },
+   {
+    "title": "开发者问卷：从 Claude 迁移到哪里？",
+    "sum": "因 Anthropic 最近的防护措施加强，开发者讨论切换 AI 工具的选择。反映出社区对模型可用性的实际困境。",
+    "topic": "模型选择",
+    "heat": 75,
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51002896",
+    "publishedAt": "2026-12-22T07:21:28.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=51002896"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "GPT-Ada 助力物理学家解决数十年难题",
+    "sum": "OpenAI 的 GPT-Ada 在物理研究中取得突破性进展，帮助科学家攻克长期存在的难题，展现 AI 在基础研究领域的实际价值。",
+    "topic": "科学应用",
+    "heat": 71,
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50990663",
+    "publishedAt": "2026-12-21T13:56:21.000Z",
+    "keys": [
+     "openai.com/index/gpt-ada-physics"
+    ]
+   },
+   {
+    "title": "恶意 Agent 技能包传播 Windows 信息窃取器",
+    "sum": "发现 4000+ 个恶意 Agent 技能在 skills.sh 上传播 Windows 信息窃取恶意软件，反映 Agent 生态的安全风险。",
+    "topic": "安全",
+    "heat": 66,
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50992330",
+    "publishedAt": "2026-12-21T15:50:02.000Z",
+    "keys": [
+     "research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer"
+    ]
+   },
+   {
+    "title": "国会议员与 Anthropic 存在利益关系",
+    "sum": "报道揭示现任国会议员与 Anthropic 的潜在关联，涉及监管透明度问题。适度的互动反映这是值得关注的信息。",
+    "topic": "监管",
+    "heat": 64,
+    "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51001448",
+    "publishedAt": "2026-12-22T03:33:41.000Z",
+    "keys": [
+     "kevinnbass.github.io/anthropic-network-money-congress"
+    ]
+   },
+   {
+    "title": "英伟达和 SpaceXSI 加入前沿模型论坛",
+    "sum": "英伟达和 SpaceXSI 加入 Frontier Model Forum，推进行业协作和安全研究。反映主要参与者在模型治理中的参与。",
+    "topic": "行业协作",
+    "heat": 61,
+    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50995231",
+    "publishedAt": "2026-12-21T19:10:16.000Z",
+    "keys": [
+     "frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum"
+    ]
+   },
+   {
+    "title": "Anthropic发布Claude Opus/Sonnet 5.6，成本显著下降",
+    "sum": "Anthropic推出Claude Opus 5.6和Sonnet 5.6，保持原价但性能提升，特别在Agent编程和空间推理能力上领先，单任务成本相比前代实际下降。Sonnet 5.6成为免费用户默认模型。",
+    "topic": "大模型,推理模型",
+    "heat": 55,
+    "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-21T21:06:47.000Z",
+    "keys": [
+     "the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "OpenAI Voyager 项目发布",
+    "sum": "OpenAI 发布了 Voyager 项目，这是一个引起社区广泛关注的新产品或研究成果。高互动量表明该项目在开发者社区引起了显著反响。",
+    "topic": "Agent",
+    "heat": 85,
+    "url": "https://openai.com/index/voyager/",
+    "source": "Hacker News",
+    "alsoBy": [
+     "OpenAI"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=50990681",
+    "publishedAt": "2026-12-21T13:58:01.000Z",
+    "keys": [
+     "openai.com/index/voyager"
+    ]
+   },
+   {
+    "title": "开源项目：Agent 日志数据分享平台",
+    "sum": "新平台支持用户上传 Agent 执行日志以推进开源 LLM 研究，提供数据共享机制。高互动表明社区对该工具的兴趣。",
+    "topic": "Agent",
+    "heat": 78,
+    "url": "https://commontraces.org/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50996047",
+    "publishedAt": "2026-12-21T19:52:37.000Z",
+    "keys": [
+     "commontraces.org"
+    ]
+   },
+   {
+    "title": "@mitchellh：Rex 推出非终端交互块",
+    "sum": "开发工具 Rex 新增文件浏览器等非终端交互块，支持运行时注册自定义组件。高互动表明这是重要的开发工具进展。",
+    "topic": "开发工具",
+    "heat": 72,
+    "url": "https://x.com/mitchellh/status/2135139540893577598",
+    "source": "X · @mitchellh",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2135139540893577598",
+     "handle": "mitchellh",
+     "name": "Mitchell Hashimoto"
+    },
+    "publishedAt": "2026-12-21T22:25:10.000Z",
+    "keys": [
+     "x.com/mitchellh/status/2135139540893577598"
+    ]
+   },
+   {
+    "title": "MacOverseas：Mac 跨区解锁工具集成多个 AI 模型",
+    "sum": "开源项目 MacOverseas 提供 Mac 解锁和 Siri 集成多个 LLM 的解决方案，支持 Claude、DeepSeek、GPT 等模型。展示社区创意集成。",
+    "topic": "开源工具",
+    "heat": 64,
+    "url": "https://github.com/yushu-ing/MacOverseas",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-16T07:40:07.000Z",
+    "keys": [
+     "github.com/yushu-ing/macoverseas"
+    ]
+   },
+   {
+    "title": "skyphone：用AI控制Android手机",
+    "sum": "单二进制Rust工具，通过WebRTC将Android手机屏幕流传输到Claude的Skydive实时计算机控制引擎，支持语音和文本命令实时执行。",
+    "topic": "Agent",
+    "heat": 63,
+    "url": "https://github.com/qybaihe/skyphone",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-20T16:38:28.000Z",
+    "keys": [
+     "github.com/qybaihe/skyphone"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "论文：自主管理的 Agent 团队实现集体智能",
+    "sum": "研究展示多个 LLM Agent 组成的团队如何自我组织以实现集体智能，解决单个 Agent 无法完成的复杂任务，推动 Multi-Agent 系统发展。",
+    "topic": "Agent",
+    "heat": 74,
+    "url": "https://huggingface.co/papers/2612.34628",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-20T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.34628"
+    ]
+   },
+   {
+    "title": "论文：CyberPlayground 代码漏洞发现基准",
+    "sum": "新论文提出可控的 Agent 式代码审计基准，解决 CVE 污染和合成数据不真实问题，推进 LLM Agent 安全审计的评估方法。",
+    "topic": "Agent",
+    "heat": 68,
+    "url": "https://huggingface.co/papers/2612.18102",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.18102"
+    ]
+   },
+   {
+    "title": "Claude Opus 5.6和Sonnet 5.6系统卡",
+    "sum": "Anthropic发布Claude Opus 5.6和Sonnet 5.6的系统卡文档，详细说明两个新模型版本的能力、限制和安全考虑。这是了解最新Claude模型特性和设计理念的官方参考资料。",
+    "topic": "大模型",
+    "heat": 64,
+    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50995436",
+    "publishedAt": "2026-12-21T19:20:53.000Z",
+    "keys": [
+     "assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+    ]
+   },
+   {
+    "title": "AI模型在文化问题上偏好日本",
+    "sum": "研究发现在开放式文化问题测试中，AI模型表现出对日本的偏好。这反映了AI模型训练数据和价值对齐中的文化偏差问题，具有重要的研究意义。",
+    "topic": "偏差",
+    "heat": 60,
+    "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=50993159",
+    "publishedAt": "2026-12-21T16:49:21.000Z",
+    "keys": [
+     "cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds"
+    ]
+   },
+   {
+    "title": "CoSiT：机器人操纵的真实到仿真转移框架",
+    "sum": "提出CoSiT框架通过仿真训练和视觉语言代理结合，实现机器人从虚拟环保到真实世界的高效学习。结合物理保真度和逼真渲染，解决真实世界数据稀缺问题。",
+    "topic": "机器人",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2612.34071",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-20T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.34071"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 22,
+  "co": 28,
+  "prod": 19,
+  "paper": 27
+ }
+}
