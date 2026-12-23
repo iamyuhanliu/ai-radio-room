@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:52:47.835Z",
+ "updatedAt": "2026-12-23T12:31:45.155Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -703,6 +703,22 @@
    "head": {
     "title": "社区讨论：担忧 Anthropic 改变现状",
     "cat": "kol"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "raw": {
+    "kol": 15,
+    "co": 20,
+    "prod": 24,
+    "paper": 26
+   },
+   "total": 85,
+   "big": true,
+   "keyword": "Mistral,",
+   "head": {
+    "title": "Mistral发布Discovery：前沿AI科研工具",
+    "cat": "co"
    }
   }
  ]

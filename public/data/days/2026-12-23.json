@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T12:31:45.154Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@用户：取消Anthropic订阅抗议内容限制",
+    "sum": "用户因Anthropic对数学、研究、生物和安全等领域的限制取消Max订阅。反映用户对Claude内容审核政策的不满和信任危机。",
+    "topic": "Anthropi",
+    "heat": 82,
+    "url": "https://news.ycombinator.com/item?id=51002983",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51002983",
+    "publishedAt": "2026-12-22T07:34:38.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=51002983"
+    ]
+   },
+   {
+    "title": "@用户：讨论Claude工作应用前景",
+    "sum": "用户讨论是否停止在工作中使用Claude，提议通过企业API切换来施加杠杆压力。反映对Claude开发者友好度的广泛质疑。",
+    "topic": "Claude,企",
+    "heat": 70,
+    "url": "https://news.ycombinator.com/item?id=51010756",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51010756",
+    "publishedAt": "2026-12-22T18:13:58.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=51010756"
+    ]
+   },
+   {
+    "title": "@讨论：Anthropic信任危机快速演进",
+    "sum": "评论指Anthropic从OpenAI对立者沦为重蹈覆辙，Claude政策收紧引发信任危机。对比公司初心与现状的反思。",
+    "topic": "Anthropi",
+    "heat": 70,
+    "url": "https://news.ycombinator.com/item?id=51010557",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51010557",
+    "publishedAt": "2026-12-22T18:00:00.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=51010557"
+    ]
+   },
+   {
+    "title": "@用户：放弃Claude转向开源模型",
+    "sum": "前Anthropic投资者和用户因Claude限制太严而弃用，转向探索开源模型。反映Claude政策变化对用户和投资者信心的冲击。",
+    "topic": "Claude,开",
+    "heat": 69,
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51019938",
+    "publishedAt": "2026-12-23T08:07:08.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=51019938"
+    ]
+   },
+   {
+    "title": "@ThePrimeagen：Helium模型使用体验很好",
+    "sum": "知名开发者评价Helium模型开发体验优秀。展现了该模型在实际应用中的表现，社区互动热烈。",
+    "topic": "模型评测",
+    "heat": 68,
+    "url": "https://x.com/ThePrimeagen/status/2135583907068174467",
+    "source": "X · @ThePrimeagen",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2135583907068174467",
+     "handle": "ThePrimeagen",
+     "name": "ThePrimeagen"
+    },
+    "publishedAt": "2026-12-23T03:50:55.000Z",
+    "keys": [
+     "x.com/theprimeagen/status/2135583907068174467"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Mistral发布Discovery：前沿AI科研工具",
+    "sum": "Mistral AI推出Discovery产品，向科学家开放前沿AI能力。这是Mistral在科研应用领域的重要布局，反映AI公司向专业领域深化的趋势。",
+    "topic": "Mistral,",
+    "heat": 93,
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "source": "Hacker News",
+    "alsoBy": [
+     "Mistral AI"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=51008586",
+    "publishedAt": "2026-12-22T15:58:09.000Z",
+    "keys": [
+     "mistral.ai/news/mistral-discovery"
+    ]
+   },
+   {
+    "title": "Claude Opus 5.6默认数据留存政策引争议",
+    "sum": "Anthropic的Claude Opus 5.6新增默认数据留存要求，引发用户对数据隐私的担忧。此举与其安全导向定位形成反差。",
+    "topic": "Anthropi",
+    "heat": 74,
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51009951",
+    "publishedAt": "2026-12-22T17:21:32.000Z",
+    "keys": [
+     "claude.com/changelog/claude-opus-5-6-data-retention"
+    ]
+   },
+   {
+    "title": "Cloudflare修改AI政策声明引发信任疑虑",
+    "sum": "Cloudflare的责任AI页面删除\"不训练LLM\"的承诺，从12月8日到15日政策表述发生改变。反映云厂商在AI商业化中的立场转变。",
+    "topic": "Cloudfla",
+    "heat": 74,
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51016411",
+    "publishedAt": "2026-12-23T00:28:03.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=51016411"
+    ]
+   },
+   {
+    "title": "Google Gemini回到前沿性能竞争",
+    "sum": "Google在最新评估中让Gemini回到前沿AI模型行列。表明Google在与OpenAI和Anthropic的竞争中有新进展。",
+    "topic": "Google,G",
+    "heat": 70,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51012173",
+    "publishedAt": "2026-12-22T19:47:35.000Z",
+    "keys": [
+     "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson"
+    ]
+   },
+   {
+    "title": "美国医院推进AI，护士称加重工作负担",
+    "sum": "报道显示美国医院推广AI系统，但护士反映AI反而加重了工作负担。这反映了AI在医疗实践中的真实应用障碍，值得关注医疗AI落地的真实效果。",
+    "topic": "医疗AI、应用挑",
+    "heat": 65,
+    "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51008187",
+    "publishedAt": "2026-12-22T15:33:22.000Z",
+    "keys": [
+     "theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Skyfall：本地优先的macOS电脑操作Agent",
+    "sum": "基于Gemma和Apple Core AI的本地Agent，能理解屏幕内容并提议操作，全程离线处理无数据外传。展示了设备端AI应用的新方向。",
+    "topic": "本地AI、Age",
+    "heat": 64,
+    "url": "https://github.com/PycKamil/skyfall",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-19T22:45:06.000Z",
+    "keys": [
+     "github.com/pyckamil/skyfall"
+    ]
+   },
+   {
+    "title": "AI动画工作室：38个开源工具集成包",
+    "sum": "集合38个开源视频、3D、CAD、语音工具的一站式AI动画工作室，专为编码Agent优化。提供全面的多模态创意工具支持。",
+    "topic": "开源工具,多模态",
+    "heat": 63,
+    "url": "https://github.com/gmidave/ai-motion-studio",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T21:32:42.000Z",
+    "keys": [
+     "github.com/gmidave/ai-motion-studio"
+    ]
+   },
+   {
+    "title": "Chotu-TTS：超轻量流式语音合成",
+    "sum": "仅1MB的流式文本转语音引擎，单CPU核运行速度100倍实时，支持离线Python和浏览器WASM运行，专为LLM语音Agent和边缘设备设计。",
+    "topic": "语音合成,边缘计",
+    "heat": 63,
+    "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-20T07:33:18.000Z",
+    "keys": [
+     "github.com/zhu-j-faceonlive/chotu-tts"
+    ]
+   },
+   {
+    "title": "ZDTaichu5.1-4B：物理世界理解多模态模型",
+    "sum": "开源多模态基础模型，专注于物理世界感知和长视地体现化行动。涵盖4B参数级，支持具身AI应用。",
+    "topic": "开源模型、多模态",
+    "heat": 62,
+    "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-18T15:11:56.000Z",
+    "keys": [
+     "github.com/taichu-ai/zdtaichu5.1-4b"
+    ]
+   },
+   {
+    "title": "Decepticon：自主红队渗透测试Agent",
+    "sum": "使用LangGraph编排完整渗透测试流程的自主Agent，涵盖规划、侦察、验证全环节，提供可审查的证据链，助力安全研究。",
+    "topic": "Agent,安全",
+    "heat": 59,
+    "url": "https://github.com/biomklfasery/decepticon",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-18T20:07:57.000Z",
+    "keys": [
+     "github.com/biomklfasery/decepticon"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "WorkX：隐私优先的桌面AI助手框架",
+    "sum": "WorkX结合本地和云端推理构建桌面Agent，解决隐私和成本问题。为日常工作流集成AI的实用方案值得关注。",
+    "topic": "Agent,隐私",
+    "heat": 66,
+    "url": "https://huggingface.co/papers/2612.36899",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-21T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.36899"
+    ]
+   },
+   {
+    "title": "MiniSkydive：实时全双工桌面Agent框架",
+    "sum": "开源项目MiniSkydive实现实时全双工Agent交互，克服现有系统的转轮制限制。推进Agent真实交互能力的新进展。",
+    "topic": "Agent,开源",
+    "heat": 64,
+    "url": "https://huggingface.co/papers/2612.35593",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-20T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.35593"
+    ]
+   },
+   {
+    "title": "AI气候影响超预期：能耗评估更新",
+    "sum": "新研究表明AI对气候影响大于此前估计，能耗问题更严重。对AI产业可持续性的重要警示。",
+    "topic": "AI伦理,能耗,",
+    "heat": 63,
+    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51013474",
+    "publishedAt": "2026-12-22T21:02:33.000Z",
+    "keys": [
+     "skepticalscience.com/ai-worse-for-climate.html"
+    ]
+   },
+   {
+    "title": "SIMON：自改进机器人运动合成Agent框架",
+    "sum": "通过Agent自改进实现人形机器人学习，利用代码、工具和递归反思持续优化动作。Agent在机器人领域应用的创新案例。",
+    "topic": "Agent,机器",
+    "heat": 62,
+    "url": "https://huggingface.co/papers/2612.35514",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-20T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.35514"
+    ]
+   },
+   {
+    "title": "AstraBrain-Agent：实时机器人并发交互系统",
+    "sum": "机器人Agent框架支持实时连续运行与人类交互，实现持续站岗和多任务并发。推进实用机器人系统的关键进展。",
+    "topic": "Agent,机器",
+    "heat": 58,
+    "url": "https://huggingface.co/papers/2612.30173",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-17T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.30173"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 15,
+  "co": 20,
+  "prod": 24,
+  "paper": 26
+ }
+}
