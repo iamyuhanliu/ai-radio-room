@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T12:31:45.155Z",
+ "updatedAt": "2026-12-24T12:40:48.305Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -719,6 +719,22 @@
    "head": {
     "title": "Mistral发布Discovery：前沿AI科研工具",
     "cat": "co"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "raw": {
+    "kol": 13,
+    "co": 20,
+    "prod": 20,
+    "paper": 23
+   },
+   "total": 76,
+   "big": false,
+   "keyword": "音频生成,生成工",
+   "head": {
+    "title": "@thsottiaux：音频生成工具可用于动画、游戏、播客",
+    "cat": "prod"
    }
   }
  ]

@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T12:40:48.303Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@thsottiaux：Claude 5.6移除JSON输出保证并按失败计费",
+    "sum": "开发者讨论Claude 5.6的一项改动：移除了保证JSON输出的功能，同时在生成失败时仍然计费。这引发了社区关于模型功能调整和定价的讨论。",
+    "topic": "Claude,A",
+    "heat": 77,
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51022703",
+    "publishedAt": "2026-12-23T13:19:20.000Z",
+    "keys": [
+     "notebookcheck.net/anthropic-announces-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-it-fails.1485918.0.html"
+    ]
+   },
+   {
+    "title": "开发者：OpenAI也在降低模型能力",
+    "sum": "开发者测试发现，即使启用了Daybreak功能，OpenAI的6.1-Sol模型也出现了类似Anthropic的能力降低现象。反映了对大型模型厂商产品更新策略的担忧。",
+    "topic": "模型能力,API",
+    "heat": 75,
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51027707",
+    "publishedAt": "2026-12-23T19:26:21.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=51027707"
+    ]
+   },
+   {
+    "title": "开发者：Anthropic限制预训练用途引发不满",
+    "sum": "社区对Anthropic在5.6模型上限制预训练用途的决定表示反感，许多开发者开始转投竞争对手。反映了对模型厂商使用政策限制的担忧。",
+    "topic": "Anthropi",
+    "heat": 74,
+    "url": "https://news.ycombinator.com/item?id=51025030",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51025030",
+    "publishedAt": "2026-12-23T16:13:27.000Z",
+    "keys": [
+     "news.ycombinator.com/item?id=51025030"
+    ]
+   },
+   {
+    "title": "@ThePrimeagen：Neon和5.6实际差异是什么",
+    "sum": "知名开发者提问Neon和5.6模型间的实际差异，获得594条回复和2.8万赞。反映开发者对不同模型性能对比的关注。",
+    "topic": "模型对比,Cla",
+    "heat": 73,
+    "url": "https://x.com/ThePrimeagen/status/2135767430580310363",
+    "source": "X · @ThePrimeagen",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2135767430580310363",
+     "handle": "ThePrimeagen",
+     "name": "ThePrimeagen"
+    },
+    "publishedAt": "2026-12-23T16:00:10.000Z",
+    "keys": [
+     "x.com/theprimeagen/status/2135767430580310363"
+    ]
+   },
+   {
+    "title": "AI Agent沙箱方案对比：Firecracker vs GVisor",
+    "sum": "技术讨论AI Agent执行环境的沙箱化方案选择。对于安全部署Agent系统的基础设施选型有参考价值。",
+    "topic": "Agent,安全",
+    "heat": 63,
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51028083",
+    "publishedAt": "2026-12-23T19:56:25.000Z",
+    "keys": [
+     "e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Anthropic的\"影子公司\" AI Agent部门",
+    "sum": "报道Anthropic内部建立专门的AI Agent团队。该新闻多家媒体报道，反映AI公司对Agent方向的战略重视。",
+    "topic": "Anthropi",
+    "heat": 72,
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "source": "Hacker News",
+    "alsoBy": [
+     "The Decoder"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=51028795",
+    "publishedAt": "2026-12-23T20:58:30.000Z",
+    "keys": [
+     "the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get"
+    ]
+   },
+   {
+    "title": "黄仁勋：英伟达将成为前沿AI模型公司",
+    "sum": "英伟达CEO宣布公司将向前沿AI模型领域拓展。标志硅谷芯片巨头进一步深化AI产业链整合。",
+    "topic": "英伟达,模型",
+    "heat": 70,
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51036170",
+    "publishedAt": "2026-12-24T11:33:09.000Z",
+    "keys": [
+     "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+    ]
+   },
+   {
+    "title": "审计员对Anthropic内部状况表示担忧",
+    "sum": "审计员访问Anthropic后表达了担忧。反映对AI公司内部治理和安全措施的监管关注加深。",
+    "topic": "Anthropi",
+    "heat": 68,
+    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51027369",
+    "publishedAt": "2026-12-23T19:02:35.000Z",
+    "keys": [
+     "theatlantic.com/technology/2026/12/metr-anthropic-audit/689943"
+    ]
+   },
+   {
+    "title": "独立审计评估Anthropic Agent监控系统",
+    "sum": "独立审计对Anthropic的Agent控制和监控系统进行评估。反映AI安全监管日趋重视，对AI公司的技术和治理提出新要求。",
+    "topic": "安全,治理",
+    "heat": 67,
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51019266",
+    "publishedAt": "2026-12-23T06:40:37.000Z",
+    "keys": [
+     "metr.org/blog/2026-12-22-anthropic-control-assessment"
+    ]
+   },
+   {
+    "title": "Anthropic内部数万Agent运营，人类难以跟进",
+    "sum": "TechCrunch报道Anthropic已作为首家公开交易AI公司大规模部署Agent运营，员工和独立研究报告称人类监管能力滞后。反映Agent自主化程度的加速提升。",
+    "topic": "Agent运营,",
+    "heat": 51,
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-23T18:51:10.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "@thsottiaux：音频生成工具可用于动画、游戏、播客",
+    "sum": "用户分享了一款音频生成工具，可用于动画制作、游戏开发、播客、视频等多个场景。该工具获得了超过1.4万次点赞和大量转发，表明市场对音频生成能力的需求。",
+    "topic": "音频生成,生成工",
+    "heat": 84,
+    "url": "https://x.com/thsottiaux/status/2135894450614550969",
+    "source": "X · @thsottiaux",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2135894450614550969",
+     "handle": "thsottiaux",
+     "name": "Tibo"
+    },
+    "publishedAt": "2026-12-24T00:24:54.000Z",
+    "keys": [
+     "x.com/thsottiaux/status/2135894450614550969"
+    ]
+   },
+   {
+    "title": "Inferrax：Rust/Metal实现的95B MoE引擎",
+    "sum": "新的LLM推理引擎Inferrax用Rust和Metal实现，能在23GB显存上运行95B参数MoE模型。获得322分，展示高效推理优化方向。",
+    "topic": "推理引擎,MoE",
+    "heat": 71,
+    "url": "https://github.com/erfanzar/inferrex",
+    "source": "Show HN",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51022963",
+    "publishedAt": "2026-12-23T13:43:24.000Z",
+    "keys": [
+     "github.com/erfanzar/inferrex"
+    ]
+   },
+   {
+    "title": "Show HN：AI实验室舆情追踪工具",
+    "sum": "新工具用于追踪Hacker News上对AI实验室及其模型的舆情变化，获得453分。帮助用户理解开发者社区对不同AI产品的态度演变。",
+    "topic": "工具,舆情分析",
+    "heat": 70,
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "source": "Show HN",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51026332",
+    "publishedAt": "2026-12-23T17:46:50.000Z",
+    "keys": [
+     "adriankrebs.ch/hn-lab-sentiment"
+    ]
+   },
+   {
+    "title": "Orca：多模型机器人编队管理平台",
+    "sum": "GitHub 新项目 Orca 允许用户用自己的订阅运行 Claude、Codex、Grok 等多个 AI 机器人编队，支持并行 Agent IDE 会话和移动控制面板，513 stars 显示社区关注度高。",
+    "topic": "Agent、开源",
+    "heat": 61,
+    "url": "https://github.com/khang99kl/orca",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-18T20:06:47.000Z",
+    "keys": [
+     "github.com/khang99kl/orca"
+    ]
+   },
+   {
+    "title": "Artex：AI 自动化渗透测试系统",
+    "sum": "开源项目 Artex 提供自托管的 AI 渗透测试工具，模型无关、集成 MCP 生态、支持一键 Docker 部署，自动生成证据驱动的安全报告，512 stars 表明安全社区的强烈需求。",
+    "topic": "Agent、开源",
+    "heat": 60,
+    "url": "https://github.com/vunokfertoas/artex",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-18T20:08:34.000Z",
+    "keys": [
+     "github.com/vunokfertoas/artex"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "MemoraX：为长期Agent设计的专用记忆写入模型",
+    "sum": "研究提出MemoraX-Text-Writer-1.0，一套基于Qwen3.5的专用记忆写入模型，解决长期Agent的信息提取、组织问题。包含端到端评估框架，对Agent系统设计有参考价值。",
+    "topic": "Agent,长期",
+    "heat": 72,
+    "url": "https://huggingface.co/papers/2612.37536",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-21T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.37536"
+    ]
+   },
+   {
+    "title": "Agent-Venus：高效Agent的能力安全平衡",
+    "sum": "提出Agent-Venus系列紧凑型混合专家Agent，同时兼顾能力和安全对齐。在125B和35B参数规模展示强大性能，对实用Agent部署有意义。",
+    "topic": "Agent,混合",
+    "heat": 66,
+    "url": "https://huggingface.co/papers/2612.39625",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.39625"
+    ]
+   },
+   {
+    "title": "并行流机制加速机器人策略单次生成",
+    "sum": "研究提出在单次前向传播中并行去噪多个时间步的方法，加速流式机器人策略生成。解决迭代去噪的性能瓶颈，对实时机器人控制有意义。",
+    "topic": "机器人,推理优化",
+    "heat": 65,
+    "url": "https://huggingface.co/papers/2612.37079",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-21T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.37079"
+    ]
+   },
+   {
+    "title": "梯度集中加剧遗忘：多模态持续学习的投影方法",
+    "sum": "研究分析多模态大模型任务序列学习中的灾难遗忘问题，发现梯度在共享参数上的集中导致遗忘加剧。提出主导方向投影方法改进。",
+    "topic": "多模态,持续学习",
+    "heat": 62,
+    "url": "https://huggingface.co/papers/2612.32044",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-18T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.32044"
+    ]
+   },
+   {
+    "title": "med-e1：医疗Agent的递归自改进框架",
+    "sum": "提出med-e1框架，通过递归自改进为医疗Agent构建行动基础设施。解决医疗Agent跨专科扩展的工具和知识管理问题。",
+    "topic": "Agent,医疗",
+    "heat": 62,
+    "url": "https://huggingface.co/papers/2612.35112",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-20T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.35112"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 13,
+  "co": 20,
+  "prod": 20,
+  "paper": 23
+ }
+}
