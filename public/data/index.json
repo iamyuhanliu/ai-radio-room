@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:40:48.305Z",
+ "updatedAt": "2026-12-25T12:26:14.967Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -734,6 +734,22 @@
    "keyword": "音频生成,生成工",
    "head": {
     "title": "@thsottiaux：音频生成工具可用于动画、游戏、播客",
+    "cat": "prod"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "raw": {
+    "kol": 10,
+    "co": 12,
+    "prod": 17,
+    "paper": 23
+   },
+   "total": 62,
+   "big": false,
+   "keyword": "Agent框架,",
+   "head": {
+    "title": "Alma：多平台AI Agent客户端工具",
     "cat": "prod"
    }
   }

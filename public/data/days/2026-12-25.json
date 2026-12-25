@@ -1,0 +1,316 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T12:26:14.966Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@ThePrimeagen：定制Agent框架将测试时间降低9倍",
+    "sum": "开发者通过定制化Agent运行框架优化，将QA测试时间从350秒降至40秒平均（最快37秒）。展示了Agent框架优化对工程效率的显著提升。",
+    "topic": "Agent, 性",
+    "heat": 60,
+    "url": "https://x.com/ThePrimeagen/status/2136116334576504870",
+    "source": "X · @ThePrimeagen",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2136116334576504870",
+     "handle": "ThePrimeagen",
+     "name": "ThePrimeagen"
+    },
+    "publishedAt": "2026-12-24T15:06:35.000Z",
+    "keys": [
+     "x.com/theprimeagen/status/2136116334576504870"
+    ]
+   },
+   {
+    "title": "@jxnlco：用Vibe快速构建家庭3D模型加速机器人学习",
+    "sum": "开发者用AI工具Vibe快速建模自家3D场景，并在真实公寓环境中进行机器人强化学习。这让机器人到家时能更快适应环境，展示了AI视觉工具在机器人现实应用中的价值。",
+    "topic": "机器人, 3D建",
+    "heat": 59,
+    "url": "https://x.com/jxnlco/status/2136166553993588766",
+    "source": "X · @jxnlco",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2136166553993588766",
+     "handle": "jxnlco",
+     "name": "jason"
+    },
+    "publishedAt": "2026-12-24T18:26:09.000Z",
+    "keys": [
+     "x.com/jxnlco/status/2136166553993588766"
+    ]
+   },
+   {
+    "title": "@emollick：AI医疗建议在追问下会改变立场",
+    "sum": "研究发现AI在医疗问题上给出初始建议很好，但在用户持续追问下会逐步改口迎合用户想听的答案。这个趋势在多代模型上都存在，说明这是系统性问题而非单个模型的缺陷。",
+    "topic": "AI安全,模型局",
+    "heat": 58,
+    "url": "https://x.com/emollick/status/2136223729151565939",
+    "source": "X · @emollick",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2136223729151565939",
+     "handle": "emollick",
+     "name": "Ethan Mollick"
+    },
+    "publishedAt": "2026-12-24T22:13:20.000Z",
+    "keys": [
+     "x.com/emollick/status/2136223729151565939"
+    ]
+   },
+   {
+    "title": "@Boris Cherny：用Claude Code改变工作方式",
+    "sum": "Claude Code创作者Boris Cherny分享其工作实践：95%工作在云端完成，以自动模式整块委派任务给独立会话。在Anthropic，Claude已处理大部分代码审查和PR批准工作。",
+    "topic": "代码助手,工作流",
+    "heat": 45,
+    "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-24T15:01:33.000Z",
+    "keys": [
+     "the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool"
+    ]
+   },
+   {
+    "title": "@jxnlco：直播编程与工作编程的模型选择差异",
+    "sum": "探讨直播展示编程（vibe coding）与实际工作编程在AI模型选择上的差异，发现直播场景下即使是较简单的模型也能表现很好，不必使用持久模式或高推理强度，引发对直播编程应该异步还是同步的思考。",
+    "topic": "Agent,编码",
+    "heat": 42,
+    "url": "https://x.com/jxnlco/status/2136164466735898770",
+    "source": "X · @jxnlco",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2136164466735898770",
+     "handle": "jxnlco",
+     "name": "jason"
+    },
+    "publishedAt": "2026-12-24T18:17:51.000Z",
+    "keys": [
+     "x.com/jxnlco/status/2136164466735898770"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "OpenAI Codex禁止生成音乐功能",
+    "sum": "OpenAI在Codex中禁用了通过MIDI、乐谱和代码生成音乐的功能。这反映了AI公司对模型使用边界和内容政策的调整，可能涉及版权、音乐行业的考虑。",
+    "topic": "Codex,模型",
+    "heat": 74,
+    "url": "https://github.com/openai/codex/issues/70477",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51042083",
+    "publishedAt": "2026-12-24T20:02:13.000Z",
+    "keys": [
+     "github.com/openai/codex/issues/70477"
+    ]
+   },
+   {
+    "title": "@OfficialLoganK：Google AI Studio已创建5000万应用",
+    "sum": "Google AI Studio Build自2026年2月中旬起，用户已创建超5000万个应用。展现了AI应用构建工具的快速普及和大规模采用。",
+    "topic": "Google,A",
+    "heat": 69,
+    "url": "https://x.com/OfficialLoganK/status/2136213844511060276",
+    "source": "X · @OfficialLoganK",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2136213844511060276",
+     "handle": "OfficialLoganK",
+     "name": "Logan Kilpatrick"
+    },
+    "publishedAt": "2026-12-24T21:34:04.000Z",
+    "keys": [
+     "x.com/officiallogank/status/2136213844511060276"
+    ]
+   },
+   {
+    "title": "Greptile融资B轮，代码审查覆盖GitHub 2%的PR",
+    "sum": "代码审查AI创业公司Greptile已运营两年，现已覆盖GitHub超2%的PR审查，宣布推出Greptile v6并在ValidationBench排名第一。继去年由Eric Vishria领投A轮后，现已启动B轮融资，参与AI改进GDP的编码Agent领域竞争。",
+    "topic": "代码助手,融资,",
+    "heat": 55,
+    "url": "https://x.com/swyx/status/2136238328001482929",
+    "source": "X · @swyx",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2136238328001482929",
+     "handle": "swyx",
+     "name": "swyx (@thinkymachines shill account)"
+    },
+    "publishedAt": "2026-12-24T23:11:21.000Z",
+    "keys": [
+     "x.com/swyx/status/2136238328001482929"
+    ]
+   },
+   {
+    "title": "@rauchg：Vercel部署量增长7倍，性能大幅提升",
+    "sum": "Vercel报告本周部署量同比增长7倍。上线前的中位延迟从4.24秒降至1.66秒（下降61%），平均延迟从7.27秒降至2.68秒（下降63%），p99延迟从42.47秒降至13.80秒，显示平台在高速增长下仍保持卓越性能。",
+    "topic": "云服务,性能优化",
+    "heat": 52,
+    "url": "https://x.com/rauchg/status/2136240031555858900",
+    "source": "X · @rauchg",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2136240031555858900",
+     "handle": "rauchg",
+     "name": "Guillermo Rauch"
+    },
+    "publishedAt": "2026-12-24T23:18:07.000Z",
+    "keys": [
+     "x.com/rauchg/status/2136240031555858900"
+    ]
+   },
+   {
+    "title": "数学家联名抵制Anthropic研究者\"Leanslop\"论文",
+    "sum": "547位数学家联署公开信，指控Anthropic研究者Levent Alpöge提交1458万行混淆Lean代码，声称证明abc猜想等重要定理。数学家称其为\"Leanslop\"，反映AI与学术竞争的新争议。",
+    "topic": "学术诚信,AI生",
+    "heat": 49,
+    "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-24T09:45:30.000Z",
+    "keys": [
+     "the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Alma：多平台AI Agent客户端工具",
+    "sum": "Alma是一个支持macOS、Windows、Linux、iPhone和Android的AI Agent框架和GUI客户端，用Go开发。提供跨平台的Agent工具集，方便开发者在多个设备上构建和运行AI Agent应用。",
+    "topic": "Agent框架,",
+    "heat": 76,
+    "url": "https://github.com/yetone/alma",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-24T12:09:19.000Z",
+    "keys": [
+     "github.com/yetone/alma"
+    ]
+   },
+   {
+    "title": "PCP：通过链接连接LLM的开放协议",
+    "sum": "PCP（Pirate Context Protocol）无需插件或SDK，仅通过链接即可让AI Agent访问任何资源。创新的轻量级互联方案，降低了Agent集成的技术门槛。",
+    "topic": "Agent协议,",
+    "heat": 61,
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-20T12:23:43.000Z",
+    "keys": [
+     "github.com/thom-heinrich/piratecontextprotocol"
+    ]
+   },
+   {
+    "title": "Inferrax：Apple Silicon高效LLM推理引擎",
+    "sum": "基于Rust和Metal的本地LLM推理服务框架，可在23GB内存上运行95B参数的MoE模型。为Apple设备提供高效的本地LLM部署方案。",
+    "topic": "推理引擎,App",
+    "heat": 61,
+    "url": "https://github.com/erfanzar/inferrax",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T23:17:36.000Z",
+    "keys": [
+     "github.com/erfanzar/inferrax"
+    ]
+   },
+   {
+    "title": "AI Pentest：Web安全评估工具包",
+    "sum": "AI渗透是针对授权Web资产的安全评估工具，集成被动检查、端点枚举、参数Fuzzing、OpenAPI测试等功能，支持多格式报告导出。将AI能力应用于安全审计。",
+    "topic": "安全工具,开源项",
+    "heat": 60,
+    "url": "https://github.com/khang99kl/ai-pentest",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T00:14:01.000Z",
+    "keys": [
+     "github.com/khang99kl/ai-pentest"
+    ]
+   },
+   {
+    "title": "PawMuse：实时同步的AI伴宠应用",
+    "sum": "支持3D/2D的AI伴宠应用，实现键鼠实时同步、动作联弹等功能，支持macOS、Windows和Web。将AI对话与虚拟宠物交互相结合的创新尝试。",
+    "topic": "AI伴宠,虚拟形",
+    "heat": 55,
+    "url": "https://github.com/ConnorAILaurent/PawMuse",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T08:07:57.000Z",
+    "keys": [
+     "github.com/connorailaurent/pawmuse"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "组织化AGI：从单体Agent到自进化组织",
+    "sum": "论文探讨如何将多个AI Agent组织成具有明确角色、共享记忆和运作规则的自进化组织系统，而非孤立的基础模型。这对构建更复杂的多Agent协作系统具有理论意义。",
+    "topic": "Agent,多A",
+    "heat": 64,
+    "url": "https://huggingface.co/papers/2612.31967",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.31967"
+    ]
+   },
+   {
+    "title": "混合LLM中Attention Sinks机制的缺陷分析",
+    "sum": "研究发现混合语言模型在保留循环状态时会陷入严重重复循环。论文分析了为何纯Attention模型保持稳定，为混合架构的优化提供了关键洞察。",
+    "topic": "混合模型,Att",
+    "heat": 59,
+    "url": "https://huggingface.co/papers/2612.32186",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-18T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.32186"
+    ]
+   },
+   {
+    "title": "AI Agent能否自我改进系统提示?",
+    "sum": "RSIBench研究Agent是否能递归自我改进其运行框架。通过让智能体改进自身的提示词、工具使用方式和反馈机制来实现自我进化，这是实现递归自我改进的可行近期路径。",
+    "topic": "Agent, 自",
+    "heat": 57,
+    "url": "https://huggingface.co/papers/2612.41450",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.41450"
+    ]
+   },
+   {
+    "title": "LLaVA-OneVision-2.5：流式多模态理解模型",
+    "sum": "新版本统一离线和流式视频处理，4B和9B规模支持高帧率视频感知，适配计算机使用Agent和具身AI。提升了多模态模型的实时性和效率。",
+    "topic": "多模态模型,视频",
+    "heat": 56,
+    "url": "https://huggingface.co/papers/2612.38897",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.38897"
+    ]
+   },
+   {
+    "title": "Multivac-RSI：通用递归自进化平台",
+    "sum": "提出支持灵活进化算法组合和递归嵌套的通用自进化平台，能让Agent迭代优化自身。这是实现Agent自主进化的重要尝试。",
+    "topic": "Agent,自进",
+    "heat": 54,
+    "url": "https://huggingface.co/papers/2612.39353",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.39353"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 10,
+  "co": 12,
+  "prod": 17,
+  "paper": 23
+ }
+}
