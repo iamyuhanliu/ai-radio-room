@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:26:14.967Z",
+ "updatedAt": "2026-12-26T11:49:53.586Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -751,6 +751,22 @@
    "head": {
     "title": "Alma：多平台AI Agent客户端工具",
     "cat": "prod"
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "raw": {
+    "kol": 8,
+    "co": 5,
+    "prod": 15,
+    "paper": 19
+   },
+   "total": 47,
+   "big": false,
+   "keyword": "隐私,AI伦理,",
+   "head": {
+    "title": "用户质疑Anthropic用未删除数据进行强化学习",
+    "cat": "kol"
    }
   }
  ]
