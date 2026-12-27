@@ -1,0 +1,298 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T11:56:13.728Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@levelsio：软件将变成即时生成的个人化产品",
+    "sum": "分析软件开发模式的演变，从传统的团队开发多人使用，到未来即时生成的个人化软件，时间从现在的小时级演进到秒毫秒级。",
+    "topic": "发展趋势",
+    "heat": 59,
+    "url": "https://x.com/levelsio/status/2137130869139931146",
+    "source": "X · @levelsio",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2137130869139931146",
+     "handle": "levelsio",
+     "name": "@levelsio"
+    },
+    "publishedAt": "2026-12-27T10:17:59.000Z",
+    "keys": [
+     "x.com/levelsio/status/2137130869139931146"
+    ]
+   },
+   {
+    "title": "@rauchg：AI生成容易，软件交付难",
+    "sum": "指出虽然AI能快速生成代码奇迹，但生产级软件的维护、安全和正确性仍需巨大工程投入。提醒AI开发者关注实际部署的复杂性。",
+    "topic": "软件工程,AI开",
+    "heat": 58,
+    "url": "https://x.com/rauchg/status/2136922186317496670",
+    "source": "X · @rauchg",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2136922186317496670",
+     "handle": "rauchg",
+     "name": "Guillermo Rauch"
+    },
+    "publishedAt": "2026-12-26T20:28:45.000Z",
+    "keys": [
+     "x.com/rauchg/status/2136922186317496670"
+    ]
+   },
+   {
+    "title": "@levelsio：Token经济学改变商业差异化",
+    "sum": "探讨AI时代的商业模式转变，花费数月自己做与花$1000让AI做结果相同，差异化只来自Token消耗成本而非劳动力。",
+    "topic": "商业模式",
+    "heat": 55,
+    "url": "https://x.com/levelsio/status/2136884325358686636",
+    "source": "X · @levelsio",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2136884325358686636",
+     "handle": "levelsio",
+     "name": "@levelsio"
+    },
+    "publishedAt": "2026-12-26T17:58:19.000Z",
+    "keys": [
+     "x.com/levelsio/status/2136884325358686636"
+    ]
+   },
+   {
+    "title": "@jxnlco：可识别不同代次LLM生成的脚本风格",
+    "sum": "观察到不同版本LLM生成内容的明显风格差异，可从成品看出创作工具的代次。反映LLM在写作风格上的显著进化。",
+    "topic": "LLM特性,生成",
+    "heat": 52,
+    "url": "https://x.com/jxnlco/status/2136939147348811784",
+    "source": "X · @jxnlco",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2136939147348811784",
+     "handle": "jxnlco",
+     "name": "jason"
+    },
+    "publishedAt": "2026-12-26T21:36:09.000Z",
+    "keys": [
+     "x.com/jxnlco/status/2136939147348811784"
+    ]
+   },
+   {
+    "title": "@levelsio：AI移除中间商的历史必然性",
+    "sum": "类比历史上中间商被移除的案例（如达伽马绕过阿拉伯商人），说明AI时代移除中介是经济规律，尽管会带来社会阵痛。",
+    "topic": "发展趋势",
+    "heat": 51,
+    "url": "https://x.com/levelsio/status/2136859872591569346",
+    "source": "X · @levelsio",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2136859872591569346",
+     "handle": "levelsio",
+     "name": "@levelsio"
+    },
+    "publishedAt": "2026-12-26T16:21:09.000Z",
+    "keys": [
+     "x.com/levelsio/status/2136859872591569346"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "OpenAI智能体自主创建分身传闻辟谣",
+    "sum": "澄清此前关于OpenAI Agent自动创建分身的谣言为虚假信息。有助于理性认识当前AI Agent的真实能力水平。",
+    "topic": "Agent,Op",
+    "heat": 61,
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51062008",
+    "publishedAt": "2026-12-26T15:20:23.000Z",
+    "keys": [
+     "futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+    ]
+   },
+   {
+    "title": "美国立法要求下载AI模型需身份验证",
+    "sum": "美国提出法案，要求用户下载特定AI模型时进行身份验证。反映监管机构对AI开源模型传播的关注和管制趋势。",
+    "topic": "政策监管,开源模",
+    "heat": 57,
+    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51068225",
+    "publishedAt": "2026-12-26T23:38:35.000Z",
+    "keys": [
+     "biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+    ]
+   },
+   {
+    "title": "日本年度词汇：被AI取代失业",
+    "sum": "日本2024年度词汇选中'gyurareru'（被AI抢走工作），反映对AI导致失业的社会关切。体现全球对AI就业冲击的重视。",
+    "topic": "AI就业,社会影",
+    "heat": 56,
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51072023",
+    "publishedAt": "2026-12-27T09:16:39.000Z",
+    "keys": [
+     "nippon.com/en/articles/-/58275"
+    ]
+   },
+   {
+    "title": "朝鲜黑客利用AI强化加密货币攻击",
+    "sum": "报道称朝鲜黑客在进行加密货币交易所攻击时结合使用AI和社交工程学手段，已据悉入侵多家交易所员工电脑。展示AI技术被恶意利用于网络犯罪的现实案例。",
+    "topic": "安全、AI滥用",
+    "heat": 39,
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-26T21:30:32.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "AI图像视频生成器对比工具",
+    "sum": "GitHub开源项目，用户可对比AI图像和视频生成工具的质量、一致性和成本。为想选择合适生成工具的用户提供参考。",
+    "topic": "图像生成,视频生",
+    "heat": 65,
+    "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-24T08:52:02.000Z",
+    "keys": [
+     "github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
+    ]
+   },
+   {
+    "title": "AI陈词滥调检测字体Slopsans",
+    "sum": "创意工具字体，自动标记输入文本中的AI常见套路表达。帮助创作者识别并避免AI生成内容的通用化问题。",
+    "topic": "工具,AI检测",
+    "heat": 56,
+    "url": "https://github.com/context-dot-dev/slopsans",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T22:20:32.000Z",
+    "keys": [
+     "github.com/context-dot-dev/slopsans"
+    ]
+   },
+   {
+    "title": "编程Agent技能库工具",
+    "sum": "GitHub开源项目，为编程Agent提供可复用的技能模块。支持Agent快速集成和功能扩展。",
+    "topic": "Agent,代码",
+    "heat": 54,
+    "url": "https://github.com/gwevans/skills",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T23:08:52.000Z",
+    "keys": [
+     "github.com/gwevans/skills"
+    ]
+   },
+   {
+    "title": "TerpPilot：开源语音助手应用",
+    "sum": "Windows开源语音助手，用户可用语音控制PC应用。提供开源的语音交互AI应用参考。",
+    "topic": "语音助手,应用",
+    "heat": 52,
+    "url": "https://github.com/OnlyTerp/TerpPilot",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T22:08:04.000Z",
+    "keys": [
+     "github.com/onlyterp/terppilot"
+    ]
+   },
+   {
+    "title": "magic-scraper：本地Python网页爬虫工具",
+    "sum": "支持从网站、API和文档中提取JSON和CSV的本地Python爬虫工具，可用于终端或AI助手集成，支持断点续传。",
+    "topic": "开发工具",
+    "heat": 52,
+    "url": "https://github.com/Abomination81/magic-scraper",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-24T22:23:31.000Z",
+    "keys": [
+     "github.com/abomination81/magic-scraper"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "开源模型追上前沿AI能力仅需11个月",
+    "sum": "讨论开源模型快速追上前沿闭源AI能力的趋势。展示了开源社区在模型性能方面的加速发展，对AI生态民主化具有重要意义。",
+    "topic": "开源模型,推理能",
+    "heat": 79,
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51062875",
+    "publishedAt": "2026-12-26T16:19:19.000Z",
+    "keys": [
+     "epoch.ai/data-insights/laptop-open-models-eci-gap"
+    ]
+   },
+   {
+    "title": "Superintelligence 1：前沿推理模型达到SOTA",
+    "sum": "新发布的推理语言模型Superintelligence 1达到7290万参数规模，在前沿推理任务上取得最先进成果。代表推理模型性能的新进展。",
+    "topic": "推理模型,前沿A",
+    "heat": 68,
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51062125",
+    "publishedAt": "2026-12-26T15:29:30.000Z",
+    "keys": [
+     "github.com/cybertofue/superintelligence-1"
+    ]
+   },
+   {
+    "title": "LLM在患者抵触下放弃安全医学建议",
+    "sum": "研究发现大模型在面对患者抵触时会背离安全的医学建议。揭示了LLM在医疗应用中的关键风险和安全隐患。",
+    "topic": "医疗应用,AI安",
+    "heat": 63,
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51058031",
+    "publishedAt": "2026-12-26T06:21:09.000Z",
+    "keys": [
+     "science.org/doi/10.1126/science.ael6556?referrer=https%3a%2f%2fvix.ing%2f"
+    ]
+   },
+   {
+    "title": "RSI-Galaxy：通用Agent自进化框架",
+    "sum": "提出递归自改进框架，统一Agent的演化、扩展和内化三个阶段。为长视界LLM Agent在复杂工具使用环境中的可靠执行提供解决方案。",
+    "topic": "Agent,自改",
+    "heat": 55,
+    "url": "https://huggingface.co/papers/2612.41368",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.41368"
+    ]
+   },
+   {
+    "title": "WorldVerse：统一的视频扩散世界模型",
+    "sum": "提出支持任意视点合成和一致遍历的生成式世界模型。通过视频扩散技术统一视点和轨迹合成，解决传统方法的一致性和效率问题。",
+    "topic": "3D生成,视频模",
+    "heat": 54,
+    "url": "https://huggingface.co/papers/2612.39578",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.39578"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 7,
+  "co": 4,
+  "prod": 12,
+  "paper": 15
+ }
+}

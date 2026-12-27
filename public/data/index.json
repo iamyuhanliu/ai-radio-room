@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T11:49:53.586Z",
+ "updatedAt": "2026-12-27T11:56:13.729Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -767,6 +767,22 @@
    "head": {
     "title": "用户质疑Anthropic用未删除数据进行强化学习",
     "cat": "kol"
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "raw": {
+    "kol": 7,
+    "co": 4,
+    "prod": 12,
+    "paper": 15
+   },
+   "total": 38,
+   "big": false,
+   "keyword": "开源模型,推理能",
+   "head": {
+    "title": "开源模型追上前沿AI能力仅需11个月",
+    "cat": "paper"
    }
   }
  ]
