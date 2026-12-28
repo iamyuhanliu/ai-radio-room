@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T11:56:13.729Z",
+ "updatedAt": "2026-12-28T14:36:56.048Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -783,6 +783,22 @@
    "head": {
     "title": "开源模型追上前沿AI能力仅需11个月",
     "cat": "paper"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "raw": {
+    "kol": 11,
+    "co": 8,
+    "prod": 8,
+    "paper": 20
+   },
+   "total": 47,
+   "big": false,
+   "keyword": "Agent,代码",
+   "head": {
+    "title": "Google AI Studio支持多款代码Agent部署",
+    "cat": "co"
    }
   }
  ]

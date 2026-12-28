@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T14:36:56.046Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@levelsio：小团队运营比大公司更敏捷高效",
+    "sum": "开发者指出Bending Spoons等公司以小规模团队运营，减少官僚程序提升敏捷性和盈利能力。认为过度招人会拖累公司速度和灵活性，以Elon接管X的裁员案例为佐证。",
+    "topic": "创业、团队管理",
+    "heat": 62,
+    "url": "https://x.com/levelsio/status/2137426912049852442",
+    "source": "X · @levelsio",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2137426912049852442",
+     "handle": "levelsio",
+     "name": "@levelsio"
+    },
+    "publishedAt": "2026-12-28T05:54:21.000Z",
+    "keys": [
+     "x.com/levelsio/status/2137426912049852442"
+    ]
+   },
+   {
+    "title": "@levelsio：开源模型是实现真正自由的唯一选择",
+    "sum": "开发者强调开源模型对保护用户自由的重要性。转发文章讨论大模型企业垄断趋势，呼吁关注开源生态的发展。",
+    "topic": "开源模型",
+    "heat": 57,
+    "url": "https://x.com/levelsio/status/2137422060796403767",
+    "source": "X · @levelsio",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2137422060796403767",
+     "handle": "levelsio",
+     "name": "@levelsio"
+    },
+    "publishedAt": "2026-12-28T05:35:05.000Z",
+    "keys": [
+     "x.com/levelsio/status/2137422060796403767"
+    ]
+   },
+   {
+    "title": "@swyx：HN单机架构处理7000万日访问量",
+    "sum": "技术观察：HN十年来单机架构保持不变，现已处理包括AI代理在内7000万日访问量。展现老架构的稳定性和扩展性，对AI Agent部署有参考意义。",
+    "topic": "架构,Agent",
+    "heat": 56,
+    "url": "https://x.com/swyx/status/2137315027711643712",
+    "source": "X · @swyx",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2137315027711643712",
+     "handle": "swyx",
+     "name": "swyx (@thinkymachines shill account)"
+    },
+    "publishedAt": "2026-12-27T22:29:46.000Z",
+    "keys": [
+     "x.com/swyx/status/2137315027711643712"
+    ]
+   },
+   {
+    "title": "@emollick：董事会需要配备AI代理访问公司数据",
+    "sum": "分析AI代理在公司治理中的角色。观点认为董事会和独立审计师的法律职责最终会要求他们拥有能广泛访问公司数据的AI代理，尽管目前法律上董事会不知情反而有优势。",
+    "topic": "Agent,治理",
+    "heat": 54,
+    "url": "https://x.com/emollick/status/2137462722614776066",
+    "source": "X · @emollick",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2137462722614776066",
+     "handle": "emollick",
+     "name": "Ethan Mollick"
+    },
+    "publishedAt": "2026-12-28T08:16:39.000Z",
+    "keys": [
+     "x.com/emollick/status/2137462722614776066"
+    ]
+   },
+   {
+    "title": "@emollick：AI陷入循环修复悖论",
+    "sum": "提出AI使用中的一个现象：由于上下文窗口和局部吸引子，修复问题A导致问题B产生，反之亦然形成无限循环。虽然频率降低但仍存在，涉及AI能力的根本限制。",
+    "topic": "推理模型,局限",
+    "heat": 51,
+    "url": "https://x.com/emollick/status/2137344989386379377",
+    "source": "X · @emollick",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2137344989386379377",
+     "handle": "emollick",
+     "name": "Ethan Mollick"
+    },
+    "publishedAt": "2026-12-28T00:28:50.000Z",
+    "keys": [
+     "x.com/emollick/status/2137344989386379377"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Google AI Studio支持多款代码Agent部署",
+    "sum": "Google AI Studio 计划支持从 Claude Code、Antigravity、Codex 等多款代码Agent直接部署应用，完全免费。目前处于早期测试阶段，预计即将推出。",
+    "topic": "Agent,代码",
+    "heat": 77,
+    "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+    "source": "X · @OfficialLoganK",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2137237622418530322",
+     "handle": "OfficialLoganK",
+     "name": "Logan Kilpatrick"
+    },
+    "publishedAt": "2026-12-27T17:22:11.000Z",
+    "keys": [
+     "x.com/officiallogank/status/2137237622418530322"
+    ]
+   },
+   {
+    "title": "英伟达AI芯片占全球EUV产能6-9%",
+    "sum": "英伟达 AI 芯片使用全球 EUV（极紫外光刻）产能的 6-9%，较 2023 年的 1% 大幅提升。反映英伟达 GPU 产能需求的快速增长和芯片制造能力的瓶颈。",
+    "topic": "芯片,算力",
+    "heat": 77,
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51073598",
+    "publishedAt": "2026-12-27T13:29:24.000Z",
+    "keys": [
+     "epoch.ai/data-insights/nvidia-euv-capacity-share"
+    ]
+   },
+   {
+    "title": "Gemini推出专用密码分析安全防护",
+    "sum": "Google DeepMind 为 Gemini 推出针对密码分析的专门安全防护机制，增强模型在敏感领域的应用安全性。",
+    "topic": "安全防护,Gem",
+    "heat": 68,
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source": "Hacker News",
+    "alsoBy": [
+     "Google DeepMind"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=51074534",
+    "publishedAt": "2026-12-27T15:01:07.000Z",
+    "keys": [
+     "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+    ]
+   },
+   {
+    "title": "AI债务保险成本创历史新高",
+    "sum": "AI 相关风险保险成本达到历史高位，反映市场对 AI 系统责任和风险的担忧日益加深。",
+    "topic": "AI安全,保险",
+    "heat": 64,
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51077249",
+    "publishedAt": "2026-12-27T19:28:49.000Z",
+    "keys": [
+     "ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    ]
+   },
+   {
+    "title": "OpenAI声称AI证明千禧年难题增强版本",
+    "sum": "OpenAI称其AI在六天内证明了Birch和Swinnerton-Dyer猜想的增强版，新发展的理论论证充分。数学教授认为有迹象显示\"类似RSI\"的递归自我改进能力。",
+    "topic": "数学推理、AI能",
+    "heat": 51,
+    "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-27T10:45:24.000Z",
+    "keys": [
+     "the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Mac本地LLM推理引擎，性能超llama.cpp2倍",
+    "sum": "Rust开源项目Konyok，为苹果芯片Mac优化的本地LLM推理引擎。支持并发请求时性能是llama.cpp的2倍以上，提供OpenAI兼容接口、GGUF格式和连续批处理。",
+    "topic": "推理优化、开源模",
+    "heat": 64,
+    "url": "https://github.com/oy-ai/konyok",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T11:17:45.000Z",
+    "keys": [
+     "github.com/oy-ai/konyok"
+    ]
+   },
+   {
+    "title": "开源桌面Agent，支持操作回放",
+    "sum": "GitHub开源项目Bungee，提供可回放的桌面Agent工具。用户可用自然语言描述任务，Agent自动在各应用中执行，并支持撤回操作，降低自动化使用门槛。",
+    "topic": "Agent、桌面",
+    "heat": 63,
+    "url": "https://github.com/sherwinvishesh/bungee",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-23T04:07:08.000Z",
+    "keys": [
+     "github.com/sherwinvishesh/bungee"
+    ]
+   },
+   {
+    "title": "OpenFactory: AI工厂开放标准",
+    "sum": "OpenFactory 推出开放标准统一多个AI Agent（Claude Code、Codex、Grok等），支持构建集成开发、审查和决策的AI工厂工作流。",
+    "topic": "Agent,开发",
+    "heat": 62,
+    "url": "https://github.com/AgentlyLabs/OpenFactory",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-24T15:28:49.000Z",
+    "keys": [
+     "github.com/agentlylabs/openfactory"
+    ]
+   },
+   {
+    "title": "AI API中转站比价与费用计算器",
+    "sum": "GitHub开源项目，提供AI API中转站排行榜、价格对比和离线费用计算器。支持GPT、Claude、Gemini、DeepSeek等模型，可按可用率、延迟、价格等多维度对比，帮助开发者选择最优中转服务。",
+    "topic": "工具、API中转",
+    "heat": 62,
+    "url": "https://github.com/cscsearching/ai-api-price-calculator",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T17:31:02.000Z",
+    "keys": [
+     "github.com/cscsearching/ai-api-price-calculator"
+    ]
+   },
+   {
+    "title": "AI API中转站MCP服务器，集成Claude等编辑器",
+    "sum": "开源MCP服务器项目，可在Claude Code、Cursor等编辑器内查询AI API中转站评测。支持按模型查排名、可用率、延迟，并提供价格对比和成本分析功能。",
+    "topic": "工具、API中转",
+    "heat": 60,
+    "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T10:16:06.000Z",
+    "keys": [
+     "github.com/realmatthewhsu/folkbench-mcp"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "Uspace: 统一流式空间推理和3D重建的多模态模型",
+    "sum": "提出Uspace，一个原生多模态大模型，统一处理视频流的空间推理与3D重建。同时输出几何理解和语义推理，克服现有模型的分离局限。",
+    "topic": "多模态,3D重建",
+    "heat": 67,
+    "url": "https://huggingface.co/papers/2612.41456",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.41456"
+    ]
+   },
+   {
+    "title": "Talk2Switch: 多轮对话任务切换Agent基准",
+    "sum": "提出Talk2Switch基准和对话交互Agent框架，使机器人能通过语音指令动态调整任务并处理交互历史，支持实时任务切换。",
+    "topic": "Agent,机器",
+    "heat": 57,
+    "url": "https://huggingface.co/papers/2612.37610",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.37610"
+    ]
+   },
+   {
+    "title": "Angle-Scheduled Muon: 显式学习率衰减优化器",
+    "sum": "提出Angle-Scheduled Muon优化器，用显式计划替代Muon中的隐式步长衰减，更好控制训练过程中的权重更新。",
+    "topic": "优化器,训练",
+    "heat": 56,
+    "url": "https://huggingface.co/papers/2612.34357",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-20T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.34357"
+    ]
+   },
+   {
+    "title": "PixRenderer: 无VAE流式生成式参考渲染",
+    "sum": "提出PixRenderer，实现无需3D VAE的高效生成式参考渲染，用于游戏引擎和模拟器输出的逼真化处理，降低延迟并提升可控性。",
+    "topic": "生成模型,渲染",
+    "heat": 55,
+    "url": "https://huggingface.co/papers/2612.41443",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.41443"
+    ]
+   },
+   {
+    "title": "WAM模型在视觉动作任务中超越VLA",
+    "sum": "研究论文对比世界动作模型（WAM）和视觉语言动作模型（VLA），使用可对标骨干网络进行控制对比。结果显示WAM在多数任务上表现更优，为机器人学习提供新思路。",
+    "topic": "视觉动作、机器人",
+    "heat": 54,
+    "url": "https://huggingface.co/papers/2612.41454",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.41454"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 11,
+  "co": 8,
+  "prod": 8,
+  "paper": 20
+ }
+}
