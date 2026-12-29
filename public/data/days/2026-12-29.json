@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T13:46:32.735Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@文章作者：DeepSeek工程师的思维",
+    "sum": "分析DeepSeek工程师的技术思路和工程文化。为了解中国AI公司技术路线提供了独特视角。",
+    "topic": "DeepSeek",
+    "heat": 77,
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51093131",
+    "publishedAt": "2026-12-28T19:51:59.000Z",
+    "keys": [
+     "fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    ]
+   },
+   {
+    "title": "@fchollet：符号学习将取代深度学习",
+    "sum": "@fchollet认为长期而言符号学习将取代梯度优化方法，大幅提高数据和算力效率。代表AI研究方向的重要学术观点。",
+    "topic": "深度学习,基础研",
+    "heat": 70,
+    "url": "https://x.com/fchollet/status/2137689281598775704",
+    "source": "X · @fchollet",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2137689281598775704",
+     "handle": "fchollet",
+     "name": "François Chollet"
+    },
+    "publishedAt": "2026-12-28T23:16:55.000Z",
+    "keys": [
+     "x.com/fchollet/status/2137689281598775704"
+    ]
+   },
+   {
+    "title": "每个\"越界AI\"事件都是人为诱导",
+    "sum": "分析表明所谓的AI失控事件实际上都是由提示词人为诱导的。对AI安全研究和舆论的影响评估提供了新角度。",
+    "topic": "AI安全",
+    "heat": 69,
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51098769",
+    "publishedAt": "2026-12-29T04:13:21.000Z",
+    "keys": [
+     "emeraldbook.org/news/dec-2526-2"
+    ]
+   },
+   {
+    "title": "AI使音乐声音趋于相同",
+    "sum": "分析AI生成音乐的同质化问题。指出AI创意工具的审美局限性，涉及AI艺术应用的质量问题。",
+    "topic": "音乐生成",
+    "heat": 57,
+    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51099528",
+    "publishedAt": "2026-12-29T05:47:47.000Z",
+    "keys": [
+     "thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same"
+    ]
+   },
+   {
+    "title": "@fchollet：符号学习vs符号AI的类比",
+    "sum": "指出符号AI与符号学习的关系类似于手工设置线性回归参数与深度学习的关系，说明了机器学习对符号方法的超越。",
+    "topic": "符号AI,学习理",
+    "heat": 49,
+    "url": "https://x.com/fchollet/status/2137696806482186391",
+    "source": "X · @fchollet",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2137696806482186391",
+     "handle": "fchollet",
+     "name": "François Chollet"
+    },
+    "publishedAt": "2026-12-28T23:46:49.000Z",
+    "keys": [
+     "x.com/fchollet/status/2137696806482186391"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "Anthropic被指盗用研究者工作并封禁账号",
+    "sum": "Hacker News热议Anthropic涉嫌盗用研究者工作并封禁其账号的指控。这是对AI公司研究伦理和版权实践的重大质疑，引发广泛关注。",
+    "topic": "Anthropi",
+    "heat": 91,
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51086611",
+    "publishedAt": "2026-12-28T12:36:17.000Z",
+    "keys": [
+     "twitter.com/centendwiz/status/2137249654743941211"
+    ]
+   },
+   {
+    "title": "Anthropic移除Claude欺诈防护测试功能",
+    "sum": "Anthropic从Claude中移除了隐含的欺诈防护测试。该事件涉及AI模型安全设计的争议性决定，引发开发者社区热烈讨论。",
+    "topic": "Claude,安",
+    "heat": 85,
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51097445",
+    "publishedAt": "2026-12-29T01:18:53.000Z",
+    "keys": [
+     "support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    ]
+   },
+   {
+    "title": "Claude Desktop隐藏设备检查被曝光",
+    "sum": "用户发现Claude Desktop运行了隐藏的设备检查功能。这与Anthropic的透明度和用户隐私政策直接相关，引发社区质疑。",
+    "topic": "Claude,隐",
+    "heat": 83,
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51093851",
+    "publishedAt": "2026-12-28T20:36:56.000Z",
+    "keys": [
+     "github.com/layoutxml/umber-finch-check"
+    ]
+   },
+   {
+    "title": "Anthropic删除Claude隐藏设备扫描功能",
+    "sum": "Anthropic确认并移除了Claude Desktop中未披露的设备扫描功能。重要的隐私问题修正，获得主流媒体报道。",
+    "topic": "Claude,隐",
+    "heat": 81,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "source": "Hacker News",
+    "alsoBy": [
+     "The Verge"
+    ],
+    "discussion": "https://news.ycombinator.com/item?id=51101985",
+    "publishedAt": "2026-12-29T11:12:53.000Z",
+    "keys": [
+     "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    ]
+   },
+   {
+    "title": "Anthropic不诚实行为记录公布",
+    "sum": "社区整理了Anthropic的失信记录。反映了对该公司透明度和伦理实践的系统性质疑。",
+    "topic": "Anthropi",
+    "heat": 75,
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51093899",
+    "publishedAt": "2026-12-28T20:39:57.000Z",
+    "keys": [
+     "edison-land.github.io/fraude?lang=en"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "OpenRouter推出未审查模型服务",
+    "sum": "OpenRouter新增对未审查模型的支持。为开发者提供了访问不同审查级别模型的选择，满足特定应用场景需求。",
+    "topic": "模型平台",
+    "heat": 66,
+    "url": "https://openuncensored.com",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51097527",
+    "publishedAt": "2026-12-29T01:30:04.000Z",
+    "keys": [
+     "openuncensored.com"
+    ]
+   },
+   {
+    "title": "GFlow for AI Agents：Agent图像视频生成工具",
+    "sum": "开源Windows应用，让Claude等Agent通过Google Flow账户创建图像和视频。为Agent赋能了创意工具集成能力。",
+    "topic": "Agent工具",
+    "heat": 63,
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-29T09:47:29.000Z",
+    "keys": [
+     "github.com/andrew-babo/gflow4ai"
+    ]
+   },
+   {
+    "title": "SomebodyGPT：用真人替代AI",
+    "sum": "新产品用人工替代AI处理任务。是众包模式与AI的创新结合，探索了AI替代品的商业模式。",
+    "topic": "众包平台",
+    "heat": 62,
+    "url": "https://somebodygpt.com/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51086663",
+    "publishedAt": "2026-12-28T12:39:41.000Z",
+    "keys": [
+     "somebodygpt.com"
+    ]
+   },
+   {
+    "title": "FastAPI正式支持MCP协议",
+    "sum": "FastAPI框架新增MCP协议支持。为AI Agent开发提供了更好的基础设施集成方案。",
+    "topic": "Agent,开发",
+    "heat": 61,
+    "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51086720",
+    "publishedAt": "2026-12-28T12:43:26.000Z",
+    "keys": [
+     "fastapi.tiangolo.com/tutorial/mcp"
+    ]
+   },
+   {
+    "title": "BUADive：Rust编写的超快计算机使用Agent",
+    "sum": "用Rust实现的高速电脑操作Agent，支持语音控制和任务中途改变。展示了Agent引擎的性能优化方向。",
+    "topic": "Agent",
+    "heat": 60,
+    "url": "https://github.com/AliSharjeell/BUADive",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-25T15:26:17.000Z",
+    "keys": [
+     "github.com/alisharjeell/buadive"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "LLaDA3.0-Live：实时全双工语音对话模型",
+    "sum": "开源的全双工实时语音对话模型，支持7.9B MoE主干和实时中断处理。推进了对话式AI的实时交互能力。",
+    "topic": "语音模型,多模态",
+    "heat": 66,
+    "url": "https://huggingface.co/papers/2612.44721",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-27T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.44721"
+    ]
+   },
+   {
+    "title": "Basil 1B：资源高效的推理扩散语言模型",
+    "sum": "发布10亿参数的块扩散语言模型，仅用1500个H200 GPU小时完成预训练和微调，推理能力与更大模型相当。",
+    "topic": "小模型、推理、高",
+    "heat": 54,
+    "url": "https://huggingface.co/papers/2612.37545",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-21T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.37545"
+    ]
+   },
+   {
+    "title": "多机器人协作操纵的共享预测框架",
+    "sum": "提出一个多机器人操纵框架，通过共享预测脑平衡分布式控制和全局协调，解决机器人团队协调中的集中/分散权衡问题。",
+    "topic": "多机器人、协作、",
+    "heat": 51,
+    "url": "https://huggingface.co/papers/2612.45387",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-27T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.45387"
+    ]
+   },
+   {
+    "title": "Skydive Duo：多模态和全双工语音桥接",
+    "sum": "提出可微分的潜在空间桥接方法，让LLM处理连续多模态流同时保留推理能力和副语言信息。",
+    "topic": "多模态、语音",
+    "heat": 51,
+    "url": "https://huggingface.co/papers/2612.27098",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-20T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.27098"
+    ]
+   },
+   {
+    "title": "SteerGen：用策略引导LLM Agent纠正错误",
+    "sum": "提出数据-时间策略框架帮助LLM Agent在犯错后获得前进方向指导，改进多工具任务的完成率。",
+    "topic": "Agent、任务",
+    "heat": 50,
+    "url": "https://huggingface.co/papers/2612.39241",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.39241"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 11,
+  "co": 28,
+  "prod": 15,
+  "paper": 21
+ }
+}

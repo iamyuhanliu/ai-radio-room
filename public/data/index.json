@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T14:36:56.048Z",
+ "updatedAt": "2026-12-29T13:46:32.736Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -798,6 +798,22 @@
    "keyword": "Agent,代码",
    "head": {
     "title": "Google AI Studio支持多款代码Agent部署",
+    "cat": "co"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "raw": {
+    "kol": 11,
+    "co": 28,
+    "prod": 15,
+    "paper": 21
+   },
+   "total": 75,
+   "big": false,
+   "keyword": "Anthropi",
+   "head": {
+    "title": "Anthropic被指盗用研究者工作并封禁账号",
     "cat": "co"
    }
   }
