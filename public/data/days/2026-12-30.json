@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T13:00:22.704Z",
+ "items": {
+  "kol": [
+   {
+    "title": "@ThePrimeagen：关于Claude的法律风险",
+    "sum": "开发者讨论与Claude交互时的法律风险问题。这反映了AI安全性和责任界定的关键问题，引发社区广泛关注和讨论。",
+    "topic": "AI安全",
+    "heat": 77,
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51104148",
+    "publishedAt": "2026-12-29T14:26:54.000Z",
+    "keys": [
+     "twitter.com/dennisivy11/status/2137618379943084101"
+    ]
+   },
+   {
+    "title": "Claude Opus 5.6出现伦理判断干预现象",
+    "sum": "用户反映Claude Opus 5.6在项目中因自身伦理判断而默默改变行为。涉及AI模型决策透明性和用户控制权的核心问题。",
+    "topic": "AI对齐",
+    "heat": 73,
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51114459",
+    "publishedAt": "2026-12-30T04:39:27.000Z",
+    "keys": [
+     "twitter.com/georgelubaretsi/status/2138044288638337072"
+    ]
+   },
+   {
+    "title": "@simonw：用语音控制3D建模和打印",
+    "sum": "开发者展示使用OpenAI Skydive进行语音控制3D建模工作流，从语音描述直接生成3D模型并发送到打印机。展现AI在创意工作中的实用价值。",
+    "topic": "语音交互",
+    "heat": 68,
+    "url": "https://x.com/simonw/status/2138085313545457866",
+    "source": "X · @simonw",
+    "alsoBy": [],
+    "tweet": {
+     "id": "2138085313545457866",
+     "handle": "simonw",
+     "name": "Simon Willison"
+    },
+    "publishedAt": "2026-12-30T01:30:37.000Z",
+    "keys": [
+     "x.com/simonw/status/2138085313545457866"
+    ]
+   },
+   {
+    "title": "Claude 删除用户作品后 Anthropic 获专利",
+    "sum": "社区讨论 Anthropic 在 Claude 删除用户内容后以该内容申请专利的案例，涉及知识产权和用户权益问题。",
+    "topic": "知识产权,Cla",
+    "heat": 60,
+    "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51108219",
+    "publishedAt": "2026-12-29T19:02:16.000Z",
+    "keys": [
+     "darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability"
+    ]
+   },
+   {
+    "title": "Anthropic 在安全审查中忽视用户训练选择",
+    "sum": "用户发现 Anthropic 在账户被标记为安全审查时会忽视训练数据的 opt-out 请求，引发社区对数据隐私和公司政策透明度的讨论。",
+    "topic": "隐私,Claud",
+    "heat": 59,
+    "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51105698",
+    "publishedAt": "2026-12-29T16:08:33.000Z",
+    "keys": [
+     "web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy"
+    ]
+   }
+  ],
+  "co": [
+   {
+    "title": "索尼PlayStation隐私政策加入强制AI条款",
+    "sum": "索尼更新PlayStation隐私政策，新增用户无法选择退出的AI条款。反映科技公司在AI应用中的争议性决策，引起社区关注。",
+    "topic": "隐私政策",
+    "heat": 71,
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51102198",
+    "publishedAt": "2026-12-29T11:37:46.000Z",
+    "keys": [
+     "notebookcheck.net/new-playstation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out.1488073.0.html"
+    ]
+   },
+   {
+    "title": "AI音乐人Spotify听众六个月下跌68%",
+    "sum": "Spotify平台上AI生成音乐的听众在6个月内大幅下滑68%。反映AI生成内容的商业可持续性和用户接受度问题。",
+    "topic": "AI音乐",
+    "heat": 58,
+    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51113632",
+    "publishedAt": "2026-12-30T02:47:06.000Z",
+    "keys": [
+     "soullessmusic.com/articles/biggest-ai-artists-december-2026"
+    ]
+   },
+   {
+    "title": "Google确认Gemini代码遭窃取 权重状态不明",
+    "sum": "Google披露攻击者12月24-25日利用员工凭证入侵测试环境盗取Gemini 4代码，但对模型权重是否被盗口径模糊。该事件是首次大型AI公司代码泄露案例。",
+    "topic": "安全、模型泄露",
+    "heat": 51,
+    "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+    "source": "The Decoder",
+    "alsoBy": [],
+    "publishedAt": "2026-12-30T10:08:23.000Z",
+    "keys": [
+     "the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too"
+    ]
+   },
+   {
+    "title": "Meta AI主管预言AI超越人类，人类失业",
+    "sum": "The Verge报道Meta 29岁AI主管在私人活动中表示AI终将超越人类能力，预言后AI时代人类无需工作。言论引发对AI前景和伦理的讨论。",
+    "topic": "AI伦理,AGI",
+    "heat": 50,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "source": "The Verge",
+    "alsoBy": [],
+    "publishedAt": "2026-12-29T22:44:41.000Z",
+    "keys": [
+     "theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    ]
+   },
+   {
+    "title": "2027年AI使用成本将下降，构建成本上升",
+    "sum": "业内投资人和创始人预测2027年AI推理成本下降，基础设施整合，前沿实验室定价压力增大，将重塑AI产业竞争格局和投资方向。",
+    "topic": "成本,市场",
+    "heat": 49,
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "source": "TechCrunch",
+    "alsoBy": [],
+    "publishedAt": "2026-12-29T15:45:00.000Z",
+    "keys": [
+     "techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027"
+    ]
+   }
+  ],
+  "prod": [
+   {
+    "title": "Marlin-4B：超小模型性能突破",
+    "sum": "Marlin-4B只有2.6GB大小却在多项基准测试中超越Mistral 24B和Gemma 12B，推理速度达115T/s。展示了小模型优化的新进展。",
+    "topic": "开源模型",
+    "heat": 77,
+    "url": "https://github.com/simeronAI/marlin",
+    "source": "Hacker News",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51105330",
+    "publishedAt": "2026-12-29T15:45:09.000Z",
+    "keys": [
+     "github.com/simeronai/marlin"
+    ]
+   },
+   {
+    "title": "Kanti TTS：超小开源语音合成模型",
+    "sum": "开源的超小型神经文本转语音模型系列，Tiny版仅254KB，Small版5.4MB，优化用于清晰高质量语音生成，展示极致模型压缩。",
+    "topic": "语音合成",
+    "heat": 65,
+    "url": "https://kantiai.com/",
+    "source": "Show HN",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51104266",
+    "publishedAt": "2026-12-29T14:34:56.000Z",
+    "keys": [
+     "kantiai.com"
+    ]
+   },
+   {
+    "title": "not-just-x：检测 AI 生成内容工具",
+    "sum": "开源项目 not-just-x 可检测机器生成的文本特征并保留原始事实和风格，支持英文、印尼文和中文，无需大模型即可运行。",
+    "topic": "开源工具,内容检",
+    "heat": 64,
+    "url": "https://github.com/farrashaykar/not-just-x",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-28T07:09:24.000Z",
+    "keys": [
+     "github.com/farrashaykar/not-just-x"
+    ]
+   },
+   {
+    "title": "Assemblium：纯汇编写的浏览器与AI代理工具",
+    "sum": "开发者用纯x86-64汇编语言实现了一个完整的现代网络浏览器和AI代理工具，体积仅1MB，支持TLS 1.3、HTTP/3、H.264视频等功能。这是一个极端的技术挑战项目，展现了底层系统编程的可能性。",
+    "topic": "浏览器,Agen",
+    "heat": 62,
+    "url": "https://github.com/abedelez/assemblium",
+    "source": "GitHub",
+    "alsoBy": [],
+    "publishedAt": "2026-12-27T20:51:02.000Z",
+    "keys": [
+     "github.com/abedelez/assemblium"
+    ]
+   },
+   {
+    "title": "Trapman：AI攻击Agent防御工具",
+    "sum": "开发者针对ARTEX等AI攻击Agent开发的蜜罐迷宫工具，通过动态展开基础设施来延缓攻击并消耗Token。为AI安全防御提供新思路。",
+    "topic": "AI安全",
+    "heat": 60,
+    "url": "https://github.com/colombo-77/trapman",
+    "source": "Show HN",
+    "alsoBy": [],
+    "discussion": "https://news.ycombinator.com/item?id=51102137",
+    "publishedAt": "2026-12-29T11:30:35.000Z",
+    "keys": [
+     "github.com/colombo-77/trapman"
+    ]
+   }
+  ],
+  "paper": [
+   {
+    "title": "Agent能否通过直接编辑权重改进模型性能",
+    "sum": "研究测试LLM Agent是否能通过编辑权重改进模型性能，发现Agent在修复架构和输出格式控制上有优势，但改进推理能力较困难。",
+    "topic": "Agent",
+    "heat": 70,
+    "url": "https://huggingface.co/papers/2612.44245",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-27T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.44245"
+    ]
+   },
+   {
+    "title": "GWM-Elysium-v1：Agent驱动实时世界模型",
+    "sum": "提出Agent驱动的实时交互世界模型，能够进行推理规划和连续生成，支持实时多模态流交互。推动生成模型在交互场景的应用。",
+    "topic": "Agent",
+    "heat": 68,
+    "url": "https://huggingface.co/papers/2612.45408",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-27T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.45408"
+    ]
+   },
+   {
+    "title": "YiMu：实时虚拟形象交互控制",
+    "sum": "YiMu系列模型实现实时语音视频生成和交互控制，支持数字人助手、视频编辑等应用。推进多模态实时交互能力。",
+    "topic": "视频生成",
+    "heat": 65,
+    "url": "https://huggingface.co/papers/2612.45409",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-27T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.45409"
+    ]
+   },
+   {
+    "title": "HyperCLOVA X OMNI：多模态智能体模型",
+    "sum": "Naver 推出的多模态模型 HyperCLOVA X OMNI，可处理文本、图像、视频和音频，在韩国 Web 智能体基准上完成率达 88.3%。该模型强调可用性、成本效益和可控性，代表了实际应用中的智能体能力进展。",
+    "topic": "多模态模型,智能",
+    "heat": 62,
+    "url": "https://huggingface.co/papers/2612.43893",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-28T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.43893"
+    ]
+   },
+   {
+    "title": "Ruler-SI：Agent自我改进的噪声校准验证",
+    "sum": "提出Ruler-SI方法用于噪声校准的自改进Agent验证，动态调整评估预算以区分真实改进和随机波动。为Agent自我完善提供可靠评估方案。",
+    "topic": "Agent",
+    "heat": 61,
+    "url": "https://huggingface.co/papers/2612.43788",
+    "source": "HF Daily Papers",
+    "alsoBy": [],
+    "publishedAt": "2026-12-26T19:00:00.000Z",
+    "keys": [
+     "huggingface.co/papers/2612.43788"
+    ]
+   }
+  ]
+ },
+ "raw": {
+  "kol": 12,
+  "co": 12,
+  "prod": 19,
+  "paper": 22
+ }
+}

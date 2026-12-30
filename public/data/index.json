@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T13:46:32.736Z",
+ "updatedAt": "2026-12-30T13:00:22.706Z",
  "days": [
   {
    "date": "2026-09-30",
@@ -815,6 +815,22 @@
    "head": {
     "title": "Anthropic被指盗用研究者工作并封禁账号",
     "cat": "co"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "raw": {
+    "kol": 12,
+    "co": 12,
+    "prod": 19,
+    "paper": 22
+   },
+   "total": 65,
+   "big": false,
+   "keyword": "AI安全",
+   "head": {
+    "title": "@ThePrimeagen：关于Claude的法律风险",
+    "cat": "kol"
    }
   }
  ]
